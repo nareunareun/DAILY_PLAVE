@@ -5141,13 +5141,65 @@
     "complete": true
   },
   "summary": {
-    "issues": [],
-    "overall_mood": "오늘은 AI 요약을 생성하지 못했습니다. (수집 데이터는 정상입니다.)"
+    "issues": [
+      {
+        "rank": 1,
+        "title": "공연 나눔 준비",
+        "summary": "문학 공연에서 나눌 앨범과 스티커, 물품 준비 소식이 올라왔습니다. 제작 결과와 배포 계획을 공유하며 서로 기대를 나눴습니다.",
+        "keywords": [
+          "공연 나눔 준비"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕",
+          "인스티즈"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "FLO 응원 참여",
+        "summary": "월드투어 응원하기 with FLO 안내가 공유됐습니다. 스트리밍 참여를 독려하고 이용 중 겪는 문제를 확인했습니다.",
+        "keywords": [
+          "FLO 응원 참여"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕",
+          "인스티즈"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "관람 복장·준비물",
+        "summary": "공연 때 얼마나 꾸밀지와 편한 옷, 더위 대비 물품을 고민했습니다. 티켓 보관과 현장 사전 답사 경험도 나눴습니다.",
+        "keywords": [
+          "관람 복장·준비물"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕",
+          "인스티즈"
+        ]
+      }
+    ],
+    "overall_mood": "공연 나눔과 관람 준비를 나누며 FLO 응원 참여에 힘을 모은 하루였습니다."
   },
   "summary_sources": [
     "dcinside",
     "instiz",
     "newduck",
     "theqoo"
-  ]
+  ],
+  "summary_meta": {
+    "provider": "codex_subscription",
+    "completed_on_kst": "2026-11-30",
+    "generated_at": "2026-11-30T21:59:19.117104+09:00",
+    "basis": "post_titles_and_engagement"
+  }
 }

@@ -14015,13 +14015,65 @@
     "complete": true
   },
   "summary": {
-    "issues": [],
-    "overall_mood": "오늘은 AI 요약을 생성하지 못했습니다. (수집 데이터는 정상입니다.)"
+    "issues": [
+      {
+        "rank": 1,
+        "title": "MD 주문과 품절",
+        "summary": "주문 대기번호와 결제 금액을 공유하고 품절된 굿즈를 확인했습니다. 티셔츠 색상과 가방, CDP 키링 크기를 비교하는 대화도 활발했습니다.",
+        "keywords": [
+          "MD 주문과 품절"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕",
+          "인스티즈"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "퀀텀리프 공개 기대",
+        "summary": "북미 디즈니플러스에 퀀텀리프 공연이 공개된다는 소식이 공유됐습니다. 팬들은 공연을 다시 볼 수 있다는 기대를 나눴습니다.",
+        "keywords": [
+          "퀀텀리프 공개 기대"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕",
+          "인스티즈"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "예준 생일 상품",
+        "summary": "예준 생일 키트 안내와 쿠키 세트 소식이 올라왔습니다. 반지 등 관련 상품의 구매 계획을 고민하는 글도 보였습니다.",
+        "keywords": [
+          "예준 생일 상품"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕",
+          "인스티즈"
+        ]
+      }
+    ],
+    "overall_mood": "공연 굿즈 구매로 분주한 가운데 공연 영상과 예준 생일 상품 소식에 기대를 보였습니다."
   },
   "summary_sources": [
     "dcinside",
     "instiz",
     "newduck",
     "theqoo"
-  ]
+  ],
+  "summary_meta": {
+    "provider": "codex_subscription",
+    "completed_on_kst": "2026-11-30",
+    "generated_at": "2026-11-30T21:59:19.274982+09:00",
+    "basis": "post_titles_and_engagement"
+  }
 }

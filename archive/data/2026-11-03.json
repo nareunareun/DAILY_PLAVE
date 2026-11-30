@@ -3749,13 +3749,65 @@
     "complete": true
   },
   "summary": {
-    "issues": [],
-    "overall_mood": "오늘은 AI 요약을 생성하지 못했습니다. (수집 데이터는 정상입니다.)"
+    "issues": [
+      {
+        "rank": 1,
+        "title": "밤비 All Of My Life",
+        "summary": "밤비의 All Of My Life 영상이 공유됐습니다. 인스티즈에서는 공연에서 듣고 싶은 다섯 멤버의 커버곡 이야기도 이어졌습니다.",
+        "keywords": [
+          "밤비 All Of My Life"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕",
+          "인스티즈"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "스트리밍 점검",
+        "summary": "차트 순위를 확인하며 스트리밍을 더 챙기자는 글이 올라왔습니다. 투표 참여와 시간대별 응원도 독려했습니다.",
+        "keywords": [
+          "스트리밍 점검"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕",
+          "인스티즈"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "십카페·굿즈 교환",
+        "summary": "십카페 방문 후기와 활발한 포토카드 교환 경험을 나눴습니다. 메지루시 구매와 앨범 개봉, 교환 접수 관련 질문도 이어졌습니다.",
+        "keywords": [
+          "십카페·굿즈 교환"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕",
+          "인스티즈"
+        ]
+      }
+    ],
+    "overall_mood": "밤비의 노래를 즐기고 스트리밍을 독려하며 굿즈 교환과 카페 경험을 나눴습니다."
   },
   "summary_sources": [
     "dcinside",
     "instiz",
     "newduck",
     "theqoo"
-  ]
+  ],
+  "summary_meta": {
+    "provider": "codex_subscription",
+    "completed_on_kst": "2026-11-30",
+    "generated_at": "2026-11-30T22:25:46.314259+09:00",
+    "basis": "post_titles_and_engagement"
+  }
 }

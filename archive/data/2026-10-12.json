@@ -27546,13 +27546,64 @@
     "complete": true
   },
   "summary": {
-    "issues": [],
-    "overall_mood": "오늘은 AI 요약을 생성하지 못했습니다. (수집 데이터는 정상입니다.)"
+    "issues": [
+      {
+        "rank": 1,
+        "title": "컴백 라이브·신곡 공개",
+        "summary": "HYPERDRIVE 컴백 라이브와 Star Trace 뮤직비디오가 공개됐습니다. 팬들은 함께 방송을 보며 타이틀곡과 수록곡 취향을 나눴습니다.",
+        "keywords": [
+          "컴백 라이브·신곡 공개"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕",
+          "인스티즈"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "차트 진입 반응",
+        "summary": "멜론 차트 진입과 시간대별 예측 순위에 반응이 모였습니다. 여러 곡의 차트 진입과 상승을 확인하며 응원을 이어갔습니다.",
+        "keywords": [
+          "차트 진입 반응"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "인스티즈"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "스밍·다운로드 이벤트",
+        "summary": "권장 재생 목록과 스트리밍 이벤트를 확인했습니다. 다운로드 오류와 인증 부담을 나누며 새로 참여하는 팬들의 질문에 답했습니다.",
+        "keywords": [
+          "스밍·다운로드 이벤트"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕",
+          "인스티즈"
+        ]
+      }
+    ],
+    "overall_mood": "HYPERDRIVE 컴백 라이브와 신곡을 즐기며 차트와 스트리밍 응원에 집중한 하루였습니다."
   },
   "summary_sources": [
     "dcinside",
     "instiz",
     "newduck",
     "theqoo"
-  ]
+  ],
+  "summary_meta": {
+    "provider": "codex_subscription",
+    "completed_on_kst": "2026-11-30",
+    "generated_at": "2026-11-30T22:13:50.410711+09:00",
+    "basis": "post_titles_and_engagement"
+  }
 }

@@ -12055,13 +12055,62 @@
     "complete": true
   },
   "summary": {
-    "issues": [],
-    "overall_mood": "오늘은 AI 요약을 생성하지 못했습니다. (수집 데이터는 정상입니다.)"
+    "issues": [
+      {
+        "rank": 1,
+        "title": "별밤·예준 라이브",
+        "summary": "별이 빛나는 밤에와 예준의 위버스 라이브를 함께 즐겼습니다. 리스닝파티도 이어지며 멤버들의 소통에 반응이 모였습니다.",
+        "keywords": [
+          "별밤·예준 라이브"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "인스티즈"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "음악방송·차트 기대",
+        "summary": "쇼챔피언 후보와 점수, 빌보드 200 예측에 관심을 보였습니다. 다음 투표 마감을 챙기며 좋은 결과를 바랐습니다.",
+        "keywords": [
+          "음악방송·차트 기대"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕",
+          "인스티즈"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "수록곡·앨범 정리",
+        "summary": "발매 후 가장 좋아진 수록곡을 묻는 대화가 활발했습니다. 배송받지 못한 앨범과 포토카드 정리, 이벤트 당첨 경험도 나눴습니다.",
+        "keywords": [
+          "수록곡·앨범 정리"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "더쿠",
+          "뉴덕",
+          "인스티즈"
+        ]
+      }
+    ],
+    "overall_mood": "별밤과 라이브를 함께 즐기고 음악방송 결과와 해외 차트 기대를 나눈 하루였습니다."
   },
   "summary_sources": [
     "dcinside",
     "instiz",
     "newduck",
     "theqoo"
-  ]
+  ],
+  "summary_meta": {
+    "provider": "codex_subscription",
+    "completed_on_kst": "2026-11-30",
+    "generated_at": "2026-11-30T22:14:49.284507+09:00",
+    "basis": "post_titles_and_engagement"
+  }
 }

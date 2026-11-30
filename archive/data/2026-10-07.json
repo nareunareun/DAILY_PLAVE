@@ -7380,12 +7380,59 @@
     "complete": false
   },
   "summary": {
-    "issues": [],
-    "overall_mood": "오늘은 AI 요약을 생성하지 못했습니다. (수집 데이터는 정상입니다.)"
+    "issues": [
+      {
+        "rank": 1,
+        "title": "녹음·AGP 콘텐츠",
+        "summary": "HYPERDRIVE 녹음 콘텐츠와 AGP 업데이트가 공유됐습니다. 하이라이트 메들리를 기다리며 멤버들의 레이싱 세계관을 즐겼습니다.",
+        "keywords": [
+          "녹음·AGP 콘텐츠"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "역할 해석 관련 논의",
+        "summary": "더쿠에서는 제작과 관련한 멤버의 역할을 표현하는 방식에 의견이 모였습니다. 맥락 없이 특정 멤버의 승인으로 설명하는 표현과 과열된 반응을 자제하자는 글이 이어졌습니다.",
+        "keywords": [
+          "역할 해석 관련 논의"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "더쿠"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "특전·지출 고민",
+        "summary": "판매처별 미공개 포토카드와 앨범 버전을 비교했습니다. 여러 상품을 사는 부담과 구성품 활용 방법을 나누며 구매 범위를 고민했습니다.",
+        "keywords": [
+          "특전·지출 고민"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕"
+        ]
+      }
+    ],
+    "overall_mood": "녹음과 레이싱 콘텐츠를 즐기면서 앨범 지출을 고민하고 팬들 사이 표현 방식도 돌아봤습니다."
   },
   "summary_sources": [
     "dcinside",
     "newduck",
     "theqoo"
-  ]
+  ],
+  "summary_meta": {
+    "provider": "codex_subscription",
+    "completed_on_kst": "2026-11-30",
+    "generated_at": "2026-11-30T22:12:54.082028+09:00",
+    "basis": "post_titles_and_engagement"
+  }
 }

@@ -11464,13 +11464,75 @@
     "complete": true
   },
   "summary": {
-    "issues": [],
-    "overall_mood": "오늘은 AI 요약을 생성하지 못했습니다. (수집 데이터는 정상입니다.)"
+    "issues": [
+      {
+        "rank": 1,
+        "title": "Flame 협업 소식",
+        "summary": "milet과 함께하는 일본 디지털 싱글 Flame 소식이 공유됐습니다. 협업 상대와 뮤직비디오에 관심을 나타내며 새 음악을 기다렸습니다.",
+        "keywords": [
+          "Flame 협업 소식"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕",
+          "인스티즈"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "은호 위버스 라이브",
+        "summary": "은호의 위버스 라이브를 함께 보는 글에 반응이 모였습니다. 방송과 멤버들의 음식 취향을 이야기하며 소통을 즐겼습니다.",
+        "keywords": [
+          "은호 위버스 라이브"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "인스티즈"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "입덕일 돌아보기",
+        "summary": "입덕 날짜를 기억하는 팬들과 새로 입덕한 팬들의 이야기가 모였습니다. 각자의 팬 활동 시작을 돌아보며 공감대를 나눴습니다.",
+        "keywords": [
+          "입덕일 돌아보기"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "더쿠",
+          "인스티즈"
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "공연 관람 의견",
+        "summary": "온라인 공연 취소와 팬들의 반응을 둘러싼 논의가 이어졌습니다. 좌석 선택과 슬로건, 나눔 준비에 관한 질문도 올라왔습니다.",
+        "keywords": [
+          "공연 관람 의견"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "더쿠",
+          "인스티즈"
+        ]
+      }
+    ],
+    "overall_mood": "Flame 협업 소식과 은호의 라이브를 반기고 입덕 추억을 나누면서 공연 관련 의견도 이어갔습니다."
   },
   "summary_sources": [
     "dcinside",
     "instiz",
     "newduck",
     "theqoo"
-  ]
+  ],
+  "summary_meta": {
+    "provider": "codex_subscription",
+    "completed_on_kst": "2026-11-30",
+    "generated_at": "2026-11-30T21:57:28.872802+09:00",
+    "basis": "post_titles_and_engagement"
+  }
 }

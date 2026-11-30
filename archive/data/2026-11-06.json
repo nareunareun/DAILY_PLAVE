@@ -13225,13 +13225,61 @@
     "complete": true
   },
   "summary": {
-    "issues": [],
-    "overall_mood": "오늘은 AI 요약을 생성하지 못했습니다. (수집 데이터는 정상입니다.)"
+    "issues": [
+      {
+        "rank": 1,
+        "title": "예준 별밤 첫 방송",
+        "summary": "예준이 별밤 스페셜 DJ로 등장한 방송을 함께 들었습니다. 팬들은 준비된 코너와 라디오 분위기에 기대와 반응을 나눴습니다.",
+        "keywords": [
+          "예준 별밤 첫 방송"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "인스티즈"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "MD 주문·인이어 품절",
+        "summary": "굿즈 주문 대기번호와 성공한 품목, 결제 금액을 공유했습니다. 인이어 품절과 추가 판매 가능성을 두고 아쉬움과 기대를 나타냈습니다.",
+        "keywords": [
+          "MD 주문·인이어 품절"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕",
+          "인스티즈"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "퍼포먼스 영상·굿즈 취향",
+        "summary": "Star Trace 퍼포먼스 뮤직비디오와 스포티파이 공개 이야기가 올라왔습니다. 이번 MD 중 가장 좋아하는 상품과 룸스프레이 구매 계획도 나눴습니다.",
+        "keywords": [
+          "퍼포먼스 영상·굿즈 취향"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "뉴덕",
+          "인스티즈"
+        ]
+      }
+    ],
+    "overall_mood": "예준의 첫 스페셜 DJ 방송을 반기고 MD 주문 성공과 품절의 아쉬움을 나눴습니다."
   },
   "summary_sources": [
     "dcinside",
     "instiz",
     "newduck",
     "theqoo"
-  ]
+  ],
+  "summary_meta": {
+    "provider": "codex_subscription",
+    "completed_on_kst": "2026-11-30",
+    "generated_at": "2026-11-30T22:25:46.564611+09:00",
+    "basis": "post_titles_and_engagement"
+  }
 }

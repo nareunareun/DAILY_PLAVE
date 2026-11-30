@@ -4595,12 +4595,60 @@
     "complete": false
   },
   "summary": {
-    "issues": [],
-    "overall_mood": "오늘은 AI 요약을 생성하지 못했습니다. (수집 데이터는 정상입니다.)"
+    "issues": [
+      {
+        "rank": 1,
+        "title": "D-1 최종 복장 고민",
+        "summary": "인천 날씨에 맞는 겉옷과 드레스코드를 최종 확인했습니다. 편한 옷으로 갈지와 레드 아이템을 어떻게 챙길지 의견을 나눴습니다.",
+        "keywords": [
+          "D-1 최종 복장 고민"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "현장 나눔·교환",
+        "summary": "간식과 직접 만든 모자, 비녀 등 나눔 물품을 준비했습니다. 포토카드 교환과 응원봉 단체 사진을 찍을 장소도 의논했습니다.",
+        "keywords": [
+          "현장 나눔·교환"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "예준 생일·공연 기대",
+        "summary": "예준 생일 말머리 투표와 공연 D-1 포스터가 올라왔습니다. 각자의 첫 공연 추억을 나누고 스포일러 표기를 부탁하며 다음 날을 기다렸습니다.",
+        "keywords": [
+          "예준 생일·공연 기대"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠"
+        ]
+      }
+    ],
+    "overall_mood": "공연 전날 복장과 준비물을 최종 점검하고 생일 축하와 현장 나눔을 준비했습니다."
   },
   "summary_sources": [
     "dcinside",
     "newduck",
     "theqoo"
-  ]
+  ],
+  "summary_meta": {
+    "provider": "codex_subscription",
+    "completed_on_kst": "2026-11-30",
+    "generated_at": "2026-11-30T22:00:20.113526+09:00",
+    "basis": "post_titles_and_engagement"
+  }
 }

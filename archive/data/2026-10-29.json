@@ -10290,13 +10290,65 @@
     "complete": true
   },
   "summary": {
-    "issues": [],
-    "overall_mood": "오늘은 AI 요약을 생성하지 못했습니다. (수집 데이터는 정상입니다.)"
+    "issues": [
+      {
+        "rank": 1,
+        "title": "노아·밤비 라이브",
+        "summary": "노아와 밤비의 위버스 라이브를 함께 보는 글이 올라왔습니다. 버블의 말투와 멤버들 사이 장난을 이야기하며 즐거워했습니다.",
+        "keywords": [
+          "노아·밤비 라이브"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕",
+          "인스티즈"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "앨범 배송·교환 고민",
+        "summary": "아직 받지 못한 앨범과 누락 포토카드를 확인했습니다. 타월과 피규어 교환, 가장 마음에 드는 미공개 포토카드를 비교했습니다.",
+        "keywords": [
+          "앨범 배송·교환 고민"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕",
+          "인스티즈"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "음악방송·홍보 논의",
+        "summary": "뮤직뱅크 최종 예측과 음악 관련 차트 소식이 공유됐습니다. 광고와 팬들의 홍보 방식에 대한 의견도 이어졌습니다.",
+        "keywords": [
+          "음악방송·홍보 논의"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕",
+          "인스티즈"
+        ]
+      }
+    ],
+    "overall_mood": "노아와 밤비의 라이브를 즐기고 남은 앨범 배송과 교환, 음악방송 예측을 챙겼습니다."
   },
   "summary_sources": [
     "dcinside",
     "instiz",
     "newduck",
     "theqoo"
-  ]
+  ],
+  "summary_meta": {
+    "provider": "codex_subscription",
+    "completed_on_kst": "2026-11-30",
+    "generated_at": "2026-11-30T22:14:50.050264+09:00",
+    "basis": "post_titles_and_engagement"
+  }
 }

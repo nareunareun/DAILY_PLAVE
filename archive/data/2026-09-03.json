@@ -9160,13 +9160,62 @@
     "complete": true
   },
   "summary": {
-    "issues": [],
-    "overall_mood": "오늘은 AI 요약을 생성하지 못했습니다. (수집 데이터는 정상입니다.)"
+    "issues": [
+      {
+        "rank": 1,
+        "title": "Flame 공개와 응원",
+        "summary": "Flame 뮤직비디오와 티저가 공유됐습니다. 다운로드 시간과 스트리밍 목록을 확인하며 차트 반응에 관심을 보였습니다.",
+        "keywords": [
+          "Flame 공개와 응원"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕",
+          "인스티즈"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "멜론 50억 축하",
+        "summary": "멜론 누적 스트리밍 50억과 골드 클럽 달성 소식이 공유됐습니다. 팬들은 함께 쌓은 성과를 축하하며 응원을 이어갔습니다.",
+        "keywords": [
+          "멜론 50억 축하"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "더쿠",
+          "뉴덕",
+          "인스티즈"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "하민 위버스 라이브",
+        "summary": "하민의 위버스 라이브를 함께 듣는 글에 댓글이 모였습니다. 공연 굿즈 후기와 나눔 준비도 나누며 바쁜 하루를 보냈습니다.",
+        "keywords": [
+          "하민 위버스 라이브"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "인스티즈"
+        ]
+      }
+    ],
+    "overall_mood": "Flame 공개와 스트리밍 성과를 축하하고 하민의 라이브를 즐기며 응원에 집중했습니다."
   },
   "summary_sources": [
     "dcinside",
     "instiz",
     "newduck",
     "theqoo"
-  ]
+  ],
+  "summary_meta": {
+    "provider": "codex_subscription",
+    "completed_on_kst": "2026-11-30",
+    "generated_at": "2026-11-30T21:59:19.518810+09:00",
+    "basis": "post_titles_and_engagement"
+  }
 }

@@ -9339,12 +9339,60 @@
     "complete": false
   },
   "summary": {
-    "issues": [],
-    "overall_mood": "오늘은 AI 요약을 생성하지 못했습니다. (수집 데이터는 정상입니다.)"
+    "issues": [
+      {
+        "rank": 1,
+        "title": "퀀텀리프 영상 단관",
+        "summary": "디즈니플러스 퀀텀리프 공연 영상을 함께 보는 글에 반응이 모였습니다. 화질과 장면을 이야기하며 공연을 다시 즐겼습니다.",
+        "keywords": [
+          "퀀텀리프 영상 단관"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "HYPERDRIVE 예고",
+        "summary": "다섯 번째 미니 앨범 HYPERDRIVE의 발매 예고가 공유됐습니다. 팬들은 앞으로의 활동과 구매 지출을 고민하며 컴백을 기다렸습니다.",
+        "keywords": [
+          "HYPERDRIVE 예고"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "더쿠",
+          "뉴덕"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "MMA 라인업과 소통",
+        "summary": "MMA 라인업 소식을 반기고 시상 부문 변화에 관심을 보였습니다. 예준·노아의 라이브와 다음 생일 방송을 기다리는 글도 이어졌습니다.",
+        "keywords": [
+          "MMA 라인업과 소통"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕"
+        ]
+      }
+    ],
+    "overall_mood": "공연 영상을 함께 보고 새 앨범과 시상식 소식을 반기며 다음 활동에 기대를 모았습니다."
   },
   "summary_sources": [
     "dcinside",
     "newduck",
     "theqoo"
-  ]
+  ],
+  "summary_meta": {
+    "provider": "codex_subscription",
+    "completed_on_kst": "2026-11-30",
+    "generated_at": "2026-11-30T22:10:54.948869+09:00",
+    "basis": "post_titles_and_engagement"
+  }
 }

@@ -12542,13 +12542,63 @@
     "complete": true
   },
   "summary": {
-    "issues": [],
-    "overall_mood": "오늘은 AI 요약을 생성하지 못했습니다. (수집 데이터는 정상입니다.)"
+    "issues": [
+      {
+        "rank": 1,
+        "title": "빌보드 차트 축하",
+        "summary": "Star Trace의 빌보드 글로벌 200 68위와 미국 제외 차트 18위 소식이 공유됐습니다. 팬들은 새 기록을 기뻐하며 컴백 한 주를 돌아봤습니다.",
+        "keywords": [
+          "빌보드 차트 축하"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "뉴덕",
+          "인스티즈"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "스포티파이 리스닝파티",
+        "summary": "스포티파이 리스닝파티를 함께 즐기는 글이 올라왔습니다. 리듬게임과 새 영상 콘텐츠도 공유하며 음악을 즐겼습니다.",
+        "keywords": [
+          "스포티파이 리스닝파티"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "더쿠",
+          "뉴덕",
+          "인스티즈"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "음방 투표·앨범 교환",
+        "summary": "음악방송 출연과 사전투표를 확인하며 1위를 바랐습니다. 앨범 포토카드와 피규어의 교환, 판매처 구성에 관한 대화도 활발했습니다.",
+        "keywords": [
+          "음방 투표·앨범 교환"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕",
+          "인스티즈"
+        ]
+      }
+    ],
+    "overall_mood": "빌보드 성과와 리스닝파티를 즐기며 음악방송 1위를 기대하고 앨범 교환을 이어갔습니다."
   },
   "summary_sources": [
     "dcinside",
     "instiz",
     "newduck",
     "theqoo"
-  ]
+  ],
+  "summary_meta": {
+    "provider": "codex_subscription",
+    "completed_on_kst": "2026-11-30",
+    "generated_at": "2026-11-30T22:13:51.307215+09:00",
+    "basis": "post_titles_and_engagement"
+  }
 }

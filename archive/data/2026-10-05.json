@@ -3358,12 +3358,61 @@
     "complete": false
   },
   "summary": {
-    "issues": [],
-    "overall_mood": "오늘은 AI 요약을 생성하지 못했습니다. (수집 데이터는 정상입니다.)"
+    "issues": [
+      {
+        "rank": 1,
+        "title": "MADBAEZ 소개",
+        "summary": "아스테룸 그랑프리의 MADBAEZ 소개와 차량 공개가 공유됐습니다. 예준의 캐릭터 설명과 레이싱 콘셉트를 즐기는 반응이 이어졌습니다.",
+        "keywords": [
+          "MADBAEZ 소개"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "공연 비하인드 감상",
+        "summary": "노아가 전한 비하인드와 공연 속 장면을 돌아봤습니다. 가오슝 후기를 공유하고 솔로 무대에 관한 이야기를 나눴습니다.",
+        "keywords": [
+          "공연 비하인드 감상"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "스트리밍·앨범 준비",
+        "summary": "스포티파이 총공 참여를 독려하는 글이 올라왔습니다. 해외 앨범 재고와 특전, 새 스트리밍 기기 설정을 확인했습니다.",
+        "keywords": [
+          "스트리밍·앨범 준비"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕"
+        ]
+      }
+    ],
+    "overall_mood": "레이싱 세계관 소개를 즐기고 공연 비하인드를 되새기며 컴백 응원에 힘을 모았습니다."
   },
   "summary_sources": [
     "dcinside",
     "newduck",
     "theqoo"
-  ]
+  ],
+  "summary_meta": {
+    "provider": "codex_subscription",
+    "completed_on_kst": "2026-11-30",
+    "generated_at": "2026-11-30T22:12:53.928932+09:00",
+    "basis": "post_titles_and_engagement"
+  }
 }

@@ -6215,13 +6215,64 @@
     "complete": true
   },
   "summary": {
-    "issues": [],
-    "overall_mood": "오늘은 AI 요약을 생성하지 못했습니다. (수집 데이터는 정상입니다.)"
+    "issues": [
+      {
+        "rank": 1,
+        "title": "노아 위버스 라이브",
+        "summary": "노아의 위버스 라이브를 함께 보는 글에 댓글이 집중됐습니다. 방송의 질문과 공연 비하인드를 이야기하며 소통을 즐겼습니다.",
+        "keywords": [
+          "노아 위버스 라이브"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕",
+          "인스티즈"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "가오슝 공연 후기",
+        "summary": "가오슝 현장의 장문 후기와 뉴스, 팬들의 반응이 공유됐습니다. 투어의 기억을 돌아보며 앙코르 소식을 기다렸습니다.",
+        "keywords": [
+          "가오슝 공연 후기"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "앨범 정리·스밍 준비",
+        "summary": "포토카드와 바인더 보관 방법, 특전 구매 범위를 고민했습니다. 스트리밍용 기기 설정과 재생 목록 초기화에 관한 질문도 나왔습니다.",
+        "keywords": [
+          "앨범 정리·스밍 준비"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕",
+          "인스티즈"
+        ]
+      }
+    ],
+    "overall_mood": "노아의 라이브와 가오슝 후기로 공연의 여운을 이어가며 컴백 준비를 챙겼습니다."
   },
   "summary_sources": [
     "dcinside",
     "instiz",
     "newduck",
     "theqoo"
-  ]
+  ],
+  "summary_meta": {
+    "provider": "codex_subscription",
+    "completed_on_kst": "2026-11-30",
+    "generated_at": "2026-11-30T22:12:53.848367+09:00",
+    "basis": "post_titles_and_engagement"
+  }
 }

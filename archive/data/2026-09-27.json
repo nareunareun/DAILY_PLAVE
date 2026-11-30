@@ -4312,12 +4312,60 @@
     "complete": false
   },
   "summary": {
-    "issues": [],
-    "overall_mood": "오늘은 AI 요약을 생성하지 못했습니다. (수집 데이터는 정상입니다.)"
+    "issues": [
+      {
+        "rank": 1,
+        "title": "노아 건강 안내",
+        "summary": "노아 건강 상태와 공연 진행 관련 공지가 공유됐습니다. 팬들은 무리하지 않기를 바라는 마음과 현장에서 더 응원해 달라는 당부를 전했습니다.",
+        "keywords": [
+          "노아 건강 안내"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "일본 막콘 감상",
+        "summary": "일본 두 번째 공연과 사운드체크를 본 후기가 올라왔습니다. 멤버들의 무대와 모습을 이야기하며 투어의 여운을 나눴습니다.",
+        "keywords": [
+          "일본 막콘 감상"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "굿즈·해외 관람 관심",
+        "summary": "메지루시 실물과 현장 판매 경험을 공유했습니다. 남은 해외 공연 좌석과 앨범 구매 버전도 고민했습니다.",
+        "keywords": [
+          "굿즈·해외 관람 관심"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "뉴덕"
+        ]
+      }
+    ],
+    "overall_mood": "노아의 건강을 걱정하면서 일본 마지막 공연에 응원을 보내고 현장 후기를 나눴습니다."
   },
   "summary_sources": [
     "dcinside",
     "newduck",
     "theqoo"
-  ]
+  ],
+  "summary_meta": {
+    "provider": "codex_subscription",
+    "completed_on_kst": "2026-11-30",
+    "generated_at": "2026-11-30T22:11:55.205325+09:00",
+    "basis": "post_titles_and_engagement"
+  }
 }

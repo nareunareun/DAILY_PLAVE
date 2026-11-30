@@ -4303,13 +4303,63 @@
     "complete": true
   },
   "summary": {
-    "issues": [],
-    "overall_mood": "오늘은 AI 요약을 생성하지 못했습니다. (수집 데이터는 정상입니다.)"
+    "issues": [
+      {
+        "rank": 1,
+        "title": "공연 복장·응원봉 점검",
+        "summary": "꾸밈 정도와 머리·네일, 응원봉 파츠를 고민하는 글이 이어졌습니다. 응원봉 작동과 가방 정리 등 준비물도 확인했습니다.",
+        "keywords": [
+          "공연 복장·응원봉 점검"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕",
+          "인스티즈"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "도착·귀가·식사 계획",
+        "summary": "공연장 도착 시간과 입장 시간을 나눴습니다. 혼자 관람하는 팬의 식사와 막차·셔틀 문제도 의논했습니다.",
+        "keywords": [
+          "도착·귀가·식사 계획"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "더쿠",
+          "뉴덕",
+          "인스티즈"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "나눔 장소와 물품",
+        "summary": "현장을 답사하며 나눔할 장소를 찾는 글이 올라왔습니다. 과자와 포토카드, 비즈 팔찌 등 준비한 물품을 함께 살펴봤습니다.",
+        "keywords": [
+          "나눔 장소와 물품"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "더쿠",
+          "뉴덕",
+          "인스티즈"
+        ]
+      }
+    ],
+    "overall_mood": "공연을 앞두고 복장과 준비물을 점검하며 만날 장소와 나눔 계획을 구체화했습니다."
   },
   "summary_sources": [
     "dcinside",
     "instiz",
     "newduck",
     "theqoo"
-  ]
+  ],
+  "summary_meta": {
+    "provider": "codex_subscription",
+    "completed_on_kst": "2026-11-30",
+    "generated_at": "2026-11-30T22:00:19.701690+09:00",
+    "basis": "post_titles_and_engagement"
+  }
 }

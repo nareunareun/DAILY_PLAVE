@@ -19226,13 +19226,62 @@
     "complete": true
   },
   "summary": {
-    "issues": [],
-    "overall_mood": "오늘은 AI 요약을 생성하지 못했습니다. (수집 데이터는 정상입니다.)"
+    "issues": [
+      {
+        "rank": 1,
+        "title": "음악중심 1위 축하",
+        "summary": "Star Trace의 쇼! 음악중심 1위 소식에 축하가 이어졌습니다. 팬들은 투표와 연합에 참여한 이들에게 고마움을 전하며 서로를 격려했습니다.",
+        "keywords": [
+          "음악중심 1위 축하"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕",
+          "인스티즈"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "멤버 라이브 소통",
+        "summary": "예준과 노아 등 멤버들의 위버스 라이브를 함께 보는 글에 반응이 모였습니다. 기쁜 소식을 나누며 소통을 즐겼습니다.",
+        "keywords": [
+          "멤버 라이브 소통"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "인스티즈"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "나눔·대만 귀가 고민",
+        "summary": "1위 기념 나눔과 앨범·굿즈 교환이 이어졌습니다. 대만 공연을 보기 어렵게 된 팬들의 귀국과 관람 일정 고민도 보였습니다.",
+        "keywords": [
+          "나눔·대만 귀가 고민"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "더쿠",
+          "뉴덕",
+          "인스티즈"
+        ]
+      }
+    ],
+    "overall_mood": "음악중심 1위를 함께 기뻐하고 서로의 응원에 고마움을 전하며 라이브를 즐겼습니다."
   },
   "summary_sources": [
     "dcinside",
     "instiz",
     "newduck",
     "theqoo"
-  ]
+  ],
+  "summary_meta": {
+    "provider": "codex_subscription",
+    "completed_on_kst": "2026-11-30",
+    "generated_at": "2026-11-30T22:14:49.573315+09:00",
+    "basis": "post_titles_and_engagement"
+  }
 }

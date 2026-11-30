@@ -6615,13 +6615,64 @@
     "complete": true
   },
   "summary": {
-    "issues": [],
-    "overall_mood": "오늘은 AI 요약을 생성하지 못했습니다. (수집 데이터는 정상입니다.)"
+    "issues": [
+      {
+        "rank": 1,
+        "title": "Star Trace 티저",
+        "summary": "Star Trace 뮤직비디오 티저가 공유됐습니다. 장면을 천천히 살펴보며 멤버들의 표정과 상황을 해석하는 글이 이어졌습니다.",
+        "keywords": [
+          "Star Trace 티저"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕",
+          "인스티즈"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "라디오·홍보 기대",
+        "summary": "아이돌 라디오 핫차트 특별 초대석 소식이 올라왔습니다. 음원총공팀의 광고 안내에도 관심을 보이며 컴백을 기다렸습니다.",
+        "keywords": [
+          "라디오·홍보 기대"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "더쿠",
+          "뉴덕",
+          "인스티즈"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "프리세이브·스밍 점검",
+        "summary": "프리세이브 완료 여부와 스트리밍 서비스 추가를 확인했습니다. 요금제와 헬퍼 사용법, 유튜브 조회수 집계에 관한 질문과 걱정도 이어졌습니다.",
+        "keywords": [
+          "프리세이브·스밍 점검"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕",
+          "인스티즈"
+        ]
+      }
+    ],
+    "overall_mood": "Star Trace 티저와 라디오 소식에 설레며 스트리밍 준비를 더욱 구체화했습니다."
   },
   "summary_sources": [
     "dcinside",
     "instiz",
     "newduck",
     "theqoo"
-  ]
+  ],
+  "summary_meta": {
+    "provider": "codex_subscription",
+    "completed_on_kst": "2026-11-30",
+    "generated_at": "2026-11-30T22:12:54.242360+09:00",
+    "basis": "post_titles_and_engagement"
+  }
 }

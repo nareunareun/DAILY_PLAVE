@@ -5122,13 +5122,62 @@
     "complete": true
   },
   "summary": {
-    "issues": [],
-    "overall_mood": "오늘은 AI 요약을 생성하지 못했습니다. (수집 데이터는 정상입니다.)"
+    "issues": [
+      {
+        "rank": 1,
+        "title": "밤비 위버스 라이브",
+        "summary": "밤비의 위버스 라이브를 함께 보는 글에 반응이 모였습니다. 토요일에도 멤버와 소통하며 시간을 보냈습니다.",
+        "keywords": [
+          "밤비 위버스 라이브"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "인스티즈"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "팬 나눔 제작",
+        "summary": "수건과 키캡, 키링 등 직접 준비한 나눔 물품을 공개했습니다. 주변 관객에게 나눌 준비를 마치고 서로의 제작 결과를 구경했습니다.",
+        "keywords": [
+          "팬 나눔 제작"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "뉴덕",
+          "인스티즈"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "공연 준비물 점검",
+        "summary": "공연 날씨와 손풍기, 화장실과 좌석 정보를 확인했습니다. 의상과 네일, 현장 굿즈 수령 계획도 함께 고민했습니다.",
+        "keywords": [
+          "공연 준비물 점검"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕",
+          "인스티즈"
+        ]
+      }
+    ],
+    "overall_mood": "밤비의 라이브와 신곡 차트 소식을 즐기며 나눔 제작과 공연 준비를 마무리해 갔습니다."
   },
   "summary_sources": [
     "dcinside",
     "instiz",
     "newduck",
     "theqoo"
-  ]
+  ],
+  "summary_meta": {
+    "provider": "codex_subscription",
+    "completed_on_kst": "2026-11-30",
+    "generated_at": "2026-11-30T21:59:19.694837+09:00",
+    "basis": "post_titles_and_engagement"
+  }
 }

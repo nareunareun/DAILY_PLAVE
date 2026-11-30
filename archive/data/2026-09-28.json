@@ -6144,12 +6144,61 @@
     "complete": false
   },
   "summary": {
-    "issues": [],
-    "overall_mood": "오늘은 AI 요약을 생성하지 못했습니다. (수집 데이터는 정상입니다.)"
+    "issues": [
+      {
+        "rank": 1,
+        "title": "사인 포카 당첨 결과",
+        "summary": "블래스트샵 사인 포토카드와 이벤트 당첨 결과를 확인했습니다. 당첨 소식에 기뻐하거나 미당첨의 아쉬움을 나누고 별도 안내 여부를 물었습니다.",
+        "keywords": [
+          "사인 포카 당첨 결과"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "라이브·일본 공연 여운",
+        "summary": "위버스 라이브를 함께 보는 글에 반응이 모였습니다. 일본 공연의 의상과 경험을 돌아보고 다음 해외 공연 참여를 고민했습니다.",
+        "keywords": [
+          "라이브·일본 공연 여운"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "버블 기능·발매 준비",
+        "summary": "이벤트 버블 등 업데이트 기능에 관한 소식과 질문이 올라왔습니다. Star Trace 발매 기원 콘텐츠와 주간 인기상 참여도 챙겼습니다.",
+        "keywords": [
+          "버블 기능·발매 준비"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕"
+        ]
+      }
+    ],
+    "overall_mood": "사인 포토카드 당첨에 웃고 아쉬워하며 라이브와 일본 공연의 여운을 이어갔습니다."
   },
   "summary_sources": [
     "dcinside",
     "newduck",
     "theqoo"
-  ]
+  ],
+  "summary_meta": {
+    "provider": "codex_subscription",
+    "completed_on_kst": "2026-11-30",
+    "generated_at": "2026-11-30T22:11:55.278825+09:00",
+    "basis": "post_titles_and_engagement"
+  }
 }

@@ -4455,13 +4455,64 @@
     "complete": true
   },
   "summary": {
-    "issues": [],
-    "overall_mood": "오늘은 AI 요약을 생성하지 못했습니다. (수집 데이터는 정상입니다.)"
+    "issues": [
+      {
+        "rank": 1,
+        "title": "한가위 인사",
+        "summary": "플레이브의 한가위 인사와 명절 의상이 공유됐습니다. 팬들도 추석 인사를 주고받고 멤버들의 명절 음식 이야기를 나눴습니다.",
+        "keywords": [
+          "한가위 인사"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕",
+          "인스티즈"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "일본 공연·팝업 준비",
+        "summary": "일본에 도착한 경험과 팝업 상품 재고를 공유했습니다. 공연 결제와 짐 싸기, 해외 결제 경험에 관한 질문도 이어졌습니다.",
+        "keywords": [
+          "일본 공연·팝업 준비"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "뉴덕",
+          "인스티즈"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "뉴스·컴백 응원",
+        "summary": "EBS의 플레이브 관련 보도가 공유됐습니다. Star Trace 발매 기원 콘텐츠를 보고 스트리밍과 참여 응원을 챙겼습니다.",
+        "keywords": [
+          "뉴스·컴백 응원"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕",
+          "인스티즈"
+        ]
+      }
+    ],
+    "overall_mood": "한가위 인사를 반기고 해외 공연과 새 앨범 응원을 준비하며 연휴를 보냈습니다."
   },
   "summary_sources": [
     "dcinside",
     "instiz",
     "newduck",
     "theqoo"
-  ]
+  ],
+  "summary_meta": {
+    "provider": "codex_subscription",
+    "completed_on_kst": "2026-11-30",
+    "generated_at": "2026-11-30T22:11:55.030808+09:00",
+    "basis": "post_titles_and_engagement"
+  }
 }

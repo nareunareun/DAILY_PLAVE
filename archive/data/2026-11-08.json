@@ -8152,12 +8152,63 @@
     "complete": true
   },
   "summary": {
-    "issues": [],
-    "overall_mood": "오늘은 AI 요약을 생성하지 못했습니다. (수집 데이터는 정상입니다.)"
+    "issues": [
+      {
+        "rank": 1,
+        "title": "예준 별밤 마무리",
+        "summary": "예준과 함께하는 세 번째 별밤을 들으며 마지막 날의 아쉬움을 나눴습니다. 방송 사진과 DJ 문자, 기억에 남은 이야기를 공유했습니다.",
+        "keywords": [
+          "예준 별밤 마무리"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕",
+          "인스티즈"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "노아·하민 라이브",
+        "summary": "노아와 하민의 위버스 라이브를 함께 보는 글에 반응이 모였습니다. 멤버들의 말과 목소리를 즐기며 팬들의 일상과 고민도 나눴습니다.",
+        "keywords": [
+          "노아·하민 라이브"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "인스티즈"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "퍼포먼스 영상·방송 언급",
+        "summary": "Star Trace 퍼포먼스 버전 영상과 런닝맨에서 플레이브가 언급된 장면이 공유됐습니다. 십카페 교환과 굿즈 사용 후기 등 팬 활동도 이어졌습니다.",
+        "keywords": [
+          "퍼포먼스 영상·방송 언급"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕",
+          "인스티즈"
+        ]
+      }
+    ],
+    "overall_mood": "예준의 마지막 별밤과 노아·하민의 라이브로 소통을 즐기며 새 영상과 방송 언급을 반겼습니다."
   },
   "summary_sources": [
     "dcinside",
     "instiz",
+    "newduck",
     "theqoo"
-  ]
+  ],
+  "summary_meta": {
+    "provider": "codex_subscription",
+    "completed_on_kst": "2026-11-30",
+    "generated_at": "2026-11-30T22:25:46.743369+09:00",
+    "basis": "post_titles_and_engagement"
+  }
 }

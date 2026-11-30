@@ -12792,11 +12792,57 @@
     "complete": false
   },
   "summary": {
-    "issues": [],
-    "overall_mood": "오늘은 AI 요약을 생성하지 못했습니다. (수집 데이터는 정상입니다.)"
+    "issues": [
+      {
+        "rank": 1,
+        "title": "막콘 무대 여운",
+        "summary": "무대와 의상, 편곡에 감탄하는 글이 이어졌습니다. 공연 길이와 일부 관객의 개인 멘트에는 아쉬움을 나타내기도 했습니다.",
+        "keywords": [
+          "막콘 무대 여운"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "더쿠",
+          "뉴덕"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "럭키드로우 결과",
+        "summary": "현장 럭키드로우 당첨 결과를 묻는 글에 반응이 모였습니다. 당첨 소식을 자랑하고 서로의 경험을 비교했습니다.",
+        "keywords": [
+          "럭키드로우 결과"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "더쿠",
+          "뉴덕"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "나눔과 현장 편의",
+        "summary": "키링과 응원봉 줄, 간식 등 나눔 안내가 이어졌습니다. 통신이 잘되지 않는 경험과 좌석·방석 관련 이야기도 나눴습니다.",
+        "keywords": [
+          "나눔과 현장 편의"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "더쿠",
+          "뉴덕"
+        ]
+      }
+    ],
+    "overall_mood": "마지막 공연의 무대와 편곡을 즐기며 나눔과 럭키드로우 경험을 나눈 하루였습니다."
   },
   "summary_sources": [
     "newduck",
     "theqoo"
-  ]
+  ],
+  "summary_meta": {
+    "provider": "codex_subscription",
+    "completed_on_kst": "2026-11-30",
+    "generated_at": "2026-11-30T22:00:20.293584+09:00",
+    "basis": "post_titles_and_engagement"
+  }
 }

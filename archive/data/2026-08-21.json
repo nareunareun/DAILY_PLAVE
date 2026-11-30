@@ -18614,13 +18614,76 @@
     "complete": true
   },
   "summary": {
-    "issues": [],
-    "overall_mood": "오늘은 AI 요약을 생성하지 못했습니다. (수집 데이터는 정상입니다.)"
+    "issues": [
+      {
+        "rank": 1,
+        "title": "PLAVE WAVE 감상",
+        "summary": "유튜브 뮤직 위켄드의 PLAVE WAVE FESTIVAL을 함께 보는 글에 댓글이 집중됐습니다. 무대 의상과 마지막 곡을 이야기하며 공연을 즐겼습니다.",
+        "keywords": [
+          "PLAVE WAVE 감상"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "인스티즈"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "언리얼페스트 Q&A",
+        "summary": "언리얼페스트 강연과 현장 Q&A 정리가 공유됐습니다. 팬들은 소통 기능과 기술 구현 관련 이야기에 관심을 보이며 현장 후기도 나눴습니다.",
+        "keywords": [
+          "언리얼페스트 Q&A"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕",
+          "인스티즈"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "노아 라이브",
+        "summary": "노아의 위버스 라이브를 함께 보는 글이 올라왔습니다. 온라인 공연과 강연 소식이 이어지는 가운데 멤버와의 소통에도 반응이 모였습니다.",
+        "keywords": [
+          "노아 라이브"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "인스티즈"
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "키캡 주문 취소",
+        "summary": "키캡 주문이 취소됐다는 경험이 여러 커뮤니티에 공유됐습니다. 배송 진행 여부를 확인하고 기다리는 굿즈에 대한 아쉬움을 나눴습니다.",
+        "keywords": [
+          "키캡 주문 취소"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕"
+        ]
+      }
+    ],
+    "overall_mood": "온라인 공연과 기술 강연을 함께 즐기고 노아와 소통하며 새로운 경험에 몰입한 하루였습니다."
   },
   "summary_sources": [
     "dcinside",
     "instiz",
     "newduck",
     "theqoo"
-  ]
+  ],
+  "summary_meta": {
+    "provider": "codex_subscription",
+    "completed_on_kst": "2026-11-30",
+    "generated_at": "2026-11-30T21:57:28.359539+09:00",
+    "basis": "post_titles_and_engagement"
+  }
 }

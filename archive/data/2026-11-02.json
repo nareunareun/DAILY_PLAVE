@@ -5545,13 +5545,65 @@
     "complete": true
   },
   "summary": {
-    "issues": [],
-    "overall_mood": "오늘은 AI 요약을 생성하지 못했습니다. (수집 데이터는 정상입니다.)"
+    "issues": [
+      {
+        "rank": 1,
+        "title": "어린이 위한 기부",
+        "summary": "플레이브가 전 세계 어린이를 위해 1억 원을 기부했다는 소식이 공유됐습니다. 팬들은 뜻깊은 활동에 관심과 응원을 보냈습니다.",
+        "keywords": [
+          "어린이 위한 기부"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕",
+          "인스티즈"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "노아 라이브·별밤 예고",
+        "summary": "노아의 위버스 라이브를 함께 보는 글이 올라왔습니다. 별밤 스페셜 코너 예고와 Runnin' on you 영상도 공유됐습니다.",
+        "keywords": [
+          "노아 라이브·별밤 예고"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕",
+          "인스티즈"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "주간인기상·굿즈 일상",
+        "summary": "주간인기상 1위 소식을 축하하고 시상식 투표를 챙겼습니다. 피규어 몸체 교체와 앨범 배송, 포토카드 확인 이야기도 이어졌습니다.",
+        "keywords": [
+          "주간인기상·굿즈 일상"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕",
+          "인스티즈"
+        ]
+      }
+    ],
+    "overall_mood": "어린이를 위한 기부 소식을 자랑스러워하고 노아의 라이브와 라디오 예고를 반겼습니다."
   },
   "summary_sources": [
     "dcinside",
     "instiz",
     "newduck",
     "theqoo"
-  ]
+  ],
+  "summary_meta": {
+    "provider": "codex_subscription",
+    "completed_on_kst": "2026-11-30",
+    "generated_at": "2026-11-30T22:25:46.235808+09:00",
+    "basis": "post_titles_and_engagement"
+  }
 }

@@ -9170,13 +9170,62 @@
     "complete": true
   },
   "summary": {
-    "issues": [],
-    "overall_mood": "오늘은 AI 요약을 생성하지 못했습니다. (수집 데이터는 정상입니다.)"
+    "issues": [
+      {
+        "rank": 1,
+        "title": "최애곡·취향 찾기",
+        "summary": "더쿠에서는 최애곡 월드컵 투표가 활발했습니다. 다른 커뮤니티에서도 비슷한 취향의 팬 찾기와 좋아하는 노래 세 곡을 고르는 이야기를 즐겼습니다.",
+        "keywords": [
+          "최애곡·취향 찾기"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "더쿠",
+          "뉴덕",
+          "인스티즈"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "영상통화 당첨 반응",
+        "summary": "영상통화 사인회 당첨 결과와 관련 안내를 확인했습니다. 당첨의 놀라움과 특전 수령 조건에 대한 질문이 이어졌습니다.",
+        "keywords": [
+          "영상통화 당첨 반응"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "뉴덕",
+          "인스티즈"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "앨범·굿즈 구성 고민",
+        "summary": "앨범 버전과 미공개 포토카드 구매 방식을 비교했습니다. 아직 모으지 못한 포토카드와 기억에 남는 굿즈 이야기도 나눴습니다.",
+        "keywords": [
+          "앨범·굿즈 구성 고민"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "뉴덕",
+          "인스티즈"
+        ]
+      }
+    ],
+    "overall_mood": "최애곡과 취향을 나누는 놀이가 활발했고 사인회 결과와 앨범 구매 이야기도 이어졌습니다."
   },
   "summary_sources": [
     "dcinside",
     "instiz",
     "newduck",
     "theqoo"
-  ]
+  ],
+  "summary_meta": {
+    "provider": "codex_subscription",
+    "completed_on_kst": "2026-11-30",
+    "generated_at": "2026-11-30T22:10:55.587872+09:00",
+    "basis": "post_titles_and_engagement"
+  }
 }

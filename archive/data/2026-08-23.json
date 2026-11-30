@@ -4786,12 +4786,61 @@
     "complete": false
   },
   "summary": {
-    "issues": [],
-    "overall_mood": "오늘은 AI 요약을 생성하지 못했습니다. (수집 데이터는 정상입니다.)"
+    "issues": [
+      {
+        "rank": 1,
+        "title": "TIMA 무대와 수상",
+        "summary": "TIMA 생중계를 함께 보는 글과 무대 소식에 반응이 모였습니다. The Hottest Performance 수상 소감과 멤버들의 중국어 이야기를 공유했습니다.",
+        "keywords": [
+          "TIMA 무대와 수상"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "뮤직 위켄드 성과",
+        "summary": "유튜브 뮤직 위켄드 동시 접속자 1위 소식이 공유됐습니다. 팬들은 함께 참여한 성과를 기뻐하며 응원을 돌아봤습니다.",
+        "keywords": [
+          "뮤직 위켄드 성과"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "스트리밍 목록 변경",
+        "summary": "새 스트리밍 목록과 변경 예고가 여러 커뮤니티에 올라왔습니다. 팬들은 안내를 공유하며 재생 목록을 확인했습니다.",
+        "keywords": [
+          "스트리밍 목록 변경"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕"
+        ]
+      }
+    ],
+    "overall_mood": "TIMA 무대와 수상 소식을 반기고 온라인 공연 성과를 기뻐하며 스트리밍 응원을 이어갔습니다."
   },
   "summary_sources": [
     "dcinside",
     "newduck",
     "theqoo"
-  ]
+  ],
+  "summary_meta": {
+    "provider": "codex_subscription",
+    "completed_on_kst": "2026-11-30",
+    "generated_at": "2026-11-30T21:57:28.542870+09:00",
+    "basis": "post_titles_and_engagement"
+  }
 }

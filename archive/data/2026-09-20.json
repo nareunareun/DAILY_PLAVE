@@ -4455,12 +4455,57 @@
     "complete": false
   },
   "summary": {
-    "issues": [],
-    "overall_mood": "오늘은 AI 요약을 생성하지 못했습니다. (수집 데이터는 정상입니다.)"
+    "issues": [
+      {
+        "rank": 1,
+        "title": "예준 라이브 소통",
+        "summary": "위버스 라이브를 함께 보는 글에 반응이 모였습니다. 예준의 방송을 보며 일상과 앨범 구매 계획을 이야기했습니다.",
+        "keywords": [
+          "예준 라이브 소통"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "단체 콘셉트·티니핑 기대",
+        "summary": "HYPERDRIVE 단체 콘셉트 사진이 공유됐습니다. 티니핑 협업 공개가 하루 앞으로 다가오며 관심을 모았습니다.",
+        "keywords": [
+          "단체 콘셉트·티니핑 기대"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "더쿠"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "공연 회상·굿즈 꾸미기",
+        "summary": "공연의 의상과 응원 소리, 현장에서 느낀 점을 돌아봤습니다. 이타백 꾸미기와 함께 들고 다닐 인형을 고르는 대화도 이어졌습니다.",
+        "keywords": [
+          "공연 회상·굿즈 꾸미기"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "더쿠",
+          "뉴덕"
+        ]
+      }
+    ],
+    "overall_mood": "라이브와 새 콘셉트 사진을 반기고 다음 날 협업 콘텐츠를 기다리며 공연의 여운을 나눴습니다."
   },
   "summary_sources": [
     "dcinside",
     "newduck",
     "theqoo"
-  ]
+  ],
+  "summary_meta": {
+    "provider": "codex_subscription",
+    "completed_on_kst": "2026-11-30",
+    "generated_at": "2026-11-30T22:10:55.317742+09:00",
+    "basis": "post_titles_and_engagement"
+  }
 }

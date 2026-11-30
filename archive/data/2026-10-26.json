@@ -10082,13 +10082,64 @@
     "complete": true
   },
   "summary": {
-    "issues": [],
-    "overall_mood": "오늘은 AI 요약을 생성하지 못했습니다. (수집 데이터는 정상입니다.)"
+    "issues": [
+      {
+        "rank": 1,
+        "title": "음중 1위 기념 사진",
+        "summary": "음악중심 1위 기념 사진이 공개됐습니다. 팬들은 함께 만든 성과를 되새기고 다음 음악방송에서도 좋은 결과를 바랐습니다.",
+        "keywords": [
+          "음중 1위 기념 사진"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕",
+          "인스티즈"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "주간 인기상·차트",
+        "summary": "10월 4주차 주간인기상 1위와 전곡 주간 차트 진입 소식이 공유됐습니다. 사전투표 결과와 예상 점수도 확인했습니다.",
+        "keywords": [
+          "주간 인기상·차트"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕",
+          "인스티즈"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "배송·교환·위로",
+        "summary": "앨범과 피규어 구성, 배송되지 않은 판매처를 확인했습니다. 공연을 못 보거나 힘들게 다녀온 팬들에게 위로를 전하는 글도 보였습니다.",
+        "keywords": [
+          "배송·교환·위로"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "더쿠",
+          "뉴덕",
+          "인스티즈"
+        ]
+      }
+    ],
+    "overall_mood": "1위 기념 사진과 주간 성과를 축하하고 공연으로 고생한 팬들을 위로하며 다음 응원을 준비했습니다."
   },
   "summary_sources": [
     "dcinside",
     "instiz",
     "newduck",
     "theqoo"
-  ]
+  ],
+  "summary_meta": {
+    "provider": "codex_subscription",
+    "completed_on_kst": "2026-11-30",
+    "generated_at": "2026-11-30T22:14:49.780331+09:00",
+    "basis": "post_titles_and_engagement"
+  }
 }

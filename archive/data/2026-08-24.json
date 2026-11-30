@@ -15173,13 +15173,64 @@
     "complete": true
   },
   "summary": {
-    "issues": [],
-    "overall_mood": "오늘은 AI 요약을 생성하지 못했습니다. (수집 데이터는 정상입니다.)"
+    "issues": [
+      {
+        "rank": 1,
+        "title": "플리랑 노는 날",
+        "summary": "플리랑 노는 날 라이브를 함께 보는 글에 댓글이 집중됐습니다. 방송 중 자동 번역과 마무리 장면 등 여러 요소에 관심을 보였습니다.",
+        "keywords": [
+          "플리랑 노는 날"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "인스티즈"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "유니세프 동행 소식",
+        "summary": "플레이브와 유니세프 한국위원회의 사회공헌 협약 소식이 공유됐습니다. 기부 팔찌와 참여 안내를 확인하며 관심을 나타냈습니다.",
+        "keywords": [
+          "유니세프 동행 소식"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕",
+          "인스티즈"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "공연 의상·티켓 준비",
+        "summary": "레드·블랙 드레스코드를 어떻게 맞출지와 빨간 아이템을 고민하는 글이 이어졌습니다. 티켓 배송과 나눔 스티커, 대형 인형 구매 계획도 함께 나눴습니다.",
+        "keywords": [
+          "공연 의상·티켓 준비"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕",
+          "인스티즈"
+        ]
+      }
+    ],
+    "overall_mood": "팬들과 함께한 라이브와 유니세프 소식을 반기며 공연 드레스코드와 나눔 준비로 분주했습니다."
   },
   "summary_sources": [
     "dcinside",
     "instiz",
     "newduck",
     "theqoo"
-  ]
+  ],
+  "summary_meta": {
+    "provider": "codex_subscription",
+    "completed_on_kst": "2026-11-30",
+    "generated_at": "2026-11-30T21:57:28.624071+09:00",
+    "basis": "post_titles_and_engagement"
+  }
 }

@@ -27288,12 +27288,59 @@
     "complete": false
   },
   "summary": {
-    "issues": [],
-    "overall_mood": "오늘은 AI 요약을 생성하지 못했습니다. (수집 데이터는 정상입니다.)"
+    "issues": [
+      {
+        "rank": 1,
+        "title": "공연 후기·직캠 공유",
+        "summary": "개인 무대와 의상, 안무 영상을 다시 보며 감상을 나눴습니다. 촬영 기기와 영상 품질, 현장에서 기억에 남은 일도 이야기했습니다.",
+        "keywords": [
+          "공연 후기·직캠 공유"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "밤비·노아 라이브",
+        "summary": "밤비와 노아의 위버스 라이브를 함께 보는 글에 댓글이 모였습니다. 공연 다음 날에도 멤버들의 소통을 즐기며 여운을 이어갔습니다.",
+        "keywords": [
+          "밤비·노아 라이브"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "가샤폰·공연 뒤 일상",
+        "summary": "플레이브 가샤폰 출시 소식이 공유됐습니다. 짐 정리와 출근, 럭키드로우 결과 등 공연 뒤 일상도 나눴습니다.",
+        "keywords": [
+          "가샤폰·공연 뒤 일상"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕"
+        ]
+      }
+    ],
+    "overall_mood": "공연의 여운 속에서 직캠과 후기를 나누고 라이브와 새 굿즈 소식을 반겼습니다."
   },
   "summary_sources": [
     "dcinside",
     "newduck",
     "theqoo"
-  ]
+  ],
+  "summary_meta": {
+    "provider": "codex_subscription",
+    "completed_on_kst": "2026-11-30",
+    "generated_at": "2026-11-30T22:00:20.386554+09:00",
+    "basis": "post_titles_and_engagement"
+  }
 }

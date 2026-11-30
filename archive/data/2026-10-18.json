@@ -10599,13 +10599,62 @@
     "complete": true
   },
   "summary": {
-    "issues": [],
-    "overall_mood": "오늘은 AI 요약을 생성하지 못했습니다. (수집 데이터는 정상입니다.)"
+    "issues": [
+      {
+        "rank": 1,
+        "title": "은호 위버스 라이브",
+        "summary": "은호의 위버스 라이브를 함께 보는 글에 댓글이 집중됐습니다. 컴백 활동 중 이어지는 멤버의 소통을 반겼습니다.",
+        "keywords": [
+          "은호 위버스 라이브"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "인스티즈"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "일간 차트·투표 점검",
+        "summary": "일간 차트 상승과 기록 경신을 기뻐하는 글이 올라왔습니다. V컬러링 설정과 연합 투표, 스트리밍 이벤트 참여도 확인했습니다.",
+        "keywords": [
+          "일간 차트·투표 점검"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "더쿠",
+          "뉴덕",
+          "인스티즈"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "초동·오프 구매",
+        "summary": "초동 반영 수치와 추가 구매, 판매처 재고를 확인했습니다. 오프라인 방문과 길보드 참여 계획, 피규어 개봉 결과도 나눴습니다.",
+        "keywords": [
+          "초동·오프 구매"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕",
+          "인스티즈"
+        ]
+      }
+    ],
+    "overall_mood": "은호와 소통하고 차트 상승을 반기면서 초동과 오프라인 구매를 끝까지 챙겼습니다."
   },
   "summary_sources": [
     "dcinside",
     "instiz",
     "newduck",
     "theqoo"
-  ]
+  ],
+  "summary_meta": {
+    "provider": "codex_subscription",
+    "completed_on_kst": "2026-11-30",
+    "generated_at": "2026-11-30T22:13:51.094614+09:00",
+    "basis": "post_titles_and_engagement"
+  }
 }

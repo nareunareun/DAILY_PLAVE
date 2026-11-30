@@ -18356,13 +18356,64 @@
     "complete": true
   },
   "summary": {
-    "issues": [],
-    "overall_mood": "오늘은 AI 요약을 생성하지 못했습니다. (수집 데이터는 정상입니다.)"
+    "issues": [
+      {
+        "rank": 1,
+        "title": "키스 더 라디오",
+        "summary": "키스 더 라디오를 함께 듣는 글에 반응이 집중됐습니다. 방송 속 대화와 멤버들의 장난스러운 모습을 다시 이야기했습니다.",
+        "keywords": [
+          "키스 더 라디오"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "인스티즈"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "엠카 무대·의상",
+        "summary": "엠카운트다운 방송과 무대 의상 사진이 공유됐습니다. 멤버들의 헤어와 장갑을 살펴보고 다음 음악방송 출연 여부도 궁금해했습니다.",
+        "keywords": [
+          "엠카 무대·의상"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕",
+          "인스티즈"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "연합 투표·스밍 독려",
+        "summary": "시상식과 음악방송 연합 투표 안내가 올라왔습니다. 음방 1위를 바라는 마음으로 스트리밍과 V컬러링 참여를 점검했습니다.",
+        "keywords": [
+          "연합 투표·스밍 독려"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕",
+          "인스티즈"
+        ]
+      }
+    ],
+    "overall_mood": "라디오와 음악방송을 즐기고 연합 투표와 스트리밍으로 음악방송 성과를 응원했습니다."
   },
   "summary_sources": [
     "dcinside",
     "instiz",
     "newduck",
     "theqoo"
-  ]
+  ],
+  "summary_meta": {
+    "provider": "codex_subscription",
+    "completed_on_kst": "2026-11-30",
+    "generated_at": "2026-11-30T22:13:50.795761+09:00",
+    "basis": "post_titles_and_engagement"
+  }
 }

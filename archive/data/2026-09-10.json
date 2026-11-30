@@ -8092,13 +8092,62 @@
     "complete": true
   },
   "summary": {
-    "issues": [],
-    "overall_mood": "오늘은 AI 요약을 생성하지 못했습니다. (수집 데이터는 정상입니다.)"
+    "issues": [
+      {
+        "rank": 1,
+        "title": "노아 위버스 라이브",
+        "summary": "노아의 위버스 라이브를 함께 보는 글에 반응이 모였습니다. 방송에서 느낀 귀여움과 대화를 나누며 공연을 기다렸습니다.",
+        "keywords": [
+          "노아 위버스 라이브"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "인스티즈"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "D-2 전광판 기대",
+        "summary": "공연 D-2 포스터와 경기장 전광판 사진이 공유됐습니다. 화면 크기와 화질을 살펴보며 현장 관람 기대를 키웠습니다.",
+        "keywords": [
+          "D-2 전광판 기대"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "더쿠",
+          "뉴덕",
+          "인스티즈"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "촬영·짐·나눔 점검",
+        "summary": "공연 영상을 찍을지와 응원봉 건전지, 겉옷을 고민했습니다. 나눔 일정과 포장 완료 소식을 공유하고 숙박 짐도 챙겼습니다.",
+        "keywords": [
+          "촬영·짐·나눔 점검"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕",
+          "인스티즈"
+        ]
+      }
+    ],
+    "overall_mood": "노아의 라이브와 공연장 화면을 보며 기대를 키우고 마지막 준비를 챙겼습니다."
   },
   "summary_sources": [
     "dcinside",
     "instiz",
     "newduck",
     "theqoo"
-  ]
+  ],
+  "summary_meta": {
+    "provider": "codex_subscription",
+    "completed_on_kst": "2026-11-30",
+    "generated_at": "2026-11-30T22:00:20.025708+09:00",
+    "basis": "post_titles_and_engagement"
+  }
 }

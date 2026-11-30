@@ -8526,13 +8526,64 @@
     "complete": true
   },
   "summary": {
-    "issues": [],
-    "overall_mood": "오늘은 AI 요약을 생성하지 못했습니다. (수집 데이터는 정상입니다.)"
+    "issues": [
+      {
+        "rank": 1,
+        "title": "미국 차트·뮤뱅 소식",
+        "summary": "한터 미국 차트 1위와 뮤직뱅크 3위 소식이 공유됐습니다. 팬들은 성과를 축하하며 스트리밍을 계속하자고 독려했습니다.",
+        "keywords": [
+          "미국 차트·뮤뱅 소식"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕",
+          "인스티즈"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "대만 공연·날씨 우려",
+        "summary": "타이베이 휴업령과 공연 일정 공지를 확인하는 글이 이어졌습니다. 현지의 강한 바람과 항공·귀국 계획에 관한 걱정을 나눴습니다.",
+        "keywords": [
+          "대만 공연·날씨 우려"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕",
+          "인스티즈"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "앙코르·인터뷰 관심",
+        "summary": "앙코르 장소와 날짜를 추측하며 숙소를 고민했습니다. HYPERDRIVE 컴백 인터뷰와 스페셜 영상도 공유됐습니다.",
+        "keywords": [
+          "앙코르·인터뷰 관심"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "인스티즈"
+        ]
+      }
+    ],
+    "overall_mood": "미국 차트 성과를 반기는 한편 대만 날씨와 공연 일정에 걱정이 모였습니다."
   },
   "summary_sources": [
     "dcinside",
     "instiz",
     "newduck",
     "theqoo"
-  ]
+  ],
+  "summary_meta": {
+    "provider": "codex_subscription",
+    "completed_on_kst": "2026-11-30",
+    "generated_at": "2026-11-30T22:14:49.486486+09:00",
+    "basis": "post_titles_and_engagement"
+  }
 }

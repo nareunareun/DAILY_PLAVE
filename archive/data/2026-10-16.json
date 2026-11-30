@@ -13547,13 +13547,63 @@
     "complete": true
   },
   "summary": {
-    "issues": [],
-    "overall_mood": "오늘은 AI 요약을 생성하지 못했습니다. (수집 데이터는 정상입니다.)"
+    "issues": [
+      {
+        "rank": 1,
+        "title": "음악방송 예측·투표",
+        "summary": "쇼챔피언 등 음악방송 예상 점수와 투표 안내가 공유됐습니다. 투표 재화와 뮤직비디오 감상을 챙기며 참여를 독려했습니다.",
+        "keywords": [
+          "음악방송 예측·투표"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕",
+          "인스티즈"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "판매량·조회수 관심",
+        "summary": "앨범 구매량과 초동 반영 상황을 비교했습니다. 뮤직비디오 천만 조회 소식과 이용자 수 변화에도 관심을 보였습니다.",
+        "keywords": [
+          "판매량·조회수 관심"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "더쿠",
+          "인스티즈"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "특전·배송 비교",
+        "summary": "판매처별 특전과 구매 선택을 고민했습니다. 앨범 개봉 결과와 하자 교환, 배송과 판매량 반영 안내를 나눴습니다.",
+        "keywords": [
+          "특전·배송 비교"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕",
+          "인스티즈"
+        ]
+      }
+    ],
+    "overall_mood": "음악방송 예측을 확인하며 투표에 힘을 모으고 앨범 판매 성과와 구매 경험을 나눴습니다."
   },
   "summary_sources": [
     "dcinside",
     "instiz",
     "newduck",
     "theqoo"
-  ]
+  ],
+  "summary_meta": {
+    "provider": "codex_subscription",
+    "completed_on_kst": "2026-11-30",
+    "generated_at": "2026-11-30T22:13:50.906014+09:00",
+    "basis": "post_titles_and_engagement"
+  }
 }

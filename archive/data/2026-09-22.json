@@ -8941,13 +8941,63 @@
     "complete": true
   },
   "summary": {
-    "issues": [],
-    "overall_mood": "오늘은 AI 요약을 생성하지 못했습니다. (수집 데이터는 정상입니다.)"
+    "issues": [
+      {
+        "rank": 1,
+        "title": "Star Trace 발매 기대",
+        "summary": "Race to Star Trace 영상과 발매 기원 콘텐츠가 공유됐습니다. 크레딧과 관련 사이트, SNS 공유 이벤트를 살펴보며 신곡을 기다렸습니다.",
+        "keywords": [
+          "Star Trace 발매 기대"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕",
+          "인스티즈"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "배너 꾸미기 참여",
+        "summary": "팬들이 직접 그린 배너와 그림을 공개했습니다. 생각한 모양대로 그리기 어렵다는 경험과 완성의 뿌듯함을 나눴습니다.",
+        "keywords": [
+          "배너 꾸미기 참여"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "뉴덕",
+          "인스티즈"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "미공포 구매 기준",
+        "summary": "판매처 특전을 어디까지 살지와 영상통화 응모 여부를 고민했습니다. 앨범 종류와 구매 기준을 비교하며 지출 계획을 세웠습니다.",
+        "keywords": [
+          "미공포 구매 기준"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "더쿠",
+          "뉴덕",
+          "인스티즈"
+        ]
+      }
+    ],
+    "overall_mood": "Star Trace를 기다리며 배너를 직접 꾸미고 앨범 특전을 비교하는 참여가 활발했습니다."
   },
   "summary_sources": [
     "dcinside",
     "instiz",
     "newduck",
     "theqoo"
-  ]
+  ],
+  "summary_meta": {
+    "provider": "codex_subscription",
+    "completed_on_kst": "2026-11-30",
+    "generated_at": "2026-11-30T22:10:55.497785+09:00",
+    "basis": "post_titles_and_engagement"
+  }
 }

@@ -5174,13 +5174,62 @@
     "complete": true
   },
   "summary": {
-    "issues": [],
-    "overall_mood": "오늘은 AI 요약을 생성하지 못했습니다. (수집 데이터는 정상입니다.)"
+    "issues": [
+      {
+        "rank": 1,
+        "title": "십카페 예약 경쟁",
+        "summary": "9월 십카페 예약 날짜와 성공 경험을 공유하는 글에 반응이 모였습니다. 예약 방식의 불편함과 좋아하는 음료, 메뉴에 대한 바람도 나눴습니다.",
+        "keywords": [
+          "십카페 예약 경쟁"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕",
+          "인스티즈"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "공연 티켓·이동 준비",
+        "summary": "티켓 도착 여부와 배송 시간, 보관 방법을 확인했습니다. 콘서트 당일 차량 이용과 위치에 관한 질문도 이어졌습니다.",
+        "keywords": [
+          "공연 티켓·이동 준비"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "팬 나눔 제작",
+        "summary": "옆자리 관객에게 줄 나눔을 만들고 스티커 그림을 준비하는 글이 올라왔습니다. 굿즈 양도 시 확인 기준을 의논하며 팬들끼리 물품을 나눌 준비를 했습니다.",
+        "keywords": [
+          "팬 나눔 제작"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "인스티즈"
+        ]
+      }
+    ],
+    "overall_mood": "십카페 예약 성공을 나누고 티켓 배송과 나눔 준비를 챙기며 공연을 기다린 하루였습니다."
   },
   "summary_sources": [
     "dcinside",
     "instiz",
     "newduck",
     "theqoo"
-  ]
+  ],
+  "summary_meta": {
+    "provider": "codex_subscription",
+    "completed_on_kst": "2026-11-30",
+    "generated_at": "2026-11-30T21:57:28.272987+09:00",
+    "basis": "post_titles_and_engagement"
+  }
 }

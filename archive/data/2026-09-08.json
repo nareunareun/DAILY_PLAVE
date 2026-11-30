@@ -9915,13 +9915,62 @@
     "complete": true
   },
   "summary": {
-    "issues": [],
-    "overall_mood": "오늘은 AI 요약을 생성하지 못했습니다. (수집 데이터는 정상입니다.)"
+    "issues": [
+      {
+        "rank": 1,
+        "title": "위버스 라이브 소통",
+        "summary": "예준에 이어 은호와 하민의 위버스 라이브를 함께 보는 글이 올라왔습니다. 방송 중 반응을 나누며 실시간 소통을 즐겼습니다.",
+        "keywords": [
+          "위버스 라이브 소통"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "인스티즈"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "D-4와 현장 관람 준비",
+        "summary": "인천 공연 D-4 포스터가 공유됐습니다. 전광판 크기와 좌석, 동행 여부와 드레스코드를 고민하는 글도 이어졌습니다.",
+        "keywords": [
+          "D-4와 현장 관람 준비"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "더쿠",
+          "뉴덕",
+          "인스티즈"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "일본 팝업·굿즈 관심",
+        "summary": "KEEP IT MANIC 일본 팝업 소식과 굿즈에 관심을 보였습니다. 생일 반지의 크기와 포토카드 교환, 나눔 준비에 관한 이야기도 나눴습니다.",
+        "keywords": [
+          "일본 팝업·굿즈 관심"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕",
+          "인스티즈"
+        ]
+      }
+    ],
+    "overall_mood": "멤버들의 라이브를 즐기며 공연이 다가오는 설렘과 좌석·동행 고민을 나눴습니다."
   },
   "summary_sources": [
     "dcinside",
     "instiz",
     "newduck",
     "theqoo"
-  ]
+  ],
+  "summary_meta": {
+    "provider": "codex_subscription",
+    "completed_on_kst": "2026-11-30",
+    "generated_at": "2026-11-30T22:00:19.855953+09:00",
+    "basis": "post_titles_and_engagement"
+  }
 }

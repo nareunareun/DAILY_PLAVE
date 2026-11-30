@@ -4081,13 +4081,61 @@
     "complete": true
   },
   "summary": {
-    "issues": [],
-    "overall_mood": "오늘은 AI 요약을 생성하지 못했습니다. (수집 데이터는 정상입니다.)"
+    "issues": [
+      {
+        "rank": 1,
+        "title": "V+ 음악중심 함께보기",
+        "summary": "V+ 음악중심 첫 편이 공유되고 함께 보는 글에 반응이 모였습니다. 영상 화질과 재생 방식에 관한 이야기도 나왔습니다.",
+        "keywords": [
+          "V+ 음악중심 함께보기"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "뉴덕",
+          "인스티즈"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "입덕 초기 추억",
+        "summary": "입덕 이후 처음 맞은 발매곡과 초창기 활동을 돌아봤습니다. 과거 협업과 이벤트를 떠올리며 각자의 팬 활동 추억을 나눴습니다.",
+        "keywords": [
+          "입덕 초기 추억"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "연휴 취향·콘텐츠",
+        "summary": "명절 음식과 휴게소 음식, 탕수육 취향을 묻는 대화가 이어졌습니다. 연휴 단관과 Star Trace 발매 기원 콘텐츠도 공유했습니다.",
+        "keywords": [
+          "연휴 취향·콘텐츠"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "더쿠",
+          "뉴덕",
+          "인스티즈"
+        ]
+      }
+    ],
+    "overall_mood": "새 콘텐츠를 함께 보고 입덕 초기의 추억과 명절 음식 취향을 나누며 편안하게 소통했습니다."
   },
   "summary_sources": [
     "dcinside",
     "instiz",
     "newduck",
     "theqoo"
-  ]
+  ],
+  "summary_meta": {
+    "provider": "codex_subscription",
+    "completed_on_kst": "2026-11-30",
+    "generated_at": "2026-11-30T22:11:54.949667+09:00",
+    "basis": "post_titles_and_engagement"
+  }
 }

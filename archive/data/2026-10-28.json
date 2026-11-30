@@ -10230,13 +10230,63 @@
     "complete": true
   },
   "summary": {
-    "issues": [],
-    "overall_mood": "오늘은 AI 요약을 생성하지 못했습니다. (수집 데이터는 정상입니다.)"
+    "issues": [
+      {
+        "rank": 1,
+        "title": "쇼챔 결과 아쉬움",
+        "summary": "쇼챔피언 최종 점수와 근소한 차이에 아쉬움을 표현했습니다. 최선을 다했다는 위로와 앞으로의 응원 방법을 나누는 글도 이어졌습니다.",
+        "keywords": [
+          "쇼챔 결과 아쉬움"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕",
+          "인스티즈"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "은호 위버스 라이브",
+        "summary": "은호의 위버스 라이브를 함께 보는 글에 반응이 모였습니다. 활동 중 이어지는 소통을 즐기며 멤버들의 이야기를 나눴습니다.",
+        "keywords": [
+          "은호 위버스 라이브"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "인스티즈"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "앨범 픽업·새 굿즈",
+        "summary": "CU 픽업 문제와 앨범 구성품 교환 경험을 공유했습니다. 비마트 종이컵과 MMMM 새 에피소드 소식도 관심을 모았습니다.",
+        "keywords": [
+          "앨범 픽업·새 굿즈"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕",
+          "인스티즈"
+        ]
+      }
+    ],
+    "overall_mood": "아슬아슬한 음악방송 결과에 아쉬워하면서도 서로의 노력을 격려하고 은호와 소통했습니다."
   },
   "summary_sources": [
     "dcinside",
     "instiz",
     "newduck",
     "theqoo"
-  ]
+  ],
+  "summary_meta": {
+    "provider": "codex_subscription",
+    "completed_on_kst": "2026-11-30",
+    "generated_at": "2026-11-30T22:14:49.961002+09:00",
+    "basis": "post_titles_and_engagement"
+  }
 }

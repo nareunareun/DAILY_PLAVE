@@ -24072,13 +24072,63 @@
     "complete": true
   },
   "summary": {
-    "issues": [],
-    "overall_mood": "오늘은 AI 요약을 생성하지 못했습니다. (수집 데이터는 정상입니다.)"
+    "issues": [
+      {
+        "rank": 1,
+        "title": "초동 최고 기록 축하",
+        "summary": "HYPERDRIVE 초동 집계 종료와 132만 장 자체 최고 기록 소식이 공유됐습니다. 팬들은 자신의 구매 경험을 돌아보며 서로 수고했다고 격려했습니다.",
+        "keywords": [
+          "초동 최고 기록 축하"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕",
+          "인스티즈"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "컴백 방송·리스닝파티",
+        "summary": "MC 밤비와 함께하는 컴백 방송과 위버스 리스닝파티를 즐겼습니다. 신곡과 활동 이야기를 나누며 축하 분위기를 이어갔습니다.",
+        "keywords": [
+          "컴백 방송·리스닝파티"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "인스티즈"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "길보드·음방 응원",
+        "summary": "길보드 현장 사진과 방문 후기가 올라왔습니다. 음악방송 예측과 투표를 확인하며 다음 성과를 향한 응원도 계속했습니다.",
+        "keywords": [
+          "길보드·음방 응원"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕",
+          "인스티즈"
+        ]
+      }
+    ],
+    "overall_mood": "앨범 초동 최고 기록을 축하하고 컴백 방송과 현장 응원으로 함께한 노력을 나눴습니다."
   },
   "summary_sources": [
     "dcinside",
     "instiz",
     "newduck",
     "theqoo"
-  ]
+  ],
+  "summary_meta": {
+    "provider": "codex_subscription",
+    "completed_on_kst": "2026-11-30",
+    "generated_at": "2026-11-30T22:13:51.187858+09:00",
+    "basis": "post_titles_and_engagement"
+  }
 }

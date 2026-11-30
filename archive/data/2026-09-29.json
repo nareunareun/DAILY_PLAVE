@@ -6098,12 +6098,60 @@
     "complete": false
   },
   "summary": {
-    "issues": [],
-    "overall_mood": "오늘은 AI 요약을 생성하지 못했습니다. (수집 데이터는 정상입니다.)"
+    "issues": [
+      {
+        "rank": 1,
+        "title": "콘셉트 포토 B",
+        "summary": "HYPERDRIVE 멤버별 콘셉트 포토 B가 공개됐습니다. A와 B 중 어느 쪽이 취향인지와 헤어·의상을 비교했습니다.",
+        "keywords": [
+          "콘셉트 포토 B"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "더쿠",
+          "뉴덕"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "레이서 구성품 오류",
+        "summary": "Racer 버전 앨범 구성품의 제작 공정 오류 안내가 공유됐습니다. 뒷면 변경과 대응에 대한 해석, 희소한 구성품이라는 반응 등이 이어졌습니다.",
+        "keywords": [
+          "레이서 구성품 오류"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "공연 회상·굿즈 수집",
+        "summary": "일본 공연 음향과 다음 관람을 이야기했습니다. 캔뱃지 개봉과 해외 판매처 특전, 소장 굿즈에 관한 대화도 나눴습니다.",
+        "keywords": [
+          "공연 회상·굿즈 수집"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕"
+        ]
+      }
+    ],
+    "overall_mood": "새 콘셉트 사진을 비교하며 즐기는 한편 앨범 구성품 오류 안내에 여러 의견을 나눴습니다."
   },
   "summary_sources": [
     "dcinside",
     "newduck",
     "theqoo"
-  ]
+  ],
+  "summary_meta": {
+    "provider": "codex_subscription",
+    "completed_on_kst": "2026-11-30",
+    "generated_at": "2026-11-30T22:11:55.356683+09:00",
+    "basis": "post_titles_and_engagement"
+  }
 }

@@ -5757,13 +5757,65 @@
     "complete": true
   },
   "summary": {
-    "issues": [],
-    "overall_mood": "오늘은 AI 요약을 생성하지 못했습니다. (수집 데이터는 정상입니다.)"
+    "issues": [
+      {
+        "rank": 1,
+        "title": "마카오 공연 감상",
+        "summary": "마카오 공연과 사운드체크 후기가 올라왔습니다. 멤버들의 애교와 릴레이 라이브, 공연장 분위기를 나눴습니다.",
+        "keywords": [
+          "마카오 공연 감상"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕",
+          "인스티즈"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "배송·포토카드 교환",
+        "summary": "아직 도착하지 않은 앨범과 판매처별 배송 현황을 확인했습니다. 마음에 드는 특전과 교환할 포토카드를 이야기했습니다.",
+        "keywords": [
+          "배송·포토카드 교환"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕",
+          "인스티즈"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "하민 생일·투표 준비",
+        "summary": "하민 생일 말머리 모집과 투표가 진행됐습니다. MMA 투표 참여와 다른 팬덤의 인증을 반기며 응원을 이어갔습니다.",
+        "keywords": [
+          "하민 생일·투표 준비"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕",
+          "인스티즈"
+        ]
+      }
+    ],
+    "overall_mood": "마카오 공연을 즐기고 하민 생일을 준비하면서 남은 앨범 배송과 투표를 챙겼습니다."
   },
   "summary_sources": [
     "dcinside",
     "instiz",
     "newduck",
     "theqoo"
-  ]
+  ],
+  "summary_meta": {
+    "provider": "codex_subscription",
+    "completed_on_kst": "2026-11-30",
+    "generated_at": "2026-11-30T22:25:46.054300+09:00",
+    "basis": "post_titles_and_engagement"
+  }
 }

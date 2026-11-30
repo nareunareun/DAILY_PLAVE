@@ -8265,13 +8265,65 @@
     "complete": true
   },
   "summary": {
-    "issues": [],
-    "overall_mood": "오늘은 AI 요약을 생성하지 못했습니다. (수집 데이터는 정상입니다.)"
+    "issues": [
+      {
+        "rank": 1,
+        "title": "11월 일정·활동 아쉬움",
+        "summary": "11월 라이브 일정이 공유되며 방송 공백에 아쉬움을 나타냈습니다. 이번 컴백의 무대 횟수와 활동 흐름을 두고 다양한 의견이 이어졌습니다.",
+        "keywords": [
+          "11월 일정·활동 아쉬움"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕",
+          "인스티즈"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "앱 기능·강화 의상",
+        "summary": "ASTERUM 앱 신규 기능과 스타샤드 강화 의상에 관심이 모였습니다. 등록 후 달라진 의상과 다섯 멤버의 모습을 공유했습니다.",
+        "keywords": [
+          "앱 기능·강화 의상"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕",
+          "인스티즈"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "하민 생일·새 영상",
+        "summary": "하민 생일 디저트와 크게 울어라 숏필름이 공개됐습니다. Star Trace 안무 연습 영상과 문화연예대상 수상 소식도 전해졌습니다.",
+        "keywords": [
+          "하민 생일·새 영상"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕",
+          "인스티즈"
+        ]
+      }
+    ],
+    "overall_mood": "11월 방송 일정에 아쉬움을 나누면서 새 앱 기능과 하민 생일 콘텐츠를 반겼습니다."
   },
   "summary_sources": [
     "dcinside",
     "instiz",
     "newduck",
     "theqoo"
-  ]
+  ],
+  "summary_meta": {
+    "provider": "codex_subscription",
+    "completed_on_kst": "2026-11-30",
+    "generated_at": "2026-11-30T22:25:45.969870+09:00",
+    "basis": "post_titles_and_engagement"
+  }
 }

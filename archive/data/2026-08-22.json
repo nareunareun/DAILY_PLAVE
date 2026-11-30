@@ -3453,13 +3453,60 @@
     "complete": true
   },
   "summary": {
-    "issues": [],
-    "overall_mood": "오늘은 AI 요약을 생성하지 못했습니다. (수집 데이터는 정상입니다.)"
+    "issues": [
+      {
+        "rank": 1,
+        "title": "티켓·키캡 배송 확인",
+        "summary": "첫 공연 티켓을 아직 받지 못했다는 글과 키캡 배송 출발 소식이 올라왔습니다. 배송 진행 상황을 비교하며 공연과 굿즈를 기다렸습니다.",
+        "keywords": [
+          "티켓·키캡 배송 확인"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "독서회 인터뷰 관심",
+        "summary": "독서회 참여 팬들의 인터뷰가 더쿠와 뉴덕에 공유됐습니다. 인터뷰 속 치즈냥이에 시선이 갔다는 반응도 보였습니다.",
+        "keywords": [
+          "독서회 인터뷰 관심"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "더쿠",
+          "뉴덕"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "입덕곡과 추천곡",
+        "summary": "인스티즈에서는 입덕 계기가 된 곡을 묻는 글에 댓글이 모였습니다. 뉴덕에서도 멤버들이 추천한 노래 중 취향에 맞았던 곡을 나눴습니다.",
+        "keywords": [
+          "입덕곡과 추천곡"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "뉴덕",
+          "인스티즈"
+        ]
+      }
+    ],
+    "overall_mood": "티켓과 굿즈를 기다리며 인터뷰와 노래 취향을 나누고 공연 준비를 이어간 하루였습니다."
   },
   "summary_sources": [
     "dcinside",
     "instiz",
     "newduck",
     "theqoo"
-  ]
+  ],
+  "summary_meta": {
+    "provider": "codex_subscription",
+    "completed_on_kst": "2026-11-30",
+    "generated_at": "2026-11-30T21:57:28.469911+09:00",
+    "basis": "post_titles_and_engagement"
+  }
 }

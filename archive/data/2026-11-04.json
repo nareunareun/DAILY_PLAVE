@@ -7496,13 +7496,64 @@
     "complete": true
   },
   "summary": {
-    "issues": [],
-    "overall_mood": "오늘은 AI 요약을 생성하지 못했습니다. (수집 데이터는 정상입니다.)"
+    "issues": [
+      {
+        "rank": 1,
+        "title": "HYPERDRIVE MD 공개",
+        "summary": "HYPERDRIVE 공식 MD 안내가 올라왔습니다. 인이어와 후속 굿즈를 살지, 총 구매 금액은 얼마나 될지 고민하는 글이 이어졌습니다.",
+        "keywords": [
+          "HYPERDRIVE MD 공개"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕",
+          "인스티즈"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "룸스프레이 선택",
+        "summary": "룸스프레이를 몇 개 살지와 무난한 향을 물었습니다. 제품을 어디에 사용할지와 구성품을 나누어 구매하는 방법도 이야기했습니다.",
+        "keywords": [
+          "룸스프레이 선택"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕",
+          "인스티즈"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "배송 지연·음식 후기",
+        "summary": "블래스트샵 마지막 이벤트 앨범 배송 지연을 확인했습니다. 노아의 볶음밥과 밀크티를 따라 먹은 후기 등 일상적인 대화도 이어졌습니다.",
+        "keywords": [
+          "배송 지연·음식 후기"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕"
+        ]
+      }
+    ],
+    "overall_mood": "새 MD 공개로 인이어와 룸스프레이 구매 고민이 모이고 배송과 지출을 점검했습니다."
   },
   "summary_sources": [
     "dcinside",
     "instiz",
     "newduck",
     "theqoo"
-  ]
+  ],
+  "summary_meta": {
+    "provider": "codex_subscription",
+    "completed_on_kst": "2026-11-30",
+    "generated_at": "2026-11-30T22:25:46.383930+09:00",
+    "basis": "post_titles_and_engagement"
+  }
 }

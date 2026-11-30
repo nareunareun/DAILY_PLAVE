@@ -6582,12 +6582,59 @@
     "complete": false
   },
   "summary": {
-    "issues": [],
-    "overall_mood": "오늘은 AI 요약을 생성하지 못했습니다. (수집 데이터는 정상입니다.)"
+    "issues": [
+      {
+        "rank": 1,
+        "title": "트랙 제목과 장르 기대",
+        "summary": "수록곡 제목 중 무엇이 끌리는지 의견을 나눴습니다. 보사노바 장르가 어느 곡일지와 이전에 나온 힌트를 두고 추측했습니다.",
+        "keywords": [
+          "트랙 제목과 장르 기대"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "YATAZ 세계관 소개",
+        "summary": "YATAZ 소개와 스폰서 로고 등 레이싱 설정이 공유됐습니다. 실제 팀이라면 어느 팀을 응원할지 이야기하며 콘셉트를 즐겼습니다.",
+        "keywords": [
+          "YATAZ 세계관 소개"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시",
+          "더쿠",
+          "뉴덕"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "라이브·총공 일정",
+        "summary": "밤비와 은호의 위버스 라이브를 함께 보는 글이 올라왔습니다. HYPERDRIVE 총공 스케줄과 앨범 프리뷰를 확인하며 발매를 준비했습니다.",
+        "keywords": [
+          "라이브·총공 일정"
+        ],
+        "hot_level": "warm",
+        "sources": [
+          "디시"
+        ]
+      }
+    ],
+    "overall_mood": "새 트랙과 YATAZ 소개를 두고 즐겁게 추측하며 라이브와 컴백 준비를 이어갔습니다."
   },
   "summary_sources": [
     "dcinside",
     "newduck",
     "theqoo"
-  ]
+  ],
+  "summary_meta": {
+    "provider": "codex_subscription",
+    "completed_on_kst": "2026-11-30",
+    "generated_at": "2026-11-30T22:12:54.001846+09:00",
+    "basis": "post_titles_and_engagement"
+  }
 }

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>떡밥 모아보기 · DAILY PLAVE</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="feed.css">
+  <script defer src="feed.js"></script>
+</head>
+<body>
+<nav class="plave-tabs" aria-label="메인 메뉴">
+  <a href="./">데일리</a><a href="#feed" aria-current="page">떡밥 모아보기</a>
+  <a href="#schedule">일정</a><a href="#saved">보관함</a>
+</nav>
+<main>
+  <header>
+    <div><a href="./" class="brand">DAILY PLAVE</a>
+    <h1>떡밥 모아보기</h1><p id="intro">놓친 소식을 한곳에서 만나보세요.</p></div>
+    <svg viewBox="0 0 218 124" aria-hidden="true">
+      <defs><linearGradient id="orb" x2=".8" y2="1"><stop stop-color="#fff"/><stop offset=".55" stop-color="#cfb4ff"/><stop offset="1" stop-color="#9064df"/></linearGradient></defs>
+      <g transform="rotate(-19 116 61)">
+        <ellipse cx="116" cy="61" rx="85" ry="18" fill="none" stroke="#aa83ed" stroke-width="4"/>
+        <circle cx="116" cy="61" r="43" fill="url(#orb)"/>
+        <path d="M31 61a85 18 0 0 0 170 0" stroke="#fff" fill="none" stroke-width="6"/>
+        <circle cx="45" cy="71" r="7" fill="#6daafa"/><circle cx="82" cy="78" r="7" fill="#9568db"/><circle cx="118" cy="79" r="7" fill="#ff97cb"/><circle cx="155" cy="77" r="7" fill="#ff737d"/><circle cx="190" cy="70" r="7" fill="#4c4463"/>
+      </g>
+      <path fill="#996bdc" d="M42 15q0 12 12 12-12 0-12 12 0-12-12-12 12 0 12-12M187 75q0 9 9 9-9 0-9 9 0-9-9-9 9 0 9-9"/>
+    </svg>
+  </header>
+  <section id="filters" aria-label="콘텐츠 필터">
+    <div class="line" id="members" role="group" aria-label="멤버"></div>
+    <div class="line">
+      <select id="period" aria-label="기간"><option value="1">오늘</option><option value="3">최근 3일</option><option selected value="7">최근 7일</option><option value="30">최근 30일</option><option value="day">날짜 선택</option><option value="all">전체 기간</option></select>
+      <input type="date" hidden id="day" aria-label="날짜">
+      <select id="kind" aria-label="분류"><option value="">전체 분류</option><option>라이브</option><option>숏폼</option><option>공식 콘텐츠</option><option>사진</option><option>멤버 소식</option><option>외부 출연</option><option>공지</option></select>
+      <select id="seen" aria-label="시청 여부"><option value="">전체 상태</option><option value="no">안 봤어요</option><option value="yes">봤어요</option></select>
+      <button id="reset">초기화</button>
+    </div>
+  </section>
+  <p id="warning" role="alert"></p>
+  <section id="picks" hidden><h2>✦ 오늘 이것만은 봐</h2><div id="featured"></div></section>
+  <section><h2 id="count" aria-live="polite">소식을 불러오고 있어요…</h2><div id="results"></div></section>
+  <footer>날짜와 시간은 한국 기준이에요. 저장·시청 기록은 이 브라우저에만 남아요.<br>
+  공식 유튜브와 일정표, 커뮤니티에 공유된 일부 소식을 모았어요. 위버스 등은 로그인이 필요할 수 있어요.<br>
+  <a href="https://plave.global/schedule">공식 일정</a> · <a href="https://weverse.io/plave/live">위버스 LIVE</a> · <a href="https://x.com/plave_official">X</a> · <a href="https://www.instagram.com/plave_official/">Instagram</a> · <a href="https://www.tiktok.com/@plave_official">TikTok</a></footer>
+</main>
+</body>
+</html>

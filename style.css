@@ -334,3 +334,10 @@
       direction: ltr;
       text-align: left;
     }
+
+.plave-tabs {
+  background:white; display:flex; justify-content:center; gap:clamp(18px,5vw,54px);
+  border-bottom:1px solid var(--border); font-size:clamp(13px,3.5vw,15px); font-weight:700;
+}
+.plave-tabs a { color:#71658c; text-decoration:none; padding:16px 0 13px; border-bottom:3px solid transparent; }
+.plave-tabs a:hover,.plave-tabs a[aria-current] { color:#7246bd; border-color:#9568db; }

@@ -139,6 +139,12 @@ def generate_html(posts_data, summary, archive_dates=None, is_archive_page=False
 </head>
 <body>
 
+  <nav class="plave-tabs" aria-label="메인 메뉴">
+    <a href="{'../' if is_archive_page else './'}" aria-current="page">데일리</a>
+    <a href="{'../' if is_archive_page else ''}feed.html">떡밥 모아보기</a>
+    <a href="{'../' if is_archive_page else ''}feed.html#schedule">일정</a>
+    <a href="{'../' if is_archive_page else ''}feed.html#saved">보관함</a>
+  </nav>
 <div class="hero">
   <h1>DAILY PLAVE</h1>
   <div class="hero-badge">{date} · 디시인사이드 {dc_total}개 · 더쿠 {theqoo_total}개 · 뉴덕 {newduck_total}개 · 인스티즈 {instiz_total}개</div>

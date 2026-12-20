@@ -1,0 +1,58 @@
+name: PLAVE content feed
+on:
+  schedule:
+    # 06:23, 13:23, 19:23, 22:23 KST
+    - cron: '23 21,4,10,13 * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: daily-plave-update
+  cancel-in-progress: false
+
+jobs:
+  feed:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      pages: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: pip install requests
+      - name: Update public schedule
+        id: schedule
+        continue-on-error: true
+        run: |
+          npm install --no-save playwright@1.56.1
+          npx playwright install --with-deps chromium
+          node collect_schedule.cjs
+      - name: Merge recaps and YouTube releases
+        id: feed
+        continue-on-error: true
+        run: python collect_feed.py
+      - name: Publish available updates
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python -m json.tool feed.json > /dev/null
+          python -m unittest discover -s tests -p test_content_feed.py
+          git add -- feed.json
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "github-actions[bot]@users.noreply.github.com"
+            git commit -m "Refresh PLAVE content and schedule"
+            gh auth setup-git
+            git push origin HEAD:main
+            gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent
+          fi
+      - name: Report unavailable sources
+        if: steps.schedule.outcome != 'success' || steps.feed.outcome != 'success'
+        run: exit 1

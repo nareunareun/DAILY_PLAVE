@@ -58,11 +58,11 @@
     "source": "공식 일정"
   },
   {
-    "id": "cal-2026-12-21-20:00-PLAVE LIVE 💙💜🩷❤️🖤",
-    "date": "2026-12-21",
-    "time": "20:00",
-    "title": "PLAVE LIVE 💙💜🩷❤️🖤",
+    "title": "Mr.ASTERUM은 누구?!🎉플레이브 6세대 MC 📊개표 방송💙💜🩷❤️🖤",
     "kind": "라이브",
+    "date": "2026-12-21",
+    "time": "22:17",
+    "id": "yt-yGhDPPeJQrw",
     "members": [
       "예준",
       "노아",
@@ -70,8 +70,8 @@
       "은호",
       "하민"
     ],
-    "url": "https://plave.global/schedule",
-    "source": "공식 일정"
+    "source": "YouTube",
+    "url": "https://www.youtube.com/watch?v=yGhDPPeJQrw"
   },
   {
     "title": "PLAVE's Advent Calendar DAY 21 🎄",
@@ -1121,15 +1121,5 @@
     "url": "https://www.instiz.net/name_enter/101063415&category=644",
     "kind": "라이브",
     "note": "은호의 ‘진짜늑대 TEST 02’ 위버스 라이브를 함께 보는 글에 반응이 모였습니다. 노래하는 모습과 댓글을 읽는 표정을 캡처해 나누고, 화면으로 더 가까이 만나는 느낌에 기뻐하는 글이 이어졌습니다."
-  },
-  {
-    "title": "6세대 MC 선발전 Mr.ASTERUM 후보자 토론회 및 개표 방송",
-    "kind": "공식 콘텐츠",
-    "date": "2026-10-19",
-    "time": "13:26",
-    "id": "yt-yGhDPPeJQrw",
-    "members": [],
-    "source": "YouTube",
-    "url": "https://www.youtube.com/watch?v=yGhDPPeJQrw"
   }
 ]

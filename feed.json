@@ -1,8 +1,8 @@
 [
   {
-    "id": "cal-2026-12-31-20:50-2026 MBC 가요대제전 💙💜🩷❤️🖤",
+    "id": "cal-2026-12-31-03:50-2026 MBC 가요대제전 💙💜🩷❤️🖤",
     "date": "2026-12-31",
-    "time": "20:50",
+    "time": "03:50",
     "title": "2026 MBC 가요대제전 💙💜🩷❤️🖤",
     "kind": "외부 출연",
     "members": [
@@ -12,16 +12,6 @@
       "은호",
       "하민"
     ],
-    "url": "https://plave.global/schedule",
-    "source": "공식 일정"
-  },
-  {
-    "id": "cal-2026-12-30-20:00-PLAVE LIVE",
-    "date": "2026-12-30",
-    "time": "20:00",
-    "title": "PLAVE LIVE",
-    "kind": "라이브",
-    "members": [],
     "url": "https://plave.global/schedule",
     "source": "공식 일정"
   },
@@ -42,9 +32,19 @@
     "source": "Weverse Shop"
   },
   {
-    "id": "cal-2026-12-24-20:00-PLAVE LIVE 💙💜🩷❤️🖤",
+    "id": "cal-2026-12-30-03:00-PLAVE LIVE",
+    "date": "2026-12-30",
+    "time": "03:00",
+    "title": "PLAVE LIVE",
+    "kind": "라이브",
+    "members": [],
+    "url": "https://plave.global/schedule",
+    "source": "공식 일정"
+  },
+  {
+    "id": "cal-2026-12-24-03:00-PLAVE LIVE 💙💜🩷❤️🖤",
     "date": "2026-12-24",
-    "time": "20:00",
+    "time": "03:00",
     "title": "PLAVE LIVE 💙💜🩷❤️🖤",
     "kind": "라이브",
     "members": [
@@ -99,22 +99,6 @@
     "url": "https://www.youtube.com/shorts/B60w9tzgQkI"
   },
   {
-    "title": "Mr.ASTERUM은 누구?!🎉플레이브 6세대 MC 📊개표 방송💙💜🩷❤️🖤",
-    "kind": "라이브",
-    "date": "2026-12-21",
-    "time": "20:00",
-    "id": "yt-yGhDPPeJQrw",
-    "members": [
-      "예준",
-      "노아",
-      "밤비",
-      "은호",
-      "하민"
-    ],
-    "source": "YouTube",
-    "url": "https://www.youtube.com/watch?v=yGhDPPeJQrw"
-  },
-  {
     "title": "PLAVE's Advent Calendar DAY 21 🎄",
     "kind": "숏폼",
     "date": "2026-12-21",
@@ -126,6 +110,22 @@
     ],
     "source": "YouTube",
     "url": "https://www.youtube.com/shorts/T_OPC3jnHZg"
+  },
+  {
+    "title": "Mr.ASTERUM은 누구?!🎉플레이브 6세대 MC 📊개표 방송💙💜🩷❤️🖤",
+    "kind": "라이브",
+    "date": "2026-12-21",
+    "time": "03:00",
+    "id": "yt-yGhDPPeJQrw",
+    "members": [
+      "예준",
+      "노아",
+      "밤비",
+      "은호",
+      "하민"
+    ],
+    "source": "YouTube",
+    "url": "https://www.youtube.com/watch?v=yGhDPPeJQrw"
   },
   {
     "id": "theqoo-4441103048",
@@ -329,10 +329,22 @@
     "url": "https://newduck.net/board_gLxy54/130411458?page=3"
   },
   {
+    "title": "PLAVE's Advent Calendar DAY 17 🎄",
+    "kind": "숏폼",
+    "date": "2026-12-17",
+    "time": "12:00",
+    "id": "yt-FEasxmaReh0",
+    "members": [
+      "밤비"
+    ],
+    "source": "YouTube",
+    "url": "https://www.youtube.com/shorts/FEasxmaReh0"
+  },
+  {
     "title": "플리 저 별로 바라는 거 없어요👓 플레이브 6세대 MC의 조건!🎤💙💜🩷❤️🖤",
     "kind": "라이브",
     "date": "2026-12-17",
-    "time": "20:00",
+    "time": "03:00",
     "id": "yt-1xvdlPOVvRE",
     "members": [
       "예준",
@@ -344,18 +356,6 @@
     "source": "YouTube",
     "url": "https://www.youtube.com/watch?v=1xvdlPOVvRE",
     "note": "플레이브의 6세대 MC 선발전 라이브를 함께 보는 글에 인스티즈에서 5천 개, 디시에서 1천 개가 넘는 댓글이 달렸습니다. ‘Mr. ASTERUM’ 팬 투표 안내가 공유되자 후보 토론을 보고 마음을 정했는지 서로 묻고, 뉴덕에서는 출구조사를 자처한 글도 등장했습니다."
-  },
-  {
-    "title": "PLAVE's Advent Calendar DAY 17 🎄",
-    "kind": "숏폼",
-    "date": "2026-12-17",
-    "time": "12:00",
-    "id": "yt-FEasxmaReh0",
-    "members": [
-      "밤비"
-    ],
-    "source": "YouTube",
-    "url": "https://www.youtube.com/shorts/FEasxmaReh0"
   },
   {
     "id": "we-2026-12-17하민",
@@ -448,20 +448,6 @@
     "url": "https://theqoo.net/plave/4437677409?page=10"
   },
   {
-    "id": "we-2026-12-15노아",
-    "date": "2026-12-15",
-    "time": "22:24",
-    "title": "WEVERSE LIVE 💜",
-    "kind": "라이브",
-    "members": [
-      "노아"
-    ],
-    "url": "https://weverse.io/plave/live/3-244934927?hl=ko",
-    "source": "Weverse",
-    "discussion": "https://www.instiz.net/name_enter/101288663&category=644",
-    "note": "노아의 위버스 라이브를 함께 보는 글에 인스티즈에서 1천 개가 넘는 댓글이 달렸고, 디시에서도 실시간 대화가 이어졌습니다. 팬들은 노아가 무엇을 먹는지 궁금해하고, 우니가 싫어 발을 동동 구르는 모습을 보며 웃었습니다."
-  },
-  {
     "title": "[BEHIND] [KEEP IT MANIC] 🌌 월드 투어 비하인드 #4",
     "kind": "공식 콘텐츠",
     "date": "2026-12-15",
@@ -490,6 +476,20 @@
     "url": "https://www.youtube.com/shorts/6QdYDkHq8lU"
   },
   {
+    "id": "we-2026-12-15노아",
+    "date": "2026-12-15",
+    "time": "05:24",
+    "title": "WEVERSE LIVE 💜",
+    "kind": "라이브",
+    "members": [
+      "노아"
+    ],
+    "url": "https://weverse.io/plave/live/3-244934927?hl=ko",
+    "source": "Weverse",
+    "discussion": "https://www.instiz.net/name_enter/101288663&category=644",
+    "note": "노아의 위버스 라이브를 함께 보는 글에 인스티즈에서 1천 개가 넘는 댓글이 달렸고, 디시에서도 실시간 대화가 이어졌습니다. 팬들은 노아가 무엇을 먹는지 궁금해하고, 우니가 싫어 발을 동동 구르는 모습을 보며 웃었습니다."
+  },
+  {
     "title": "[플레젠트] Mr.ASTERUM! 6세대 MC 선발전 후보 홍보 영상 🎙️｜PL:SENT 🎁",
     "kind": "공식 콘텐츠",
     "date": "2026-12-14",
@@ -507,8 +507,20 @@
   },
   {
     "date": "2026-12-14",
+    "kind": "숏폼",
+    "time": "12:00",
+    "title": "PLAVE's Advent Calendar DAY 14 🎄",
+    "id": "yt-ItyNmibqJC8",
+    "members": [
+      "은호"
+    ],
+    "source": "YouTube",
+    "url": "https://www.youtube.com/shorts/ItyNmibqJC8"
+  },
+  {
+    "date": "2026-12-14",
     "kind": "라이브",
-    "time": "20:00",
+    "time": "03:00",
     "title": "플리 그동안 어떻게 지냈슈? 아스테룸 🔫힐링(?) 사우나♨️ 라이브💙💜🩷❤️🖤",
     "id": "yt-VETTWSE97zA",
     "members": [
@@ -521,18 +533,6 @@
     "source": "YouTube",
     "url": "https://www.youtube.com/watch?v=VETTWSE97zA",
     "note": "‘다같이 폭포 맞으러 갑시다’ 라이브를 함께 보던 팬들은 폭포에 들어간 밤비의 옷 색깔과 불가마 온도 변화까지 눈여겨봤습니다. 찜질방에서 즐겨 찾는 곳과 1인 사우나 경험을 나누거나 은호의 루미큐브 이야기에 반가워하는 글도 올라왔습니다."
-  },
-  {
-    "date": "2026-12-14",
-    "kind": "숏폼",
-    "time": "12:00",
-    "title": "PLAVE's Advent Calendar DAY 14 🎄",
-    "id": "yt-ItyNmibqJC8",
-    "members": [
-      "은호"
-    ],
-    "source": "YouTube",
-    "url": "https://www.youtube.com/shorts/ItyNmibqJC8"
   },
   {
     "id": "theqoo-4436512568",
@@ -620,9 +620,22 @@
     "url": "https://www.youtube.com/shorts/wsnh_ag_I9k"
   },
   {
-    "id": "we-2026-12-11은호-하민-17:33",
     "date": "2026-12-11",
-    "time": "17:33",
+    "kind": "숏폼",
+    "time": "11:00",
+    "title": "PLAVE's Advent Calendar DAY 11 🎄",
+    "id": "yt-Qe696niJi7Y",
+    "members": [
+      "예준",
+      "은호"
+    ],
+    "source": "YouTube",
+    "url": "https://www.youtube.com/shorts/Qe696niJi7Y"
+  },
+  {
+    "id": "we-2026-12-11은호-하민-00:33",
+    "date": "2026-12-11",
+    "time": "00:33",
     "title": "WEVERSE LIVE ❤️🖤",
     "kind": "라이브",
     "members": [
@@ -637,7 +650,7 @@
   {
     "id": "we-2026-12-11은호-하민",
     "date": "2026-12-11",
-    "time": "17:17",
+    "time": "00:17",
     "title": "WEVERSE LIVE ❤️🖤",
     "kind": "라이브",
     "members": [
@@ -648,19 +661,6 @@
     "source": "Weverse",
     "discussion": "https://www.instiz.net/name_enter/101255784&category=644",
     "note": "은호와 하민의 위버스 라이브를 함께 보는 글에 댓글이 모였습니다. 팬들은 은호의 웃음소리와 채팅을 읽을 때의 표정, 두 멤버가 어울리는 모습을 보며 웃음을 나눴습니다."
-  },
-  {
-    "date": "2026-12-11",
-    "kind": "숏폼",
-    "time": "11:00",
-    "title": "PLAVE's Advent Calendar DAY 11 🎄",
-    "id": "yt-Qe696niJi7Y",
-    "members": [
-      "예준",
-      "은호"
-    ],
-    "source": "YouTube",
-    "url": "https://www.youtube.com/shorts/Qe696niJi7Y"
   },
   {
     "date": "2026-12-10",
@@ -684,32 +684,6 @@
     ],
     "source": "YouTube",
     "url": "https://www.youtube.com/shorts/uLkWh6Syl6I"
-  },
-  {
-    "id": "we-2026-12-09은호",
-    "date": "2026-12-09",
-    "time": "20:45",
-    "title": "WEVERSE LIVE ❤️",
-    "kind": "라이브",
-    "members": [
-      "은호"
-    ],
-    "url": "https://weverse.io/plave/live/2-182046298?hl=ko",
-    "source": "Weverse",
-    "discussion": "https://www.instiz.net/name_enter/101245555&category=644"
-  },
-  {
-    "id": "we-2026-12-09하민",
-    "date": "2026-12-09",
-    "time": "18:59",
-    "title": "WEVERSE LIVE 🖤",
-    "kind": "라이브",
-    "members": [
-      "하민"
-    ],
-    "url": "https://weverse.io/plave/live/4-244764760?hl=ko",
-    "source": "Weverse",
-    "discussion": "https://www.instiz.net/name_enter/101244904&category=644"
   },
   {
     "date": "2026-12-09",
@@ -749,17 +723,41 @@
     "url": "https://www.youtube.com/shorts/Ec3kavS0hWk"
   },
   {
+    "id": "we-2026-12-09은호",
+    "date": "2026-12-09",
+    "time": "03:45",
+    "title": "WEVERSE LIVE ❤️",
+    "kind": "라이브",
+    "members": [
+      "은호"
+    ],
+    "url": "https://weverse.io/plave/live/2-182046298?hl=ko",
+    "source": "Weverse",
+    "discussion": "https://www.instiz.net/name_enter/101245555&category=644"
+  },
+  {
+    "id": "we-2026-12-09하민",
+    "date": "2026-12-09",
+    "time": "01:59",
+    "title": "WEVERSE LIVE 🖤",
+    "kind": "라이브",
+    "members": [
+      "하민"
+    ],
+    "url": "https://weverse.io/plave/live/4-244764760?hl=ko",
+    "source": "Weverse",
+    "discussion": "https://www.instiz.net/name_enter/101244904&category=644"
+  },
+  {
     "id": "we-2026-12-09예준",
     "date": "2026-12-09",
-    "time": "07:00",
-    "title": "WEVERSE LIVE 💙",
-    "kind": "라이브",
+    "title": "WEVERSE LIVE",
     "members": [
       "예준"
     ],
-    "url": "https://weverse.io/plave/live/2-182038862?hl=ko",
-    "source": "Weverse",
-    "discussion": "https://www.instiz.net/name_enter/101240900&category=644"
+    "source": "인스티즈",
+    "url": "https://www.instiz.net/name_enter/101240900&category=644",
+    "kind": "라이브"
   },
   {
     "date": "2026-12-08",
@@ -814,6 +812,18 @@
     "url": "https://www.youtube.com/shorts/mLsBUDhZu68"
   },
   {
+    "id": "we-2026-12-08예준",
+    "date": "2026-12-08",
+    "time": "14:00",
+    "title": "WEVERSE LIVE 💙",
+    "kind": "라이브",
+    "members": [
+      "예준"
+    ],
+    "url": "https://weverse.io/plave/live/2-182038862?hl=ko",
+    "source": "Weverse"
+  },
+  {
     "date": "2026-12-08",
     "kind": "숏폼",
     "time": "12:00",
@@ -856,19 +866,6 @@
     "url": "https://theqoo.net/plave/4430654619?page=7"
   },
   {
-    "id": "we-2026-12-06밤비",
-    "date": "2026-12-06",
-    "time": "21:47",
-    "title": "WEVERSE LIVE 🩷",
-    "kind": "라이브",
-    "members": [
-      "밤비"
-    ],
-    "url": "https://weverse.io/plave/live/3-244662779",
-    "source": "Weverse",
-    "discussion": "https://www.instiz.net/name_enter/101220858&category=644"
-  },
-  {
     "date": "2026-12-06",
     "kind": "공식 콘텐츠",
     "time": "20:00",
@@ -877,32 +874,6 @@
     "members": [],
     "source": "YouTube",
     "url": "https://www.youtube.com/watch?v=kPBxsaVX8ek"
-  },
-  {
-    "id": "we-2026-12-06하민",
-    "date": "2026-12-06",
-    "time": "18:07",
-    "title": "WEVERSE LIVE 🖤",
-    "kind": "라이브",
-    "members": [
-      "하민"
-    ],
-    "url": "https://weverse.io/plave/live/3-244657465",
-    "source": "Weverse",
-    "discussion": "https://www.instiz.net/name_enter/101217371&category=644"
-  },
-  {
-    "id": "we-2026-12-06예준",
-    "date": "2026-12-06",
-    "time": "14:36",
-    "title": "WEVERSE LIVE 💙",
-    "kind": "라이브",
-    "members": [
-      "예준"
-    ],
-    "url": "https://weverse.io/plave/live/0-181969958",
-    "source": "Weverse",
-    "discussion": "https://www.instiz.net/name_enter/101216088&category=644"
   },
   {
     "date": "2026-12-06",
@@ -915,6 +886,55 @@
     ],
     "source": "YouTube",
     "url": "https://www.youtube.com/shorts/ebdd4i0Ohhk"
+  },
+  {
+    "id": "we-2026-12-06밤비",
+    "date": "2026-12-06",
+    "time": "04:47",
+    "title": "WEVERSE LIVE 🩷",
+    "kind": "라이브",
+    "members": [
+      "밤비"
+    ],
+    "url": "https://weverse.io/plave/live/3-244662779",
+    "source": "Weverse",
+    "discussion": "https://www.instiz.net/name_enter/101220858&category=644"
+  },
+  {
+    "id": "we-2026-12-06하민",
+    "date": "2026-12-06",
+    "time": "01:07",
+    "title": "WEVERSE LIVE 🖤",
+    "kind": "라이브",
+    "members": [
+      "하민"
+    ],
+    "url": "https://weverse.io/plave/live/3-244657465",
+    "source": "Weverse",
+    "discussion": "https://www.instiz.net/name_enter/101217371&category=644"
+  },
+  {
+    "id": "we-2026-12-06예준",
+    "date": "2026-12-06",
+    "title": "WEVERSE LIVE",
+    "members": [
+      "예준"
+    ],
+    "source": "인스티즈",
+    "url": "https://www.instiz.net/name_enter/101216088&category=644",
+    "kind": "라이브"
+  },
+  {
+    "id": "we-2026-12-05예준",
+    "date": "2026-12-05",
+    "time": "21:36",
+    "title": "WEVERSE LIVE 💙",
+    "kind": "라이브",
+    "members": [
+      "예준"
+    ],
+    "url": "https://weverse.io/plave/live/0-181969958",
+    "source": "Weverse"
   },
   {
     "date": "2026-12-05",
@@ -941,7 +961,7 @@
   {
     "id": "yt-jfChPRp01bE",
     "date": "2026-12-02",
-    "time": "20:00",
+    "time": "03:00",
     "title": "MBC FM4U 김이나의 별이 빛나는 밤에 💙💜",
     "kind": "외부 출연",
     "members": [
@@ -950,20 +970,6 @@
     ],
     "url": "https://youtu.be/jfChPRp01bE?si=uP1fU5Aigr9McNlA",
     "source": "공식 일정"
-  },
-  {
-    "id": "we-2026-12-01밤비",
-    "date": "2026-12-01",
-    "time": "22:28",
-    "title": "WEVERSE LIVE 🩷",
-    "kind": "라이브",
-    "members": [
-      "밤비"
-    ],
-    "url": "https://weverse.io/plave/live/1-181879246?hl=ko",
-    "source": "Weverse",
-    "discussion": "https://www.instiz.net/name_enter/101181831&category=644",
-    "note": "인스티즈에서는 밤비의 위버스 라이브를 함께 보는 실시간 글에 많은 댓글이 모였습니다. 티켓팅 이야기가 이어지는 가운데 멤버의 라이브를 함께 즐기는 자리도 마련됐습니다."
   },
   {
     "date": "2026-12-01",
@@ -980,6 +986,20 @@
     ],
     "source": "YouTube",
     "url": "https://www.youtube.com/watch?v=zpdq8cdYxD0"
+  },
+  {
+    "id": "we-2026-12-01밤비",
+    "date": "2026-12-01",
+    "time": "05:28",
+    "title": "WEVERSE LIVE 🩷",
+    "kind": "라이브",
+    "members": [
+      "밤비"
+    ],
+    "url": "https://weverse.io/plave/live/1-181879246?hl=ko",
+    "source": "Weverse",
+    "discussion": "https://www.instiz.net/name_enter/101181831&category=644",
+    "note": "인스티즈에서는 밤비의 위버스 라이브를 함께 보는 실시간 글에 많은 댓글이 모였습니다. 티켓팅 이야기가 이어지는 가운데 멤버의 라이브를 함께 즐기는 자리도 마련됐습니다."
   },
   {
     "id": "theqoo-4423307691",

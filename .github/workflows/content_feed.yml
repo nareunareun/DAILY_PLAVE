@@ -11,19 +11,20 @@ concurrency:
 
 jobs:
   feed:
-    runs-on: ubuntu-latest
+    # Playwright 1.56.1 has Chromium builds for Ubuntu 24.04, not 26.04.
+    runs-on: ubuntu-24.04
     timeout-minutes: 10
     permissions:
       contents: write
       pages: write
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
         with:
           persist-credentials: false
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.11'
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v6
         with:
           node-version: '22'
       - run: pip install requests
@@ -55,4 +56,6 @@ jobs:
           fi
       - name: Report unavailable sources
         if: steps.schedule.outcome != 'success' || steps.feed.outcome != 'success'
-        run: exit 1
+        run: |
+          echo "::error::Official schedule: ${{ steps.schedule.outcome }} | YouTube and recap merge: ${{ steps.feed.outcome }}"
+          exit 1

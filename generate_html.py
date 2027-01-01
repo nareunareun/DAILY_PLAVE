@@ -124,10 +124,10 @@ def generate_html(posts_data, summary, archive_dates=None, is_archive_page=False
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>DAILY PLAVE</title>
-  <link rel="stylesheet" href="{root}daily.css?v=20270101-v2">
+  <link rel="stylesheet" href="{root}daily.css?v=20270102-v201">
   <script defer src="{root}archive/dates.js"></script>
   <script defer src="{root}highlights.js"></script>
-  <script defer src="{root}daily.js?v=20270101-v2"></script>
+  <script defer src="{root}daily.js?v=20270102-v201"></script>
 </head>
 <body>
 <div id="sky" aria-hidden="true"></div>

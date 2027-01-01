@@ -1,0 +1,27 @@
+name: Check code and published archive
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/checkout@v6
+        with:
+          ref: gh-pages
+          path: site
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements-test.txt
+      - run: python -m unittest discover -s tests
+      - run: python codex_summary.py status
+      - run: |
+          date=$(ls site/archive/data/????-??-??.json | sort | tail -1)
+          python archive_health.py candidate --date "$(basename "$date" .json)"
+          python archive_health.py remote --date "$(basename "$date" .json)"

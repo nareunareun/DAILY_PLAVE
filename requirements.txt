@@ -1,0 +1,6 @@
+anthropic>=0.40.0
+requests
+beautifulsoup4
+cloudscraper
+curl_cffi>=0.13,<0.15
+python-dotenv

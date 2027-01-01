@@ -1,0 +1,17 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+posts.json
+summary.json
+*.egg-info/
+.last_run_status.json
+
+# Local maintenance evidence; never publish private review artifacts.
+/maintenance/local-review/
+/.runtime-packages/
+/newduck_probe.html
+/schedule.json
+
+/site/
+/node_modules/

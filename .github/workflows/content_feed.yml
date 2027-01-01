@@ -1,0 +1,70 @@
+name: PLAVE content feed
+on:
+  schedule:
+    # 06:23, 13:23, 19:23, 22:23 KST
+    - cron: '23 21,4,10,13 * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: daily-plave-update
+  cancel-in-progress: false
+
+jobs:
+  feed:
+    # Playwright 1.56.1 has Chromium builds for Ubuntu 24.04, not 26.04.
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      pages: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+      - name: Checkout deployment data
+        uses: actions/checkout@v6
+        with:
+          ref: gh-pages
+          path: site
+          fetch-depth: 0
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '22'
+      - run: pip install requests beautifulsoup4
+      - name: Update public schedule
+        id: schedule
+        continue-on-error: true
+        run: |
+          npm install --no-save playwright@1.56.1
+          npx playwright install --with-deps chromium
+          TZ=Asia/Seoul node collect_schedule.cjs
+      - name: Merge recaps and YouTube releases
+        id: feed
+        continue-on-error: true
+        env:
+          SCHEDULE_FAILED: ${{ steps.schedule.outcome != 'success' }}
+        run: python collect_feed.py
+      - name: Publish available updates
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python -m json.tool site/feed.json > /dev/null
+          python -m unittest discover -s tests -p test_content_feed.py
+          git -C site add -- feed.json
+          if ! git -C site diff --cached --quiet; then
+            git -C site config user.name "github-actions[bot]"
+            git -C site config user.email "github-actions[bot]@users.noreply.github.com"
+            git -C site commit -m "Refresh PLAVE content and schedule"
+            git -C site pull --rebase origin gh-pages
+            python -m unittest discover -s tests -p test_content_feed.py
+            git -C site push origin HEAD:gh-pages
+            gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent
+          fi
+      - name: Report unavailable sources
+        if: steps.schedule.outcome != 'success' || steps.feed.outcome != 'success'
+        run: |
+          echo "::error::Official schedule: ${{ steps.schedule.outcome }} | YouTube and recap merge: ${{ steps.feed.outcome }}"
+          exit 1

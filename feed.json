@@ -10,9 +10,9 @@
     "source": "공식 일정"
   },
   {
-    "id": "cal-2027-01-28-20:00-PLAVE LIVE",
+    "id": "cal-2027-01-28-03:00-PLAVE LIVE",
     "date": "2027-01-28",
-    "time": "20:00",
+    "time": "03:00",
     "title": "PLAVE LIVE",
     "kind": "라이브",
     "members": [],
@@ -20,9 +20,9 @@
     "source": "공식 일정"
   },
   {
-    "id": "cal-2027-01-26-20:00-PLAVE LIVE",
+    "id": "cal-2027-01-26-03:00-PLAVE LIVE",
     "date": "2027-01-26",
-    "time": "20:00",
+    "time": "03:00",
     "title": "PLAVE LIVE",
     "kind": "라이브",
     "members": [],
@@ -30,9 +30,9 @@
     "source": "공식 일정"
   },
   {
-    "id": "cal-2027-01-24-17:00-[KEEP IT MANIC] Encore",
+    "id": "cal-2027-01-24-00:00-[KEEP IT MANIC] Encore",
     "date": "2027-01-24",
-    "time": "17:00",
+    "time": "00:00",
     "title": "[KEEP IT MANIC] Encore",
     "kind": "공지",
     "members": [],
@@ -40,9 +40,9 @@
     "source": "공식 일정"
   },
   {
-    "id": "cal-2027-01-23-18:00-[KEEP IT MANIC] Encore",
+    "id": "cal-2027-01-23-01:00-[KEEP IT MANIC] Encore",
     "date": "2027-01-23",
-    "time": "18:00",
+    "time": "01:00",
     "title": "[KEEP IT MANIC] Encore",
     "kind": "공지",
     "members": [],
@@ -50,9 +50,9 @@
     "source": "공식 일정"
   },
   {
-    "id": "cal-2027-01-22-19:00-[KEEP IT MANIC] Encore",
+    "id": "cal-2027-01-22-02:00-[KEEP IT MANIC] Encore",
     "date": "2027-01-22",
-    "time": "19:00",
+    "time": "02:00",
     "title": "[KEEP IT MANIC] Encore",
     "kind": "공지",
     "members": [],
@@ -60,9 +60,9 @@
     "source": "공식 일정"
   },
   {
-    "id": "cal-2027-01-07-20:00-PLAVE LIVE 💙💜🩷❤️🖤",
+    "id": "cal-2027-01-07-03:00-PLAVE LIVE 💙💜🩷❤️🖤",
     "date": "2027-01-07",
-    "time": "20:00",
+    "time": "03:00",
     "title": "PLAVE LIVE 💙💜🩷❤️🖤",
     "kind": "라이브",
     "members": [
@@ -76,9 +76,9 @@
     "source": "공식 일정"
   },
   {
-    "id": "cal-2027-01-04-20:00-PLAVE LIVE 💙💜🩷❤️🖤",
+    "id": "cal-2027-01-04-03:00-PLAVE LIVE 💙💜🩷❤️🖤",
     "date": "2027-01-04",
-    "time": "20:00",
+    "time": "03:00",
     "title": "PLAVE LIVE 💙💜🩷❤️🖤",
     "kind": "라이브",
     "members": [
@@ -137,7 +137,8 @@
     "kind": "사진",
     "members": [],
     "source": "뉴덕",
-    "url": "https://newduck.net/board_gLxy54/130697127?page=7"
+    "url": "https://newduck.net/board_gLxy54/130697127?page=7",
+    "checked": "2027-01-02"
   },
   {
     "title": "플리야 내년에도 함께하자!🫶 2026 연말정산🎞️ & 노래방 뒤풀이🪩💙💜🩷❤️🖤",
@@ -185,7 +186,8 @@
       "하민"
     ],
     "source": "더쿠",
-    "url": "https://theqoo.net/plave/4447066581?page=2"
+    "url": "https://theqoo.net/plave/4447066581?page=2",
+    "checked": "2027-01-02"
   },
   {
     "title": "[BEHIND] [KEEP IT MANIC] 🌌 월드 투어 비하인드 #6",

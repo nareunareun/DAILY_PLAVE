@@ -69,7 +69,7 @@ function highlight(i){
  let found=false;
  document.querySelectorAll('.issue').forEach((el,j)=>{el.classList.toggle('chosen',j===selected);el.querySelector('button').setAttribute('aria-pressed',j===selected)});
  document.querySelectorAll('tbody tr').forEach(tr=>{let link=tr.querySelector('a'),t=clean(link.textContent),hit=urls.has(link.getAttribute('href'))||keys.some(k=>t.includes(k));tr.classList.toggle('match',hit);if(hit)found=true});
- $('#status').innerHTML=!story?'':(found?'관련 글을 보라색으로 표시했어요':'TOP 15에 관련 글이 없어요')+'<button onclick="highlight(selected)">해제</button>';
+ $('#status').innerHTML=!story?'':(found?'관련 글을 보라색으로 표시했어요':'인기글 TOP 15에 관련 글이 없어요')+'<button onclick="highlight(selected)">해제</button>';
 }
 function platform(url, label){
     const host = /^https:\/\/([^/]+)/i.exec(url)?.[1].toLowerCase();
@@ -89,7 +89,7 @@ return Object.entries(days[date][4]).map(([k,rows],i)=>`<section class="box"><h3
 function chips(group,labels,value){return `<div class="filters">${labels.map((x,i)=>`<button class="${i===value?'sel':''}" aria-pressed="${i===value}" onclick="${group}(${i})">${x}</button>`).join('')}</div>`}
 function other(i){
 member=i;let extras=days[date][3],matches=extras.filter(f=>!i||f[3].includes(names[i]));
-$('#other').innerHTML=`<div class="between newshead"><h2>그 밖의 소식</h2>${chips('other',names,i)}</div>`+(matches.map(([t,s,u,m,k])=>a(u,`<span class="kind">${esc(k)}</span><b>${esc(t)}</b><span class="people">${m.length===5?'완전체':m.map(esc).join(' · ')}</span><span class="origin">${esc(platform(u,s))}${u?"":" · 기록"}</span>`,'newsrow')).join('')||'<p class="empty">이 날짜에 '+(i?names[i]+' 태그가 있는 ':'')+'추가 소식이 없어요.</p>')
+$('#other').innerHTML=`<div class="between newshead"><h2>그 밖의 소식</h2>${chips('other',names,i)}</div>`+(matches.map(([t,s,u,m,k])=>a(u,`<span class="kind">${esc(k)}</span><b>${esc(t)}</b><span class="people">${m.length===5?'완전체':m.map(esc).join(' · ')}</span><span class="origin">${esc(platform(u,s))}${u?"":" · 기록"}</span>`,'newsrow')).join('')||'<p class="empty">이날은 '+(i?names[i]+' 관련 ':'')+'추가 소식이 없어요.</p>')
 }
 function render(){
 let [counts,intro,stories,extras]=days[date],ix=dates.indexOf(date);

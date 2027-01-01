@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DAILY PLAVE</title>
+  <link rel="stylesheet" href="../daily.css?v=20270101-v2">
+  <script defer src="../archive/dates.js"></script>
+  <script defer src="../highlights.js"></script>
+  <script defer src="../daily.js?v=20270101-v2"></script>
+</head>
+<body>
+<div id="sky" aria-hidden="true"></div>
+<main id="daily-source">
+<div class="hero">
+  <h1>DAILY PLAVE</h1>
+  <div class="hero-badge">2026년 07월 20일 · 디시인사이드 62개 · 더쿠 1283개 · 뉴덕 436개 · 인스티즈 450개</div>
+  <div class="mood-bar">
+    <strong>DAILY RECAP · </strong>특별한 라이브 방송 컨텐츠와 아카이브북 발매로 들뜬 분위기 속에서, 높은 가격대에 대한 고민과 함께 긍정적인 기대감이 섞여있는 상태입니다.
+  </div>
+
+  <div class="archive-nav">
+    <select id="archive-sel">
+      <option value="../index.html">LATEST</option>
+      <option value="2026-07-20.html" selected>2026-07-20</option>
+      <option value="2026-07-19.html">2026-07-19</option>
+      <option value="2026-07-18.html">2026-07-18</option>
+      <option value="2026-07-17.html">2026-07-17</option>
+      <option value="2026-07-16.html">2026-07-16</option>
+      <option value="2026-07-15.html">2026-07-15</option>
+      <option value="2026-07-14.html">2026-07-14</option>
+      <option value="2026-07-13.html">2026-07-13</option>
+      <option value="2026-07-12.html">2026-07-12</option>
+      <option value="2026-07-11.html">2026-07-11</option>
+      <option value="2026-07-10.html">2026-07-10</option>
+      <option value="2026-07-09.html">2026-07-09</option>
+      <option value="2026-07-08.html">2026-07-08</option>
+      <option value="2026-07-07.html">2026-07-07</option>
+      <option value="2026-07-06.html">2026-07-06</option>
+      <option value="2026-07-05.html">2026-07-05</option>
+      <option value="2026-07-04.html">2026-07-04</option>
+      <option value="2026-07-03.html">2026-07-03</option>
+      <option value="2026-07-02.html">2026-07-02</option>
+      <option value="2026-07-01.html">2026-07-01</option>
+      <option value="2026-06-30.html">2026-06-30</option>
+      <option value="2026-06-29.html">2026-06-29</option>
+      <option value="2026-06-28.html">2026-06-28</option>
+      <option value="2026-06-27.html">2026-06-27</option>
+      <option value="2026-06-26.html">2026-06-26</option>
+      <option value="2026-06-25.html">2026-06-25</option>
+      <option value="2026-06-24.html">2026-06-24</option>
+      <option value="2026-06-23.html">2026-06-23</option>
+      <option value="2026-06-22.html">2026-06-22</option>
+      <option value="2026-06-21.html">2026-06-21</option>
+      <option value="2026-06-20.html">2026-06-20</option>
+      <option value="2026-06-19.html">2026-06-19</option>
+      <option value="2026-06-18.html">2026-06-18</option>
+      <option value="2026-06-17.html">2026-06-17</option>
+      <option value="2026-06-16.html">2026-06-16</option>
+      <option value="2026-06-15.html">2026-06-15</option>
+      <option value="2026-06-14.html">2026-06-14</option>
+      <option value="2026-06-13.html">2026-06-13</option>
+      <option value="2026-06-12.html">2026-06-12</option>
+      <option value="2026-06-11.html">2026-06-11</option>
+      <option value="2026-06-10.html">2026-06-10</option>
+      <option value="2026-06-09.html">2026-06-09</option>
+      <option value="2026-06-08.html">2026-06-08</option>
+      <option value="2026-06-07.html">2026-06-07</option>
+      <option value="2026-06-06.html">2026-06-06</option>
+      <option value="2026-06-05.html">2026-06-05</option>
+      <option value="2026-06-04.html">2026-06-04</option>
+      <option value="2026-06-03.html">2026-06-03</option>
+      <option value="2026-06-02.html">2026-06-02</option>
+      <option value="2026-06-01.html">2026-06-01</option>
+      <option value="2026-05-31.html">2026-05-31</option>
+      <option value="2026-05-30.html">2026-05-30</option>
+      <option value="2026-05-29.html">2026-05-29</option>
+      <option value="2026-05-28.html">2026-05-28</option>
+      <option value="2026-05-27.html">2026-05-27</option>
+      <option value="2026-05-26.html">2026-05-26</option>
+      <option value="2026-05-25.html">2026-05-25</option>
+      <option value="2026-05-24.html">2026-05-24</option>
+      <option value="2026-05-23.html">2026-05-23</option>
+      <option value="2026-05-22.html">2026-05-22</option>
+      <option value="2026-05-21.html">2026-05-21</option>
+      <option value="2026-05-20.html">2026-05-20</option>
+      <option value="2026-05-19.html">2026-05-19</option>
+      <option value="2026-05-18.html">2026-05-18</option>
+      <option value="2026-05-17.html">2026-05-17</option>
+      <option value="2026-05-16.html">2026-05-16</option>
+      <option value="2026-05-15.html">2026-05-15</option>
+      <option value="2026-05-14.html">2026-05-14</option>
+    </select>
+  </div>
+</div>
+
+<div class="container">
+
+  <div class="section-title">이슈 요약</div>
+  <div class="issues-grid">
+    
+        <div class="issue-card" data-keywords="아카이브북,73000원,양장본,세계관 설정집">
+          <div class="source-chips"><span class="source-chip chip-dc">디시</span><span class="source-chip chip-theqoo">더쿠</span><span class="source-chip chip-newduck">뉴덕</span><span class="source-chip chip-instiz">인티</span></div>
+          <h3 class="issue-title">아카이브북 발매 &amp; 가격 논의</h3>
+          <p class="issue-summary">플레이브의 &#x27;PLAVE: The Children of ASTERUM&#x27; 아카이브북이 73,000원 가격에 발매되면서 팬들 사이에서 구매 여부에 대한 활발한 논의가 이루어지고 있습니다. 양장본 2권, 400페이지, 포카 10장, 엽서 1장으로 구성되어 있으며, 높은 가격에 망설이는 팬들과 세계관 설정을 담고 있어 의미가 있다는 팬들의 의견이 대립하고 있습니다.</p>
+        </div>
+        <div class="issue-card" data-keywords="라이브방송,로판,특별 컨텐츠,의상">
+          <div class="source-chips"><span class="source-chip chip-dc">디시</span><span class="source-chip chip-theqoo">더쿠</span><span class="source-chip chip-newduck">뉴덕</span><span class="source-chip chip-instiz">인티</span></div>
+          <h3 class="issue-title">라이브방송 특별 컨텐츠 화제</h3>
+          <p class="issue-summary">7월 20일 라이브 방송에서 플레이브가 &#x27;외계인인데 로판 남주가 되었습니다&#x27;라는 주제로 진행한 방송이 2,000건 이상의 댓글을 기록하며 큰 화제가 되었습니다. 방송 중 특별한 의상, 캐릭터 표현, 그리고 예준의 드로잉 등이 팬들의 웃음을 자아냈습니다.</p>
+        </div>
+        <div class="issue-card" data-keywords="커버곡,M!LK,차트,Sukisugite METSU">
+          <div class="source-chips"><span class="source-chip chip-theqoo">더쿠</span><span class="source-chip chip-instiz">인티</span></div>
+          <h3 class="issue-title">M!LK 곡 커버 차트 성공</h3>
+          <p class="issue-summary">플레이브가 &#x27;好きすぎて滅!(Sukisugite METSU!)&#x27; 곡을 커버하여 일간 차트 19위에 올라 성공적인 성과를 거두었습니다. 팬들 사이에서 커버 곡의 품질과 매력이 긍정적으로 평가되고 있습니다.</p>
+        </div>
+        <div class="issue-card" data-keywords="예준 디자인,의상,콘서트,9월">
+          <div class="source-chips"><span class="source-chip chip-dc">디시</span><span class="source-chip chip-theqoo">더쿠</span><span class="source-chip chip-newduck">뉴덕</span><span class="source-chip chip-instiz">인티</span></div>
+          <h3 class="issue-title">예준 그림 의상 &amp; 콘서트 준비</h3>
+          <p class="issue-summary">예준이가 그린 특별한 의상 디자인이 공개되면서 팬들 사이에서 콘서트(9월 예정)에 해당 의상을 입을 가능성에 대한 추측과 기대감이 높아지고 있습니다. 팬들은 예준의 디자인 감각을 호평하면서도 실제 착용 가능성에 대해 재미있게 논쟁하고 있습니다.</p>
+        </div>
+        <div class="issue-card" data-keywords="공식 인스타그램,스나이퍼,리그램,예준">
+          <div class="source-chips"><span class="source-chip chip-dc">디시</span><span class="source-chip chip-theqoo">더쿠</span><span class="source-chip chip-newduck">뉴덕</span></div>
+          <h3 class="issue-title">공식 인스타그램 활동 &amp; 스나이퍼 화제</h3>
+          <p class="issue-summary">플레이브 공식 인스타그램의 최근 활동, 특히 창억떡 공식 계정의 예준이 리그램과 같은 소식들이 팬들 사이에서 화제가 되고 있습니다. 팬들이 공식 SNS의 미세한 변화와 상호작용을 주의깊게 관찰하며 즐거움을 느끼고 있습니다.</p>
+        </div>
+  </div>
+
+  <div class="section-title">커뮤니티별 인기글 TOP 15</div>
+  <div class="tables-grid">
+
+    <div class="table-block">
+      <div class="table-header dc">💙 디시인사이드</div>
+      <table class="posts-table">
+        <thead><tr>
+          <th class="rank">#</th><th>제목</th><th class="stat">조회</th><th class="stat">댓글</th>
+        </tr></thead>
+        <tbody>
+        <tr>
+          <td class="rank">1</td>
+          <td class="post-title"><a class="post-link" href="https://gall.dcinside.com/mgallery/board/view/?id=plave&amp;no=119283&amp;page=1" target="_blank" rel="noopener">260720 외계인인데 로판 남주가 되었습니다 불판</a></td>
+          <td class="stat">2,921</td>
+          <td class="stat">2109</td>
+        </tr>
+        <tr>
+          <td class="rank">2</td>
+          <td class="post-title"><a class="post-link" href="https://gall.dcinside.com/mgallery/board/view/?id=plave&amp;no=119253&amp;page=2" target="_blank" rel="noopener">플레이브 아카이브북 PLAVE The Children of ASTERUM</a></td>
+          <td class="stat">745</td>
+          <td class="stat">12</td>
+        </tr>
+        <tr>
+          <td class="rank">3</td>
+          <td class="post-title"><a class="post-link" href="https://gall.dcinside.com/mgallery/board/view/?id=plave&amp;no=119300&amp;page=1" target="_blank" rel="noopener">260720 오늘도 플며들었다</a></td>
+          <td class="stat">482</td>
+          <td class="stat">7</td>
+        </tr>
+        <tr>
+          <td class="rank">4</td>
+          <td class="post-title"><a class="post-link" href="https://gall.dcinside.com/mgallery/board/view/?id=plave&amp;no=119266&amp;page=1" target="_blank" rel="noopener">2026 [KEEP IT MANIC] in BANGKOK ID CLIP</a></td>
+          <td class="stat">233</td>
+          <td class="stat">2</td>
+        </tr>
+        <tr>
+          <td class="rank">5</td>
+          <td class="post-title"><a class="post-link" href="https://gall.dcinside.com/mgallery/board/view/?id=plave&amp;no=119284&amp;page=1" target="_blank" rel="noopener">2026[KEEP IT MANIC] in Kaohsiung ID CLIP</a></td>
+          <td class="stat">97</td>
+          <td class="stat">0</td>
+        </tr>
+        <tr>
+          <td class="rank">6</td>
+          <td class="post-title"><a class="post-link" href="https://gall.dcinside.com/mgallery/board/view/?id=plave&amp;no=119280&amp;page=1" target="_blank" rel="noopener">2026 [KEEP IT MANIC] in Taipei ID CLIP</a></td>
+          <td class="stat">86</td>
+          <td class="stat">0</td>
+        </tr>
+        <tr>
+          <td class="rank">7</td>
+          <td class="post-title"><a class="post-link" href="https://gall.dcinside.com/mgallery/board/view/?id=plave&amp;no=119281&amp;page=1" target="_blank" rel="noopener">ㅊㅇㄸ 인스스 리그램뭐냐</a></td>
+          <td class="stat">1,531</td>
+          <td class="stat">11</td>
+        </tr>
+        <tr>
+          <td class="rank">8</td>
+          <td class="post-title"><a class="post-link" href="https://gall.dcinside.com/mgallery/board/view/?id=plave&amp;no=119260&amp;page=2" target="_blank" rel="noopener">야 근데 73000원 쉽지 않네</a></td>
+          <td class="stat">798</td>
+          <td class="stat">22</td>
+        </tr>
+        <tr>
+          <td class="rank">9</td>
+          <td class="post-title"><a class="post-link" href="https://gall.dcinside.com/mgallery/board/view/?id=plave&amp;no=119263&amp;page=2" target="_blank" rel="noopener">녹음실 포카가 있잖아</a></td>
+          <td class="stat">646</td>
+          <td class="stat">9</td>
+        </tr>
+        <tr>
+          <td class="rank">10</td>
+          <td class="post-title"><a class="post-link" href="https://gall.dcinside.com/mgallery/board/view/?id=plave&amp;no=119285&amp;page=1" target="_blank" rel="noopener">오늘뱅 요약</a></td>
+          <td class="stat">380</td>
+          <td class="stat">4</td>
+        </tr>
+        <tr>
+          <td class="rank">11</td>
+          <td class="post-title"><a class="post-link" href="https://gall.dcinside.com/mgallery/board/view/?id=plave&amp;no=119264&amp;page=2" target="_blank" rel="noopener">근데 갑자기 설정집을 낸다?</a></td>
+          <td class="stat">576</td>
+          <td class="stat">2</td>
+        </tr>
+        <tr>
+          <td class="rank">12</td>
+          <td class="post-title"><a class="post-link" href="https://gall.dcinside.com/mgallery/board/view/?id=plave&amp;no=119254&amp;page=2" target="_blank" rel="noopener">삼벌이 개금손새끼야 왜 절필했어</a></td>
+          <td class="stat">529</td>
+          <td class="stat">3</td>
+        </tr>
+        <tr>
+          <td class="rank">13</td>
+          <td class="post-title"><a class="post-link" href="https://gall.dcinside.com/mgallery/board/view/?id=plave&amp;no=119252&amp;page=2" target="_blank" rel="noopener">이번 커버 본토쪽 반응이 끝내주네</a></td>
+          <td class="stat">523</td>
+          <td class="stat">4</td>
+        </tr>
+        <tr>
+          <td class="rank">14</td>
+          <td class="post-title"><a class="post-link" href="https://gall.dcinside.com/mgallery/board/view/?id=plave&amp;no=119248&amp;page=2" target="_blank" rel="noopener">siuuuuuuuuuuuuuu</a></td>
+          <td class="stat">505</td>
+          <td class="stat">10</td>
+        </tr>
+        <tr>
+          <td class="rank">15</td>
+          <td class="post-title"><a class="post-link" href="https://gall.dcinside.com/mgallery/board/view/?id=plave&amp;no=119242&amp;page=2" target="_blank" rel="noopener">ㄴㅇㅅㅇ</a></td>
+          <td class="stat">491</td>
+          <td class="stat">9</td>
+        </tr></tbody>
+      </table>
+    </div>
+
+    <div class="table-block">
+      <div class="table-header theqoo">💜 더쿠</div>
+      <table class="posts-table">
+        <thead><tr>
+          <th class="rank">#</th><th>제목</th><th class="stat">조회</th><th class="stat">댓글</th>
+        </tr></thead>
+        <tbody>
+        <tr>
+          <td class="rank">1</td>
+          <td class="post-title"><a class="post-link" href="https://theqoo.net/plave/4286050028?page=59" target="_blank" rel="noopener">아카이브북 다들 사나여</a></td>
+          <td class="stat">1,027</td>
+          <td class="stat">114</td>
+        </tr>
+        <tr>
+          <td class="rank">2</td>
+          <td class="post-title"><a class="post-link" href="https://theqoo.net/plave/4285857776?page=63" target="_blank" rel="noopener">세계관내용을 왜 양장으로 비싸게 팔지?</a></td>
+          <td class="stat">1,339</td>
+          <td class="stat">53</td>
+        </tr>
+        <tr>
+          <td class="rank">3</td>
+          <td class="post-title"><a class="post-link" href="https://theqoo.net/plave/4285863217?page=63" target="_blank" rel="noopener">저거 안사도 플레이브 이해하는데 아무 상관없다~~~</a></td>
+          <td class="stat">1,575</td>
+          <td class="stat">30</td>
+        </tr>
+        <tr>
+          <td class="rank">4</td>
+          <td class="post-title"><a class="post-link" href="https://theqoo.net/plave/4286119184?page=59" target="_blank" rel="noopener">ㅇㅍㅂ 근데 요즘 덕질은 진짜 돈없으면 못하겠다 ㅋㅋㅋ</a></td>
+          <td class="stat">1,001</td>
+          <td class="stat">45</td>
+        </tr>
+        <tr>
+          <td class="rank">5</td>
+          <td class="post-title"><a class="post-link" href="https://theqoo.net/plave/4285318563?page=67" target="_blank" rel="noopener">잠깐 들어와볼래</a></td>
+          <td class="stat">1,401</td>
+          <td class="stat">28</td>
+        </tr>
+        <tr>
+          <td class="rank">6</td>
+          <td class="post-title"><a class="post-link" href="https://theqoo.net/plave/4285619142?page=66" target="_blank" rel="noopener">ㅇㅌㅂ 일간 차트 19위 [COVER] PLAVE(플레이브) &#x27;好きすぎて滅！(Sukisugite METSU!)&#x27; (원곡 : M!LK)</a></td>
+          <td class="stat">1,350</td>
+          <td class="stat">23</td>
+        </tr>
+        <tr>
+          <td class="rank">7</td>
+          <td class="post-title"><a class="post-link" href="https://theqoo.net/plave/4285918475?page=61" target="_blank" rel="noopener">설정집 비싸도 말안하고 사는 플리 많을거 같은데</a></td>
+          <td class="stat">1,238</td>
+          <td class="stat">27</td>
+        </tr>
+        <tr>
+          <td class="rank">8</td>
+          <td class="post-title"><a class="post-link" href="https://theqoo.net/plave/4286058935?page=59" target="_blank" rel="noopener">너네 다 저거 살만큼 돈 많아?</a></td>
+          <td class="stat">1,026</td>
+          <td class="stat">33</td>
+        </tr>
+        <tr>
+          <td class="rank">9</td>
+          <td class="post-title"><a class="post-link" href="https://theqoo.net/plave/4285312393?page=67" target="_blank" rel="noopener">본샙 인스트 뭐시여!!!</a></td>
+          <td class="stat">1,379</td>
+          <td class="stat">17</td>
+        </tr>
+        <tr>
+          <td class="rank">10</td>
+          <td class="post-title"><a class="post-link" href="https://theqoo.net/plave/4285885185?page=62" target="_blank" rel="noopener">설정집 너무 좋은데 나오는 시기가 아쉽다</a></td>
+          <td class="stat">1,231</td>
+          <td class="stat">22</td>
+        </tr>
+        <tr>
+          <td class="rank">11</td>
+          <td class="post-title"><a class="post-link" href="https://theqoo.net/plave/4286149069?page=58" target="_blank" rel="noopener">헐 창억떡공식에서 예준이 창억떡 리그램 ㅋㅋㅋㅋㅋ</a></td>
+          <td class="stat">1,025</td>
+          <td class="stat">29</td>
+        </tr>
+        <tr>
+          <td class="rank">12</td>
+          <td class="post-title"><a class="post-link" href="https://theqoo.net/plave/4286034929?page=59" target="_blank" rel="noopener">ㅋㅋㅋㅋ친구가 출판사 다니는데</a></td>
+          <td class="stat">1,220</td>
+          <td class="stat">16</td>
+        </tr>
+        <tr>
+          <td class="rank">13</td>
+          <td class="post-title"><a class="post-link" href="https://theqoo.net/plave/4285952909?page=60" target="_blank" rel="noopener">아트북을 내준다고 내가 이해를 할수있을까..</a></td>
+          <td class="stat">1,063</td>
+          <td class="stat">14</td>
+        </tr>
+        <tr>
+          <td class="rank">14</td>
+          <td class="post-title"><a class="post-link" href="https://theqoo.net/plave/4286180715?page=57" target="_blank" rel="noopener">플리들 방송 주로 어떤걸로봐?</a></td>
+          <td class="stat">430</td>
+          <td class="stat">38</td>
+        </tr>
+        <tr>
+          <td class="rank">15</td>
+          <td class="post-title"><a class="post-link" href="https://theqoo.net/plave/4286378882?page=4" target="_blank" rel="noopener">문짝즈뱅 썸네일</a></td>
+          <td class="stat">829</td>
+          <td class="stat">20</td>
+        </tr></tbody>
+      </table>
+    </div>
+
+    <div class="table-block">
+      <div class="table-header newduck">🩷 뉴덕</div>
+      <table class="posts-table">
+        <thead><tr>
+          <th class="rank">#</th><th>제목</th><th class="stat">조회</th><th class="stat">댓글</th>
+        </tr></thead>
+        <tbody>
+        <tr>
+          <td class="rank">1</td>
+          <td class="post-title"><a class="post-link" href="https://newduck.net/board_gLxy54/126904045?page=24" target="_blank" rel="noopener">와 근데 생각보다 비싸다</a></td>
+          <td class="stat">414</td>
+          <td class="stat">32</td>
+        </tr>
+        <tr>
+          <td class="rank">2</td>
+          <td class="post-title"><a class="post-link" href="https://newduck.net/board_gLxy54/126918928?page=3" target="_blank" rel="noopener">ㅇㅍㅂ 오리들은 공허할 때 어케 해결해?</a></td>
+          <td class="stat">184</td>
+          <td class="stat">23</td>
+        </tr>
+        <tr>
+          <td class="rank">3</td>
+          <td class="post-title"><a class="post-link" href="https://newduck.net/board_gLxy54/126891763?page=25" target="_blank" rel="noopener">악 본쌥 차트인</a></td>
+          <td class="stat">208</td>
+          <td class="stat">18</td>
+        </tr>
+        <tr>
+          <td class="rank">4</td>
+          <td class="post-title"><a class="post-link" href="https://newduck.net/board_gLxy54/126908996?page=22" target="_blank" rel="noopener">아트북 살까말까 고민하는 오리들있니..</a></td>
+          <td class="stat">244</td>
+          <td class="stat">14</td>
+        </tr>
+        <tr>
+          <td class="rank">5</td>
+          <td class="post-title"><a class="post-link" href="https://newduck.net/board_gLxy54/126904981?page=23" target="_blank" rel="noopener">PLAVE : The children of ASTERUM.....</a></td>
+          <td class="stat">219</td>
+          <td class="stat">11</td>
+        </tr>
+        <tr>
+          <td class="rank">6</td>
+          <td class="post-title"><a class="post-link" href="https://newduck.net/board_gLxy54/126904803?page=23" target="_blank" rel="noopener">난 빌보드도 풀세트 샀어</a></td>
+          <td class="stat">195</td>
+          <td class="stat">11</td>
+        </tr>
+        <tr>
+          <td class="rank">7</td>
+          <td class="post-title"><a class="post-link" href="https://newduck.net/board_gLxy54/126909379?page=22" target="_blank" rel="noopener">오리들 포토북은 다 어떻게했어?</a></td>
+          <td class="stat">167</td>
+          <td class="stat">12</td>
+        </tr>
+        <tr>
+          <td class="rank">8</td>
+          <td class="post-title"><a class="post-link" href="https://newduck.net/board_gLxy54/126894811?page=25" target="_blank" rel="noopener">커플 사이에 낀 플레이브</a></td>
+          <td class="stat">308</td>
+          <td class="stat">6</td>
+        </tr>
+        <tr>
+          <td class="rank">9</td>
+          <td class="post-title"><a class="post-link" href="https://newduck.net/board_gLxy54/126903909?page=24" target="_blank" rel="noopener">PLAVE 아카이브북 ＜PLAVE: The Children of ASTERUM＞ INFORMATION</a></td>
+          <td class="stat">243</td>
+          <td class="stat">8</td>
+        </tr>
+        <tr>
+          <td class="rank">10</td>
+          <td class="post-title"><a class="post-link" href="https://newduck.net/board_gLxy54/126910910?page=22" target="_blank" rel="noopener">미친 드디어 취켓팅 성공</a></td>
+          <td class="stat">189</td>
+          <td class="stat">10</td>
+        </tr>
+        <tr>
+          <td class="rank">11</td>
+          <td class="post-title"><a class="post-link" href="https://newduck.net/board_gLxy54/126911081?page=22" target="_blank" rel="noopener">ㅊㅇㄸ 샤라웃(?)</a></td>
+          <td class="stat">203</td>
+          <td class="stat">9</td>
+        </tr>
+        <tr>
+          <td class="rank">12</td>
+          <td class="post-title"><a class="post-link" href="https://newduck.net/board_gLxy54/126904244?page=24" target="_blank" rel="noopener">나 저런 책 사본적 있는데</a></td>
+          <td class="stat">223</td>
+          <td class="stat">7</td>
+        </tr>
+        <tr>
+          <td class="rank">13</td>
+          <td class="post-title"><a class="post-link" href="https://newduck.net/board_gLxy54/126907078?page=23" target="_blank" rel="noopener">아트북 계정당 한갠 거지?</a></td>
+          <td class="stat">241</td>
+          <td class="stat">5</td>
+        </tr>
+        <tr>
+          <td class="rank">14</td>
+          <td class="post-title"><a class="post-link" href="https://newduck.net/board_gLxy54/126916587?page=6" target="_blank" rel="noopener">혹시 지방에서 홀로 덕질하는 오리있어?</a></td>
+          <td class="stat">116</td>
+          <td class="stat">10</td>
+        </tr>
+        <tr>
+          <td class="rank">15</td>
+          <td class="post-title"><a class="post-link" href="https://newduck.net/board_gLxy54/126916648?page=6" target="_blank" rel="noopener">근데 애들아 지구본 안에 비친거 이거 봤어?</a></td>
+          <td class="stat">152</td>
+          <td class="stat">8</td>
+        </tr></tbody>
+      </table>
+    </div>
+
+    <div class="table-block">
+      <div class="table-header instiz">❤️ 인스티즈</div>
+      <table class="posts-table">
+        <thead><tr>
+          <th class="rank">#</th><th>제목</th><th class="stat">조회</th><th class="stat">댓글</th>
+        </tr></thead>
+        <tbody>
+        <tr>
+          <td class="rank">1</td>
+          <td class="post-title"><a class="post-link" href="https://www.instiz.net/name_enter/100119965&amp;category=644" target="_blank" rel="noopener">OnAir260720 외계인인데 로판 남주가 되었습니다💙❤️🖤</a></td>
+          <td class="stat">3,663</td>
+          <td class="stat">4487</td>
+        </tr>
+        <tr>
+          <td class="rank">2</td>
+          <td class="post-title"><a class="post-link" href="https://www.instiz.net/name_enter/100111348&amp;category=644" target="_blank" rel="noopener">얘들아 지금 32분이 중요한게 아님</a></td>
+          <td class="stat">1,640</td>
+          <td class="stat">48</td>
+        </tr>
+        <tr>
+          <td class="rank">3</td>
+          <td class="post-title"><a class="post-link" href="https://www.instiz.net/name_enter/100117089&amp;category=644" target="_blank" rel="noopener">다들 일상에서 플리인거 공개야 비공개야?</a></td>
+          <td class="stat">1,129</td>
+          <td class="stat">70</td>
+        </tr>
+        <tr>
+          <td class="rank">4</td>
+          <td class="post-title"><a class="post-link" href="https://www.instiz.net/name_enter/100117711&amp;category=644" target="_blank" rel="noopener">제2의 오르골 될 느낌..</a></td>
+          <td class="stat">767</td>
+          <td class="stat">17</td>
+        </tr>
+        <tr>
+          <td class="rank">5</td>
+          <td class="post-title"><a class="post-link" href="https://www.instiz.net/name_enter/100116976&amp;category=644" target="_blank" rel="noopener">본인표출친구가 플리인데 생일선물로 굿즈를 사줄까 해서! 근데 밤비를 좋아한다고 하거든? 선물 뭐로 하는게 좋을까?</a></td>
+          <td class="stat">638</td>
+          <td class="stat">35</td>
+        </tr>
+        <tr>
+          <td class="rank">6</td>
+          <td class="post-title"><a class="post-link" href="https://www.instiz.net/name_enter/100121537&amp;category=644" target="_blank" rel="noopener">와 진짜 못보겠다</a></td>
+          <td class="stat">599</td>
+          <td class="stat">12</td>
+        </tr>
+        <tr>
+          <td class="rank">7</td>
+          <td class="post-title"><a class="post-link" href="https://www.instiz.net/name_enter/100117607&amp;category=644" target="_blank" rel="noopener">타이밍이 아쉽다ㅜㅜ</a></td>
+          <td class="stat">499</td>
+          <td class="stat">33</td>
+        </tr>
+        <tr>
+          <td class="rank">8</td>
+          <td class="post-title"><a class="post-link" href="https://www.instiz.net/name_enter/100117357&amp;category=644" target="_blank" rel="noopener">가격보고 내려놓은 마음</a></td>
+          <td class="stat">508</td>
+          <td class="stat">16</td>
+        </tr>
+        <tr>
+          <td class="rank">9</td>
+          <td class="post-title"><a class="post-link" href="https://www.instiz.net/name_enter/100122324&amp;category=644" target="_blank" rel="noopener">나 진짜 여기서 갈비뼈 부서지는 줄 ㅋㅋㅋㅋㅋㅋㅋㅋㅋ</a></td>
+          <td class="stat">492</td>
+          <td class="stat">17</td>
+        </tr>
+        <tr>
+          <td class="rank">10</td>
+          <td class="post-title"><a class="post-link" href="https://www.instiz.net/name_enter/100117673&amp;category=644" target="_blank" rel="noopener">곧 올 콘엠디 vs 설정집 모야?</a></td>
+          <td class="stat">466</td>
+          <td class="stat">19</td>
+        </tr>
+        <tr>
+          <td class="rank">11</td>
+          <td class="post-title"><a class="post-link" href="https://www.instiz.net/name_enter/100119624&amp;category=644" target="_blank" rel="noopener">플리들 제발 그만 웃겨</a></td>
+          <td class="stat">448</td>
+          <td class="stat">14</td>
+        </tr>
+        <tr>
+          <td class="rank">12</td>
+          <td class="post-title"><a class="post-link" href="https://www.instiz.net/name_enter/100117499&amp;category=644" target="_blank" rel="noopener">두 권에 8만원이 안된다고 개싼데?</a></td>
+          <td class="stat">436</td>
+          <td class="stat">16</td>
+        </tr>
+        <tr>
+          <td class="rank">13</td>
+          <td class="post-title"><a class="post-link" href="https://www.instiz.net/name_enter/100117526&amp;category=644" target="_blank" rel="noopener">이래서 산다vs안산다</a></td>
+          <td class="stat">396</td>
+          <td class="stat">17</td>
+        </tr>
+        <tr>
+          <td class="rank">14</td>
+          <td class="post-title"><a class="post-link" href="https://www.instiz.net/name_enter/100117447&amp;category=644" target="_blank" rel="noopener">설명 보면 블래스트가 플레이브 만든 비하인드책에 가까운거같지..?</a></td>
+          <td class="stat">375</td>
+          <td class="stat">12</td>
+        </tr>
+        <tr>
+          <td class="rank">15</td>
+          <td class="post-title"><a class="post-link" href="https://www.instiz.net/name_enter/100117540&amp;category=644" target="_blank" rel="noopener">제발 비싸서 많이 안 샀으면</a></td>
+          <td class="stat">365</td>
+          <td class="stat">14</td>
+        </tr></tbody>
+      </table>
+    </div>
+
+  </div>
+</div>
+
+</main>
+<dialog id="pop"></dialog>
+</body>
+</html>

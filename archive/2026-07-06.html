@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DAILY PLAVE</title>
+  <link rel="stylesheet" href="../daily.css?v=20270101-v2">
+  <script defer src="../archive/dates.js"></script>
+  <script defer src="../highlights.js"></script>
+  <script defer src="../daily.js?v=20270101-v2"></script>
+</head>
+<body>
+<div id="sky" aria-hidden="true"></div>
+<main id="daily-source">
+<div class="hero">
+  <h1>DAILY PLAVE</h1>
+  <div class="hero-badge">2026년 07월 06일 · 디시인사이드 32개 · 더쿠 307개 · 뉴덕 98개 · 인스티즈 307개</div>
+  <div class="mood-bar">
+    <strong>DAILY RECAP · </strong>생킷 출시로 인한 구매 열기가 뜨거우며, 품절과 대기로 인한 긴장감과 성공한 팬들의 기쁨이 공존하는 가운데 물량 부족 논란과 플랫폼 불공정 문제에 대한 불만이 함께 나타나고 있습니다.
+  </div>
+
+  <div class="archive-nav">
+    <select id="archive-sel">
+      <option value="../index.html">LATEST</option>
+      <option value="2026-07-11.html">2026-07-11</option>
+      <option value="2026-07-10.html">2026-07-10</option>
+      <option value="2026-07-09.html">2026-07-09</option>
+      <option value="2026-07-08.html">2026-07-08</option>
+      <option value="2026-07-07.html">2026-07-07</option>
+      <option value="2026-07-06.html" selected>2026-07-06</option>
+      <option value="2026-07-05.html">2026-07-05</option>
+      <option value="2026-07-04.html">2026-07-04</option>
+      <option value="2026-07-03.html">2026-07-03</option>
+      <option value="2026-07-02.html">2026-07-02</option>
+      <option value="2026-07-01.html">2026-07-01</option>
+      <option value="2026-06-30.html">2026-06-30</option>
+      <option value="2026-06-29.html">2026-06-29</option>
+      <option value="2026-06-28.html">2026-06-28</option>
+      <option value="2026-06-27.html">2026-06-27</option>
+      <option value="2026-06-26.html">2026-06-26</option>
+      <option value="2026-06-25.html">2026-06-25</option>
+      <option value="2026-06-24.html">2026-06-24</option>
+      <option value="2026-06-23.html">2026-06-23</option>
+      <option value="2026-06-22.html">2026-06-22</option>
+      <option value="2026-06-21.html">2026-06-21</option>
+      <option value="2026-06-20.html">2026-06-20</option>
+      <option value="2026-06-19.html">2026-06-19</option>
+      <option value="2026-06-18.html">2026-06-18</option>
+      <option value="2026-06-17.html">2026-06-17</option>
+      <option value="2026-06-16.html">2026-06-16</option>
+      <option value="2026-06-15.html">2026-06-15</option>
+      <option value="2026-06-14.html">2026-06-14</option>
+      <option value="2026-06-13.html">2026-06-13</option>
+      <option value="2026-06-12.html">2026-06-12</option>
+      <option value="2026-06-11.html">2026-06-11</option>
+      <option value="2026-06-10.html">2026-06-10</option>
+      <option value="2026-06-09.html">2026-06-09</option>
+      <option value="2026-06-08.html">2026-06-08</option>
+      <option value="2026-06-07.html">2026-06-07</option>
+      <option value="2026-06-06.html">2026-06-06</option>
+      <option value="2026-06-05.html">2026-06-05</option>
+      <option value="2026-06-04.html">2026-06-04</option>
+      <option value="2026-06-03.html">2026-06-03</option>
+      <option value="2026-06-02.html">2026-06-02</option>
+      <option value="2026-06-01.html">2026-06-01</option>
+      <option value="2026-05-31.html">2026-05-31</option>
+      <option value="2026-05-30.html">2026-05-30</option>
+      <option value="2026-05-29.html">2026-05-29</option>
+      <option value="2026-05-28.html">2026-05-28</option>
+      <option value="2026-05-27.html">2026-05-27</option>
+      <option value="2026-05-26.html">2026-05-26</option>
+      <option value="2026-05-25.html">2026-05-25</option>
+      <option value="2026-05-24.html">2026-05-24</option>
+      <option value="2026-05-23.html">2026-05-23</option>
+      <option value="2026-05-22.html">2026-05-22</option>
+      <option value="2026-05-21.html">2026-05-21</option>
+      <option value="2026-05-20.html">2026-05-20</option>
+      <option value="2026-05-19.html">2026-05-19</option>
+      <option value="2026-05-18.html">2026-05-18</option>
+      <option value="2026-05-17.html">2026-05-17</option>
+      <option value="2026-05-16.html">2026-05-16</option>
+      <option value="2026-05-15.html">2026-05-15</option>
+      <option value="2026-05-14.html">2026-05-14</option>
+    </select>
+  </div>
+</div>
+
+<div class="container">
+
+  <div class="section-title">이슈 요약</div>
+  <div class="issues-grid">
+    
+        <div class="issue-card" data-keywords="반지,품절,구매,대기">
+          <div class="source-chips"><span class="source-chip chip-dc">디시</span><span class="source-chip chip-theqoo">더쿠</span><span class="source-chip chip-newduck">뉴덕</span><span class="source-chip chip-instiz">인티</span></div>
+          <h3 class="issue-title">생킷(반지) 구매 대전</h3>
+          <p class="issue-summary">플레이브 멤버들이 디자인한 반지 상품이 오늘 출시되어 여러 플랫폼에서 판매되었습니다. 블샵, 위버스, 본가 등에서 거의 동시에 품절되거나 대기가 발생했으며, 많은 팬들이 구매 성공 여부를 놓고 대소동을 벌이고 있습니다.</p>
+        </div>
+        <div class="issue-card" data-keywords="물량,품절,다중구매,1인1구매">
+          <div class="source-chips"><span class="source-chip chip-theqoo">더쿠</span><span class="source-chip chip-newduck">뉴덕</span><span class="source-chip chip-instiz">인티</span></div>
+          <h3 class="issue-title">물량 부족 논란</h3>
+          <p class="issue-summary">팬들 사이에서 생킷의 물량(약 1만 개)이 실제로 충분한지에 대한 의문이 제기되고 있습니다. 다중 구매로 인한 품절 우려와 1인 1구매 정책 도입 요청이 활발하게 논의되고 있습니다.</p>
+        </div>
+        <div class="issue-card" data-keywords="블샵,위버스,본가,플랫폼">
+          <div class="source-chips"><span class="source-chip chip-theqoo">더쿠</span><span class="source-chip chip-newduck">뉴덕</span><span class="source-chip chip-instiz">인티</span></div>
+          <h3 class="issue-title">플랫폼별 구매 경험 차이</h3>
+          <p class="issue-summary">블샵, 위버스, 본가(오브제) 등 서로 다른 플랫폼에서의 구매 경험이 상이하여 팬들이 혼란을 겪고 있습니다. 정각 판매 시간에 플랫폼별로 다르게 오픈되었고, 배송 속도와 환불 정책이 다른 것으로 보입니다.</p>
+        </div>
+        <div class="issue-card" data-keywords="오프라인,현장판매,럭키스토어,아이파크몰">
+          <div class="source-chips"><span class="source-chip chip-theqoo">더쿠</span><span class="source-chip chip-newduck">뉴덕</span><span class="source-chip chip-instiz">인티</span></div>
+          <h3 class="issue-title">오프라인 현장 판매 소식</h3>
+          <p class="issue-summary">위버스 럭키 스토어와 특정 오프라인 매장에서 생킷을 현장 판매한다는 공지가 전해져 팬들의 관심이 집중되고 있습니다. 8월 아이파크몰 판매 예정 등의 소식도 함께 논의되고 있습니다.</p>
+        </div>
+        <div class="issue-card" data-keywords="Feel the Groove,신곡,영상,음악">
+          <div class="source-chips"><span class="source-chip chip-theqoo">더쿠</span><span class="source-chip chip-newduck">뉴덕</span><span class="source-chip chip-instiz">인티</span></div>
+          <h3 class="issue-title">신곡 &#x27;Feel the Groove&#x27; 공개</h3>
+          <p class="issue-summary">플레이브의 신곡 &#x27;Feel the Groove&#x27;가 공개되어 팬들이 영상을 공유하고 반응하고 있습니다. 곡의 분위기와 표현력에 대한 호평이 나타나고 있습니다.</p>
+        </div>
+        <div class="issue-card" data-keywords="굿즈,보관,수집,정리">
+          <div class="source-chips"><span class="source-chip chip-theqoo">더쿠</span><span class="source-chip chip-instiz">인티</span></div>
+          <h3 class="issue-title">팬덤 내 굿즈 보관 고민</h3>
+          <p class="issue-summary">반지를 포함한 굿즈 물량이 늘어남에 따라 팬들이 보관 및 관리 방법에 대한 고민을 나누고 있습니다. 집이 터질 것 같은 규모의 굿즈 소장으로 인한 부동산 이슈를 유머러스하게 언급하고 있습니다.</p>
+        </div>
+  </div>
+
+  <div class="section-title">커뮤니티별 인기글 TOP 15</div>
+  <div class="tables-grid">
+
+    <div class="table-block">
+      <div class="table-header dc">💙 디시인사이드</div>
+      <table class="posts-table">
+        <thead><tr>
+          <th class="rank">#</th><th>제목</th><th class="stat">조회</th><th class="stat">댓글</th>
+        </tr></thead>
+        <tbody>
+        <tr>
+          <td class="rank">1</td>
+          <td class="post-title"><a class="post-link" href="https://gall.dcinside.com/mgallery/board/view/?id=plave&amp;no=118723&amp;page=1" target="_blank" rel="noopener">Feel the Groove</a></td>
+          <td class="stat">900</td>
+          <td class="stat">9</td>
+        </tr>
+        <tr>
+          <td class="rank">2</td>
+          <td class="post-title"><a class="post-link" href="https://gall.dcinside.com/mgallery/board/view/?id=plave&amp;no=118711&amp;page=1" target="_blank" rel="noopener">나만못산거냐</a></td>
+          <td class="stat">710</td>
+          <td class="stat">19</td>
+        </tr>
+        <tr>
+          <td class="rank">3</td>
+          <td class="post-title"><a class="post-link" href="https://gall.dcinside.com/mgallery/board/view/?id=plave&amp;no=118718&amp;page=1" target="_blank" rel="noopener">ㅅㅂ 생킷 샀다</a></td>
+          <td class="stat">661</td>
+          <td class="stat">8</td>
+        </tr>
+        <tr>
+          <td class="rank">4</td>
+          <td class="post-title"><a class="post-link" href="https://gall.dcinside.com/mgallery/board/view/?id=plave&amp;no=118698&amp;page=1" target="_blank" rel="noopener">밤 생킷 구매 오늘 2시</a></td>
+          <td class="stat">334</td>
+          <td class="stat">10</td>
+        </tr>
+        <tr>
+          <td class="rank">5</td>
+          <td class="post-title"><a class="post-link" href="https://gall.dcinside.com/mgallery/board/view/?id=plave&amp;no=118710&amp;page=1" target="_blank" rel="noopener">성공함?</a></td>
+          <td class="stat">422</td>
+          <td class="stat">8</td>
+        </tr>
+        <tr>
+          <td class="rank">6</td>
+          <td class="post-title"><a class="post-link" href="https://gall.dcinside.com/mgallery/board/view/?id=plave&amp;no=118715&amp;page=1" target="_blank" rel="noopener">위ㅂㅅ 생킷 현장 판매 예정 공지</a></td>
+          <td class="stat">695</td>
+          <td class="stat">4</td>
+        </tr>
+        <tr>
+          <td class="rank">7</td>
+          <td class="post-title"><a class="post-link" href="https://gall.dcinside.com/mgallery/board/view/?id=plave&amp;no=118727&amp;page=1" target="_blank" rel="noopener">다들 내 저녁 보고가셈</a></td>
+          <td class="stat">462</td>
+          <td class="stat">5</td>
+        </tr>
+        <tr>
+          <td class="rank">8</td>
+          <td class="post-title"><a class="post-link" href="https://gall.dcinside.com/mgallery/board/view/?id=plave&amp;no=118700&amp;page=1" target="_blank" rel="noopener">무배 하려면 7천원 채워야하는데 뭐사냐</a></td>
+          <td class="stat">286</td>
+          <td class="stat">6</td>
+        </tr>
+        <tr>
+          <td class="rank">9</td>
+          <td class="post-title"><a class="post-link" href="https://gall.dcinside.com/mgallery/board/view/?id=plave&amp;no=118720&amp;page=1" target="_blank" rel="noopener">헤이 꿀리들아 오늘 저녁에 단관 어때</a></td>
+          <td class="stat">358</td>
+          <td class="stat">5</td>
+        </tr>
+        <tr>
+          <td class="rank">10</td>
+          <td class="post-title"><a class="post-link" href="https://gall.dcinside.com/mgallery/board/view/?id=plave&amp;no=118724&amp;page=1" target="_blank" rel="noopener">생킷 못 산 갤럼 많음?</a></td>
+          <td class="stat">533</td>
+          <td class="stat">3</td>
+        </tr>
+        <tr>
+          <td class="rank">11</td>
+          <td class="post-title"><a class="post-link" href="https://gall.dcinside.com/mgallery/board/view/?id=plave&amp;no=118697&amp;page=1" target="_blank" rel="noopener">슨스 줄어야겠다</a></td>
+          <td class="stat">319</td>
+          <td class="stat">5</td>
+        </tr>
+        <tr>
+          <td class="rank">12</td>
+          <td class="post-title"><a class="post-link" href="https://gall.dcinside.com/mgallery/board/view/?id=plave&amp;no=118701&amp;page=1" target="_blank" rel="noopener">품절 풀어 ㅅㅂ</a></td>
+          <td class="stat">378</td>
+          <td class="stat">4</td>
+        </tr>
+        <tr>
+          <td class="rank">13</td>
+          <td class="post-title"><a class="post-link" href="https://gall.dcinside.com/mgallery/board/view/?id=plave&amp;no=118721&amp;page=1" target="_blank" rel="noopener">이제 일어남</a></td>
+          <td class="stat">363</td>
+          <td class="stat">4</td>
+        </tr>
+        <tr>
+          <td class="rank">14</td>
+          <td class="post-title"><a class="post-link" href="https://gall.dcinside.com/mgallery/board/view/?id=plave&amp;no=118694&amp;page=1" target="_blank" rel="noopener">옞 위하트 아래하트</a></td>
+          <td class="stat">444</td>
+          <td class="stat">3</td>
+        </tr>
+        <tr>
+          <td class="rank">15</td>
+          <td class="post-title"><a class="post-link" href="https://gall.dcinside.com/mgallery/board/view/?id=plave&amp;no=118708&amp;page=1" target="_blank" rel="noopener">3분에 풀렸네</a></td>
+          <td class="stat">390</td>
+          <td class="stat">3</td>
+        </tr></tbody>
+      </table>
+    </div>
+
+    <div class="table-block">
+      <div class="table-header theqoo">💜 더쿠</div>
+      <table class="posts-table">
+        <thead><tr>
+          <th class="rank">#</th><th>제목</th><th class="stat">조회</th><th class="stat">댓글</th>
+        </tr></thead>
+        <tbody>
+        <tr>
+          <td class="rank">1</td>
+          <td class="post-title"><a class="post-link" href="https://theqoo.net/plave/4269929601?page=8" target="_blank" rel="noopener">성공한 덬들 몇개씩 샀음?</a></td>
+          <td class="stat">749</td>
+          <td class="stat">68</td>
+        </tr>
+        <tr>
+          <td class="rank">2</td>
+          <td class="post-title"><a class="post-link" href="https://theqoo.net/plave/4270076428?page=7" target="_blank" rel="noopener">60번넘는 취소끝에 드뎌  성공ㅠㅠㅜ</a></td>
+          <td class="stat">1,299</td>
+          <td class="stat">27</td>
+        </tr>
+        <tr>
+          <td class="rank">3</td>
+          <td class="post-title"><a class="post-link" href="https://theqoo.net/plave/4269870453?page=11" target="_blank" rel="noopener">이번에 대기 있었어??</a></td>
+          <td class="stat">611</td>
+          <td class="stat">44</td>
+        </tr>
+        <tr>
+          <td class="rank">4</td>
+          <td class="post-title"><a class="post-link" href="https://theqoo.net/plave/4270028412?page=7" target="_blank" rel="noopener">앙콘 내년같아?</a></td>
+          <td class="stat">1,037</td>
+          <td class="stat">30</td>
+        </tr>
+        <tr>
+          <td class="rank">5</td>
+          <td class="post-title"><a class="post-link" href="https://theqoo.net/plave/4269939110?page=8" target="_blank" rel="noopener">근데 진짜 물량이 만개가 맞다면 난리날 수밖에 없지</a></td>
+          <td class="stat">1,086</td>
+          <td class="stat">27</td>
+        </tr>
+        <tr>
+          <td class="rank">6</td>
+          <td class="post-title"><a class="post-link" href="https://theqoo.net/plave/4270201016?page=6" target="_blank" rel="noopener">플리 몽가.. 한줌같은데 많더라</a></td>
+          <td class="stat">1,229</td>
+          <td class="stat">21</td>
+        </tr>
+        <tr>
+          <td class="rank">7</td>
+          <td class="post-title"><a class="post-link" href="https://theqoo.net/plave/4269951665?page=8" target="_blank" rel="noopener">사실 나 뿌때부터 좀 많이내려놓음</a></td>
+          <td class="stat">1,001</td>
+          <td class="stat">24</td>
+        </tr>
+        <tr>
+          <td class="rank">8</td>
+          <td class="post-title"><a class="post-link" href="https://theqoo.net/plave/4269903098?page=9" target="_blank" rel="noopener">샤갈...</a></td>
+          <td class="stat">1,204</td>
+          <td class="stat">18</td>
+        </tr>
+        <tr>
+          <td class="rank">9</td>
+          <td class="post-title"><a class="post-link" href="https://theqoo.net/plave/4269925382?page=8" target="_blank" rel="noopener">독방은 교무실이 아닙니다</a></td>
+          <td class="stat">1,084</td>
+          <td class="stat">21</td>
+        </tr>
+        <tr>
+          <td class="rank">10</td>
+          <td class="post-title"><a class="post-link" href="https://theqoo.net/plave/4269973243?page=7" target="_blank" rel="noopener">근데 애들이 직접 디자인한 반지는 일반 굿즈랑은 달라서</a></td>
+          <td class="stat">1,056</td>
+          <td class="stat">20</td>
+        </tr>
+        <tr>
+          <td class="rank">11</td>
+          <td class="post-title"><a class="post-link" href="https://theqoo.net/plave/4269849754?page=13" target="_blank" rel="noopener">본가 품절 걸렷다 없었다 해서 불안한데 ㅇㅂㅅ에서 시킨것도 걍 빨리 오지? 너네 왜 블샵 선호해?</a></td>
+          <td class="stat">658</td>
+          <td class="stat">29</td>
+        </tr>
+        <tr>
+          <td class="rank">12</td>
+          <td class="post-title"><a class="post-link" href="https://theqoo.net/plave/4269974717?page=7" target="_blank" rel="noopener">날도 습한데 냉기돌고래 보러 와</a></td>
+          <td class="stat">871</td>
+          <td class="stat">22</td>
+        </tr>
+        <tr>
+          <td class="rank">13</td>
+          <td class="post-title"><a class="post-link" href="https://theqoo.net/plave/4269961829?page=7" target="_blank" rel="noopener">예준이 가득한 ㄷㅇㅅ 신상 봐봐</a></td>
+          <td class="stat">961</td>
+          <td class="stat">17</td>
+        </tr>
+        <tr>
+          <td class="rank">14</td>
+          <td class="post-title"><a class="post-link" href="https://theqoo.net/plave/4269911872?page=9" target="_blank" rel="noopener">매번 하는말이지만 살만큼만 샀으면 좋겠어</a></td>
+          <td class="stat">886</td>
+          <td class="stat">19</td>
+        </tr>
+        <tr>
+          <td class="rank">15</td>
+          <td class="post-title"><a class="post-link" href="https://theqoo.net/plave/4269982034?page=7" target="_blank" rel="noopener">우리 컴백언제일것같아?</a></td>
+          <td class="stat">658</td>
+          <td class="stat">22</td>
+        </tr></tbody>
+      </table>
+    </div>
+
+    <div class="table-block">
+      <div class="table-header newduck">🩷 뉴덕</div>
+      <table class="posts-table">
+        <thead><tr>
+          <th class="rank">#</th><th>제목</th><th class="stat">조회</th><th class="stat">댓글</th>
+        </tr></thead>
+        <tbody>
+        <tr>
+          <td class="rank">1</td>
+          <td class="post-title"><a class="post-link" href="https://newduck.net/board_gLxy54/126522630?page=3" target="_blank" rel="noopener">몇개 샀어?</a></td>
+          <td class="stat">353</td>
+          <td class="stat">45</td>
+        </tr>
+        <tr>
+          <td class="rank">2</td>
+          <td class="post-title"><a class="post-link" href="https://newduck.net/board_gLxy54/126525440?page=2" target="_blank" rel="noopener">혹시</a></td>
+          <td class="stat">391</td>
+          <td class="stat">31</td>
+        </tr>
+        <tr>
+          <td class="rank">3</td>
+          <td class="post-title"><a class="post-link" href="https://newduck.net/board_gLxy54/126523283?page=3" target="_blank" rel="noopener">위버스 풀렸어 !!!!</a></td>
+          <td class="stat">269</td>
+          <td class="stat">16</td>
+        </tr>
+        <tr>
+          <td class="rank">4</td>
+          <td class="post-title"><a class="post-link" href="https://newduck.net/board_gLxy54/126525422?page=2" target="_blank" rel="noopener">이와중에 ㄷㅇㅅ에 오조오억원 뜯기게 생겼다 빙돌빙돌이라니</a></td>
+          <td class="stat">347</td>
+          <td class="stat">11</td>
+        </tr>
+        <tr>
+          <td class="rank">5</td>
+          <td class="post-title"><a class="post-link" href="https://newduck.net/board_gLxy54/126522560?page=3" target="_blank" rel="noopener">ㅇㅂㅅ 스토어 얘기 본 오리??</a></td>
+          <td class="stat">313</td>
+          <td class="stat">12</td>
+        </tr>
+        <tr>
+          <td class="rank">6</td>
+          <td class="post-title"><a class="post-link" href="https://newduck.net/board_gLxy54/126528855?page=2" target="_blank" rel="noopener">ㅇㅍㅂ 대만사람이 보고 웃었다는 일본역 이름인데</a></td>
+          <td class="stat">311</td>
+          <td class="stat">10</td>
+        </tr>
+        <tr>
+          <td class="rank">7</td>
+          <td class="post-title"><a class="post-link" href="https://newduck.net/board_gLxy54/126512901?page=6" target="_blank" rel="noopener">차트알림보는데</a></td>
+          <td class="stat">318</td>
+          <td class="stat">7</td>
+        </tr>
+        <tr>
+          <td class="rank">8</td>
+          <td class="post-title"><a class="post-link" href="https://newduck.net/board_gLxy54/126522099?page=4" target="_blank" rel="noopener">블샵 품절이야?</a></td>
+          <td class="stat">206</td>
+          <td class="stat">10</td>
+        </tr>
+        <tr>
+          <td class="rank">9</td>
+          <td class="post-title"><a class="post-link" href="https://newduck.net/board_gLxy54/126523415?page=3" target="_blank" rel="noopener">오리들도 블샵 결제하려고 할 때 결제수단 이걸로 고정되어있어?</a></td>
+          <td class="stat">222</td>
+          <td class="stat">8</td>
+        </tr>
+        <tr>
+          <td class="rank">10</td>
+          <td class="post-title"><a class="post-link" href="https://newduck.net/board_gLxy54/126529773?page=2" target="_blank" rel="noopener">생킷 위버스샵 풀렸어ㄱㄱ</a></td>
+          <td class="stat">297</td>
+          <td class="stat">3</td>
+        </tr>
+        <tr>
+          <td class="rank">11</td>
+          <td class="post-title"><a class="post-link" href="https://newduck.net/board_gLxy54/126524490?page=3" target="_blank" rel="noopener">은호생킷처럼 2차판매 올거임</a></td>
+          <td class="stat">175</td>
+          <td class="stat">9</td>
+        </tr>
+        <tr>
+          <td class="rank">12</td>
+          <td class="post-title"><a class="post-link" href="https://newduck.net/board_gLxy54/126522932?page=3" target="_blank" rel="noopener">무통 질문!</a></td>
+          <td class="stat">162</td>
+          <td class="stat">9</td>
+        </tr>
+        <tr>
+          <td class="rank">13</td>
+          <td class="post-title"><a class="post-link" href="https://newduck.net/board_gLxy54/126527368?page=2" target="_blank" rel="noopener">밤비 생킷 ...날짜 착각함...</a></td>
+          <td class="stat">193</td>
+          <td class="stat">6</td>
+        </tr>
+        <tr>
+          <td class="rank">14</td>
+          <td class="post-title"><a class="post-link" href="https://newduck.net/board_gLxy54/126534201?page=2" target="_blank" rel="noopener">작곡즈 결국 오늘 안되는날이었구먼</a></td>
+          <td class="stat">160</td>
+          <td class="stat">8</td>
+        </tr>
+        <tr>
+          <td class="rank">15</td>
+          <td class="post-title"><a class="post-link" href="https://newduck.net/board_gLxy54/126524689?page=3" target="_blank" rel="noopener">밤비생킷....까먹고</a></td>
+          <td class="stat">207</td>
+          <td class="stat">5</td>
+        </tr></tbody>
+      </table>
+    </div>
+
+    <div class="table-block">
+      <div class="table-header instiz">❤️ 인스티즈</div>
+      <table class="posts-table">
+        <thead><tr>
+          <th class="rank">#</th><th>제목</th><th class="stat">조회</th><th class="stat">댓글</th>
+        </tr></thead>
+        <tbody>
+        <tr>
+          <td class="rank">1</td>
+          <td class="post-title"><a class="post-link" href="https://www.instiz.net/name_enter/100018966&amp;category=644" target="_blank" rel="noopener">대기</a></td>
+          <td class="stat">9</td>
+          <td class="stat">895</td>
+        </tr>
+        <tr>
+          <td class="rank">2</td>
+          <td class="post-title"><a class="post-link" href="https://www.instiz.net/name_enter/100016335&amp;category=644" target="_blank" rel="noopener">봉구는 형라다 vs 동생라다</a></td>
+          <td class="stat">2,111</td>
+          <td class="stat">100</td>
+        </tr>
+        <tr>
+          <td class="rank">3</td>
+          <td class="post-title"><a class="post-link" href="https://www.instiz.net/name_enter/100017690&amp;category=644" target="_blank" rel="noopener">얘들아 ㅠㅠㅠㅠ</a></td>
+          <td class="stat">1,300</td>
+          <td class="stat">24</td>
+        </tr>
+        <tr>
+          <td class="rank">4</td>
+          <td class="post-title"><a class="post-link" href="https://www.instiz.net/name_enter/100020395&amp;category=644" target="_blank" rel="noopener">솔직히 말해서 ㅁㄷㅎ 아직까지 남은사람도 많지?</a></td>
+          <td class="stat">576</td>
+          <td class="stat">46</td>
+        </tr>
+        <tr>
+          <td class="rank">5</td>
+          <td class="post-title"><a class="post-link" href="https://www.instiz.net/name_enter/100018660&amp;category=644" target="_blank" rel="noopener">밤비생킷만 구매해?</a></td>
+          <td class="stat">645</td>
+          <td class="stat">24</td>
+        </tr>
+        <tr>
+          <td class="rank">6</td>
+          <td class="post-title"><a class="post-link" href="https://www.instiz.net/name_enter/100019031&amp;category=644" target="_blank" rel="noopener">근데 블샵 이렇게 정각에 안 열린적 있었어?</a></td>
+          <td class="stat">580</td>
+          <td class="stat">38</td>
+        </tr>
+        <tr>
+          <td class="rank">7</td>
+          <td class="post-title"><a class="post-link" href="https://www.instiz.net/name_enter/100019506&amp;category=644" target="_blank" rel="noopener">.</a></td>
+          <td class="stat">602</td>
+          <td class="stat">27</td>
+        </tr>
+        <tr>
+          <td class="rank">8</td>
+          <td class="post-title"><a class="post-link" href="https://www.instiz.net/name_enter/100019755&amp;category=644" target="_blank" rel="noopener">얘들아 돈벌레 조심해</a></td>
+          <td class="stat">471</td>
+          <td class="stat">40</td>
+        </tr>
+        <tr>
+          <td class="rank">9</td>
+          <td class="post-title"><a class="post-link" href="https://www.instiz.net/name_enter/100015980&amp;category=644" target="_blank" rel="noopener">너네 오늘 어디서 살거야?</a></td>
+          <td class="stat">578</td>
+          <td class="stat">15</td>
+        </tr>
+        <tr>
+          <td class="rank">10</td>
+          <td class="post-title"><a class="post-link" href="https://www.instiz.net/name_enter/100019212&amp;category=644" target="_blank" rel="noopener">근데 왜 다들 아래버스를 취소해?</a></td>
+          <td class="stat">560</td>
+          <td class="stat">18</td>
+        </tr>
+        <tr>
+          <td class="rank">11</td>
+          <td class="post-title"><a class="post-link" href="https://www.instiz.net/name_enter/100020546&amp;category=644" target="_blank" rel="noopener">친구가 너무 럭키플둥이라 질투남...</a></td>
+          <td class="stat">440</td>
+          <td class="stat">22</td>
+        </tr>
+        <tr>
+          <td class="rank">12</td>
+          <td class="post-title"><a class="post-link" href="https://www.instiz.net/name_enter/100019696&amp;category=644" target="_blank" rel="noopener">근데 오늘 블샵 왜 늦게 연거지?</a></td>
+          <td class="stat">416</td>
+          <td class="stat">20</td>
+        </tr>
+        <tr>
+          <td class="rank">13</td>
+          <td class="post-title"><a class="post-link" href="https://www.instiz.net/name_enter/100021209&amp;category=644" target="_blank" rel="noopener">얘 미간 못 줄이나</a></td>
+          <td class="stat">389</td>
+          <td class="stat">18</td>
+        </tr>
+        <tr>
+          <td class="rank">14</td>
+          <td class="post-title"><a class="post-link" href="https://www.instiz.net/name_enter/100020159&amp;category=644" target="_blank" rel="noopener">독방 플둥이랑 십카페 동행할 때마다 하는 고민</a></td>
+          <td class="stat">325</td>
+          <td class="stat">31</td>
+        </tr>
+        <tr>
+          <td class="rank">15</td>
+          <td class="post-title"><a class="post-link" href="https://www.instiz.net/name_enter/100019200&amp;category=644" target="_blank" rel="noopener">으앙 음총팀🥹</a></td>
+          <td class="stat">311</td>
+          <td class="stat">24</td>
+        </tr></tbody>
+      </table>
+    </div>
+
+  </div>
+</div>
+
+</main>
+<dialog id="pop"></dialog>
+</body>
+</html>

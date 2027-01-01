@@ -1,0 +1,70 @@
+[
+  {
+    "date": "2027-01-01",
+    "title": "플레이브가 전하는 2027 새해 인사",
+    "kind": "영상",
+    "members": [
+      "예준",
+      "노아",
+      "밤비",
+      "은호",
+      "하민"
+    ],
+    "source": "YouTube",
+    "url": "https://www.youtube.com/watch?v=ZQaw1jeQO4c",
+    "issue": "2027년에도 평플할 사람!"
+  },
+  {
+    "date": "2027-01-01",
+    "title": "하민의 ‘해피 뉴하민🙇‍♂️’",
+    "kind": "라이브",
+    "members": [
+      "하민"
+    ],
+    "source": "Weverse",
+    "url": "https://weverse.io/plave/live/2-182446374",
+    "issue": "새해 첫날 찾아온 하민",
+    "replaces": [
+      "https://www.instiz.net/name_enter/101401634&category=644"
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "title": "믐무의 이달의 운세 · JAN",
+    "kind": "운세",
+    "members": [],
+    "source": "Instagram",
+    "url": "https://www.instagram.com/p/DhpAEFTSHS3/",
+    "issue": "믐무의 1월 운세, 몇 번 골랐어요?"
+  },
+  {
+    "date": "2027-01-01",
+    "title": "가요대제전 사진과 새해 감사 인사",
+    "kind": "사진",
+    "members": [
+      "예준",
+      "노아",
+      "밤비",
+      "은호",
+      "하민"
+    ],
+    "source": "X",
+    "url": "https://x.com/plave_official/status/2138666536667959341",
+    "issue": "가요대제전의 여운",
+    "replaces": [
+      "https://www.instiz.net/name_enter/101398008&category=644",
+      "https://newduck.net/board_gLxy54/130709199?page=4",
+      "https://theqoo.net/plave/4447759646?page=4"
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "title": "예준이 플리에게 전한 새해 인사",
+    "kind": "편지",
+    "members": [
+      "예준"
+    ],
+    "source": "Weverse",
+    "url": "https://weverse.io/plave/artist/4-245513069?hl=ko"
+  }
+]

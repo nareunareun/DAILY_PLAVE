@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DAILY PLAVE</title>
+  <link rel="stylesheet" href="../daily.css?v=20270101-v2">
+  <script defer src="../archive/dates.js"></script>
+  <script defer src="../highlights.js"></script>
+  <script defer src="../daily.js?v=20270101-v2"></script>
+</head>
+<body>
+<div id="sky" aria-hidden="true"></div>
+<main id="daily-source">
+<div class="hero">
+  <h1>DAILY PLAVE</h1>
+  <div class="hero-badge">2026년 07월 31일 · 디시인사이드 39개 · 더쿠 130개 · 뉴덕 64개 · 인스티즈 215개</div>
+  <div class="mood-bar">
+    <strong>DAILY RECAP · </strong>8월 콘서트를 앞두고 팬들이 설렘과 기대감으로 활기찬 분위기를 보이고 있으며, 십카페 종료와 콘서트 준비에 대한 이야기가 중심이 되고 있습니다.
+  </div>
+
+  <div class="archive-nav">
+    <select id="archive-sel">
+      <option value="../index.html">LATEST</option>
+      <option value="2026-07-31.html" selected>2026-07-31</option>
+      <option value="2026-07-30.html">2026-07-30</option>
+      <option value="2026-07-29.html">2026-07-29</option>
+      <option value="2026-07-28.html">2026-07-28</option>
+      <option value="2026-07-27.html">2026-07-27</option>
+      <option value="2026-07-26.html">2026-07-26</option>
+      <option value="2026-07-25.html">2026-07-25</option>
+      <option value="2026-07-24.html">2026-07-24</option>
+      <option value="2026-07-23.html">2026-07-23</option>
+      <option value="2026-07-22.html">2026-07-22</option>
+      <option value="2026-07-21.html">2026-07-21</option>
+      <option value="2026-07-20.html">2026-07-20</option>
+      <option value="2026-07-19.html">2026-07-19</option>
+      <option value="2026-07-18.html">2026-07-18</option>
+      <option value="2026-07-17.html">2026-07-17</option>
+      <option value="2026-07-16.html">2026-07-16</option>
+      <option value="2026-07-15.html">2026-07-15</option>
+      <option value="2026-07-14.html">2026-07-14</option>
+      <option value="2026-07-13.html">2026-07-13</option>
+      <option value="2026-07-12.html">2026-07-12</option>
+      <option value="2026-07-11.html">2026-07-11</option>
+      <option value="2026-07-10.html">2026-07-10</option>
+      <option value="2026-07-09.html">2026-07-09</option>
+      <option value="2026-07-08.html">2026-07-08</option>
+      <option value="2026-07-07.html">2026-07-07</option>
+      <option value="2026-07-06.html">2026-07-06</option>
+      <option value="2026-07-05.html">2026-07-05</option>
+      <option value="2026-07-04.html">2026-07-04</option>
+      <option value="2026-07-03.html">2026-07-03</option>
+      <option value="2026-07-02.html">2026-07-02</option>
+      <option value="2026-07-01.html">2026-07-01</option>
+      <option value="2026-06-30.html">2026-06-30</option>
+      <option value="2026-06-29.html">2026-06-29</option>
+      <option value="2026-06-28.html">2026-06-28</option>
+      <option value="2026-06-27.html">2026-06-27</option>
+      <option value="2026-06-26.html">2026-06-26</option>
+      <option value="2026-06-25.html">2026-06-25</option>
+      <option value="2026-06-24.html">2026-06-24</option>
+      <option value="2026-06-23.html">2026-06-23</option>
+      <option value="2026-06-22.html">2026-06-22</option>
+      <option value="2026-06-21.html">2026-06-21</option>
+      <option value="2026-06-20.html">2026-06-20</option>
+      <option value="2026-06-19.html">2026-06-19</option>
+      <option value="2026-06-18.html">2026-06-18</option>
+      <option value="2026-06-17.html">2026-06-17</option>
+      <option value="2026-06-16.html">2026-06-16</option>
+      <option value="2026-06-15.html">2026-06-15</option>
+      <option value="2026-06-14.html">2026-06-14</option>
+      <option value="2026-06-13.html">2026-06-13</option>
+      <option value="2026-06-12.html">2026-06-12</option>
+      <option value="2026-06-11.html">2026-06-11</option>
+      <option value="2026-06-10.html">2026-06-10</option>
+      <option value="2026-06-09.html">2026-06-09</option>
+      <option value="2026-06-08.html">2026-06-08</option>
+      <option value="2026-06-07.html">2026-06-07</option>
+      <option value="2026-06-06.html">2026-06-06</option>
+      <option value="2026-06-05.html">2026-06-05</option>
+      <option value="2026-06-04.html">2026-06-04</option>
+      <option value="2026-06-03.html">2026-06-03</option>
+      <option value="2026-06-02.html">2026-06-02</option>
+      <option value="2026-06-01.html">2026-06-01</option>
+      <option value="2026-05-31.html">2026-05-31</option>
+      <option value="2026-05-30.html">2026-05-30</option>
+      <option value="2026-05-29.html">2026-05-29</option>
+      <option value="2026-05-28.html">2026-05-28</option>
+      <option value="2026-05-27.html">2026-05-27</option>
+      <option value="2026-05-26.html">2026-05-26</option>
+      <option value="2026-05-25.html">2026-05-25</option>
+      <option value="2026-05-24.html">2026-05-24</option>
+      <option value="2026-05-23.html">2026-05-23</option>
+      <option value="2026-05-22.html">2026-05-22</option>
+      <option value="2026-05-21.html">2026-05-21</option>
+      <option value="2026-05-20.html">2026-05-20</option>
+      <option value="2026-05-19.html">2026-05-19</option>
+      <option value="2026-05-18.html">2026-05-18</option>
+      <option value="2026-05-17.html">2026-05-17</option>
+      <option value="2026-05-16.html">2026-05-16</option>
+      <option value="2026-05-15.html">2026-05-15</option>
+      <option value="2026-05-14.html">2026-05-14</option>
+    </select>
+  </div>
+</div>
+
+<div class="container">
+
+  <div class="section-title">이슈 요약</div>
+  <div class="issues-grid">
+    
+        <div class="issue-card" data-keywords="싱가포르콘서트,예준캠,콘서트영상">
+          <div class="source-chips"><span class="source-chip chip-dc">디시</span><span class="source-chip chip-theqoo">더쿠</span><span class="source-chip chip-instiz">인티</span></div>
+          <h3 class="issue-title">싱가포르 콘서트 예준 캠</h3>
+          <p class="issue-summary">싱가포르 콘서트 로딩 영상에서 예준의 캠 영상이 공개되었으며, 여러 커뮤니티에서 높은 반응을 보이고 있습니다. 팬들이 해당 영상을 공유하며 긍정적인 반응을 나타내고 있습니다.</p>
+        </div>
+        <div class="issue-card" data-keywords="십카페,종료,추억">
+          <div class="source-chips"><span class="source-chip chip-theqoo">더쿠</span><span class="source-chip chip-newduck">뉴덕</span><span class="source-chip chip-instiz">인티</span></div>
+          <h3 class="issue-title">십카페 영구 종료</h3>
+          <p class="issue-summary">십카페가 이제 영구 종료되는 것에 대해 팬들이 회상하고 있습니다. 처음 오픈부터 방문한 팬들이 추억을 나누고 있으며, 이에 대한 아쉬움이 표현되고 있습니다.</p>
+        </div>
+        <div class="issue-card" data-keywords="첫콘,콘서트,경험">
+          <div class="source-chips"><span class="source-chip chip-instiz">인티</span></div>
+          <h3 class="issue-title">첫 콘서트 경험담 공유</h3>
+          <p class="issue-summary">첫 콘서트 방문에 대한 이야기가 인스티즈에서 큰 화제가 되고 있습니다. 콘서트 관람 경험과 팁, 준비 과정 등에 대해 팬들이 활발하게 논의하고 있습니다.</p>
+        </div>
+        <div class="issue-card" data-keywords="드레스코드,색상,콘서트">
+          <div class="source-chips"><span class="source-chip chip-theqoo">더쿠</span><span class="source-chip chip-newduck">뉴덕</span><span class="source-chip chip-instiz">인티</span></div>
+          <h3 class="issue-title">콘서트 드레스코드 색상 선택</h3>
+          <p class="issue-summary">8월 콘서트를 앞두고 팬들이 어떤 색상의 드레스코드를 입을지 논의하고 있습니다. 특히 노란색과 분홍색 중 선택하는 팬들이 많으며, 곤충과 꽃색상의 관계에 대한 재미있는 논의도 나타나고 있습니다.</p>
+        </div>
+        <div class="issue-card" data-keywords="멜론99도,컴백,이벤트">
+          <div class="source-chips"><span class="source-chip chip-theqoo">더쿠</span><span class="source-chip chip-instiz">인티</span></div>
+          <h3 class="issue-title">멜론 99도 이벤트 기대감</h3>
+          <p class="issue-summary">이번 컴백에 맞춰 멜론 99도 이벤트 진행 여부에 대해 팬들이 관심을 보이고 있습니다. 많은 팬들이 이전처럼 99도 이벤트가 진행되기를 바라고 있습니다.</p>
+        </div>
+        <div class="issue-card" data-keywords="일본활동,라디오,멤버십">
+          <div class="source-chips"><span class="source-chip chip-theqoo">더쿠</span><span class="source-chip chip-newduck">뉴덕</span><span class="source-chip chip-instiz">인티</span></div>
+          <h3 class="issue-title">8월 일본 활동 확대</h3>
+          <p class="issue-summary">8월 일본 라디오 출연과 일본 멤버십 콘텐츠 업데이트 등 일본 활동이 늘어난 이유에 대해 팬들이 추측하고 있습니다. 일본 시장 진출이 본격화되는 것으로 보여 팬들의 관심이 증가하고 있습니다.</p>
+        </div>
+  </div>
+
+  <div class="section-title">커뮤니티별 인기글 TOP 15</div>
+  <div class="tables-grid">
+
+    <div class="table-block">
+      <div class="table-header dc">💙 디시인사이드</div>
+      <table class="posts-table">
+        <thead><tr>
+          <th class="rank">#</th><th>제목</th><th class="stat">조회</th><th class="stat">댓글</th>
+        </tr></thead>
+        <tbody>
+        <tr>
+          <td class="rank">1</td>
+          <td class="post-title"><a class="post-link" href="https://gall.dcinside.com/mgallery/board/view/?id=plave&amp;no=119844&amp;page=1" target="_blank" rel="noopener">Singapore Concert Loading : YEJUN CAM</a></td>
+          <td class="stat">796</td>
+          <td class="stat">7</td>
+        </tr>
+        <tr>
+          <td class="rank">2</td>
+          <td class="post-title"><a class="post-link" href="https://gall.dcinside.com/mgallery/board/view/?id=plave&amp;no=119870&amp;page=1" target="_blank" rel="noopener">폴.드8에 끌리 여권 이식한 거 봤음?</a></td>
+          <td class="stat">671</td>
+          <td class="stat">11</td>
+        </tr>
+        <tr>
+          <td class="rank">3</td>
+          <td class="post-title"><a class="post-link" href="https://gall.dcinside.com/mgallery/board/view/?id=plave&amp;no=119873&amp;page=1" target="_blank" rel="noopener">존나 갈등됨</a></td>
+          <td class="stat">396</td>
+          <td class="stat">11</td>
+        </tr>
+        <tr>
+          <td class="rank">4</td>
+          <td class="post-title"><a class="post-link" href="https://gall.dcinside.com/mgallery/board/view/?id=plave&amp;no=119863&amp;page=1" target="_blank" rel="noopener">일본 라디오 예고 코멘트</a></td>
+          <td class="stat">618</td>
+          <td class="stat">5</td>
+        </tr>
+        <tr>
+          <td class="rank">5</td>
+          <td class="post-title"><a class="post-link" href="https://gall.dcinside.com/mgallery/board/view/?id=plave&amp;no=119836&amp;page=1" target="_blank" rel="noopener">ㅈ ㅐ용아 이거 설계가 이상하다</a></td>
+          <td class="stat">746</td>
+          <td class="stat">7</td>
+        </tr>
+        <tr>
+          <td class="rank">6</td>
+          <td class="post-title"><a class="post-link" href="https://gall.dcinside.com/mgallery/board/view/?id=plave&amp;no=119866&amp;page=1" target="_blank" rel="noopener">아놔 놔 향수 팝업</a></td>
+          <td class="stat">443</td>
+          <td class="stat">9</td>
+        </tr>
+        <tr>
+          <td class="rank">7</td>
+          <td class="post-title"><a class="post-link" href="https://gall.dcinside.com/mgallery/board/view/?id=plave&amp;no=119852&amp;page=1" target="_blank" rel="noopener">Sketchbook confession 작곡즈.ver</a></td>
+          <td class="stat">235</td>
+          <td class="stat">4</td>
+        </tr>
+        <tr>
+          <td class="rank">8</td>
+          <td class="post-title"><a class="post-link" href="https://gall.dcinside.com/mgallery/board/view/?id=plave&amp;no=119845&amp;page=1" target="_blank" rel="noopener">갤주 보고싶어서 입맛이 없다</a></td>
+          <td class="stat">200</td>
+          <td class="stat">9</td>
+        </tr>
+        <tr>
+          <td class="rank">9</td>
+          <td class="post-title"><a class="post-link" href="https://gall.dcinside.com/mgallery/board/view/?id=plave&amp;no=119840&amp;page=1" target="_blank" rel="noopener">뫄와 아침데이트</a></td>
+          <td class="stat">442</td>
+          <td class="stat">7</td>
+        </tr>
+        <tr>
+          <td class="rank">10</td>
+          <td class="post-title"><a class="post-link" href="https://gall.dcinside.com/mgallery/board/view/?id=plave&amp;no=119874&amp;page=1" target="_blank" rel="noopener">밤 ㅂㅂ 들었지 딱복충들아</a></td>
+          <td class="stat">276</td>
+          <td class="stat">7</td>
+        </tr>
+        <tr>
+          <td class="rank">11</td>
+          <td class="post-title"><a class="post-link" href="https://gall.dcinside.com/mgallery/board/view/?id=plave&amp;no=119837&amp;page=1" target="_blank" rel="noopener">갤복했는데 노쇼가 있었구나</a></td>
+          <td class="stat">463</td>
+          <td class="stat">5</td>
+        </tr>
+        <tr>
+          <td class="rank">12</td>
+          <td class="post-title"><a class="post-link" href="https://gall.dcinside.com/mgallery/board/view/?id=plave&amp;no=119856&amp;page=1" target="_blank" rel="noopener">다음달 스케쥴 업뎃</a></td>
+          <td class="stat">461</td>
+          <td class="stat">5</td>
+        </tr>
+        <tr>
+          <td class="rank">13</td>
+          <td class="post-title"><a class="post-link" href="https://gall.dcinside.com/mgallery/board/view/?id=plave&amp;no=119865&amp;page=1" target="_blank" rel="noopener">혹시 플뿌 포앨 파는데 있음?</a></td>
+          <td class="stat">288</td>
+          <td class="stat">6</td>
+        </tr>
+        <tr>
+          <td class="rank">14</td>
+          <td class="post-title"><a class="post-link" href="https://gall.dcinside.com/mgallery/board/view/?id=plave&amp;no=119864&amp;page=1" target="_blank" rel="noopener">이번 앨범 컨셉 뭘거 같음</a></td>
+          <td class="stat">282</td>
+          <td class="stat">6</td>
+        </tr>
+        <tr>
+          <td class="rank">15</td>
+          <td class="post-title"><a class="post-link" href="https://gall.dcinside.com/mgallery/board/view/?id=plave&amp;no=119843&amp;page=1" target="_blank" rel="noopener">드디어 탄믐 오는데 불안한 점</a></td>
+          <td class="stat">339</td>
+          <td class="stat">5</td>
+        </tr></tbody>
+      </table>
+    </div>
+
+    <div class="table-block">
+      <div class="table-header theqoo">💜 더쿠</div>
+      <table class="posts-table">
+        <thead><tr>
+          <th class="rank">#</th><th>제목</th><th class="stat">조회</th><th class="stat">댓글</th>
+        </tr></thead>
+        <tbody>
+        <tr>
+          <td class="rank">1</td>
+          <td class="post-title"><a class="post-link" href="https://theqoo.net/plave/4298414404?page=2" target="_blank" rel="noopener">이제 십카페 ㅋㅊㅌㅇㅂ은 진짜 끝인데 다들 몇번 가봤니</a></td>
+          <td class="stat">760</td>
+          <td class="stat">60</td>
+        </tr>
+        <tr>
+          <td class="rank">2</td>
+          <td class="post-title"><a class="post-link" href="https://theqoo.net/plave/4297655750?page=6" target="_blank" rel="noopener">너네 콘서트 드코 무슨 색 밀고 있니 ㅋㅋㅋㅋㅋ</a></td>
+          <td class="stat">865</td>
+          <td class="stat">39</td>
+        </tr>
+        <tr>
+          <td class="rank">3</td>
+          <td class="post-title"><a class="post-link" href="https://theqoo.net/plave/4298463171?page=2" target="_blank" rel="noopener">근데 너네 다들 멜론 99도야?</a></td>
+          <td class="stat">594</td>
+          <td class="stat">43</td>
+        </tr>
+        <tr>
+          <td class="rank">4</td>
+          <td class="post-title"><a class="post-link" href="https://theqoo.net/plave/4298063669?page=4" target="_blank" rel="noopener">스케줄표에 애들 위버라 추가해주십사..</a></td>
+          <td class="stat">1,172</td>
+          <td class="stat">24</td>
+        </tr>
+        <tr>
+          <td class="rank">5</td>
+          <td class="post-title"><a class="post-link" href="https://theqoo.net/plave/4297604280?page=7" target="_blank" rel="noopener">플리들 아침조사 나왔습니다🙆</a></td>
+          <td class="stat">587</td>
+          <td class="stat">36</td>
+        </tr>
+        <tr>
+          <td class="rank">6</td>
+          <td class="post-title"><a class="post-link" href="https://theqoo.net/plave/4298088164?page=4" target="_blank" rel="noopener">근데 그럼 8월 컴백이 아닌거지</a></td>
+          <td class="stat">1,263</td>
+          <td class="stat">17</td>
+        </tr>
+        <tr>
+          <td class="rank">7</td>
+          <td class="post-title"><a class="post-link" href="https://theqoo.net/plave/4298060261?page=4" target="_blank" rel="noopener">스케줄 업뎃</a></td>
+          <td class="stat">1,133</td>
+          <td class="stat">14</td>
+        </tr>
+        <tr>
+          <td class="rank">8</td>
+          <td class="post-title"><a class="post-link" href="https://theqoo.net/plave/4297804974?page=5" target="_blank" rel="noopener">드코 레몬 미는 덬들이 많구나</a></td>
+          <td class="stat">992</td>
+          <td class="stat">17</td>
+        </tr>
+        <tr>
+          <td class="rank">9</td>
+          <td class="post-title"><a class="post-link" href="https://theqoo.net/plave/4298088066?page=4" target="_blank" rel="noopener">스케줄표에 단체 위버라는 단체로 표기해주면 안되나</a></td>
+          <td class="stat">908</td>
+          <td class="stat">15</td>
+        </tr>
+        <tr>
+          <td class="rank">10</td>
+          <td class="post-title"><a class="post-link" href="https://theqoo.net/plave/4297706866?page=6" target="_blank" rel="noopener">딱히 하는일 없는편</a></td>
+          <td class="stat">889</td>
+          <td class="stat">8</td>
+        </tr>
+        <tr>
+          <td class="rank">11</td>
+          <td class="post-title"><a class="post-link" href="https://theqoo.net/plave/4297839126?page=5" target="_blank" rel="noopener">[🎥]   Singapore Concert Loading : YEJUN CAM</a></td>
+          <td class="stat">618</td>
+          <td class="stat">14</td>
+        </tr>
+        <tr>
+          <td class="rank">12</td>
+          <td class="post-title"><a class="post-link" href="https://theqoo.net/plave/4297509564?page=7" target="_blank" rel="noopener">하민이는 성숙하고 어른스러우면서도 귀여운 막내인점이 정말 큰 모에 포인트라고 생각한다</a></td>
+          <td class="stat">768</td>
+          <td class="stat">10</td>
+        </tr>
+        <tr>
+          <td class="rank">13</td>
+          <td class="post-title"><a class="post-link" href="https://theqoo.net/plave/4298595106" target="_blank" rel="noopener">노아 ㅂㅂ도 오타 개많은거 알앗어?ㅋㅋㅋㅌㅌㅌㅋ</a></td>
+          <td class="stat">714</td>
+          <td class="stat">11</td>
+        </tr>
+        <tr>
+          <td class="rank">14</td>
+          <td class="post-title"><a class="post-link" href="https://theqoo.net/plave/4297691974?page=6" target="_blank" rel="noopener">우리 고소공지가 이미 고소한 후에 결과 공지만 했었나?</a></td>
+          <td class="stat">822</td>
+          <td class="stat">8</td>
+        </tr>
+        <tr>
+          <td class="rank">15</td>
+          <td class="post-title"><a class="post-link" href="https://theqoo.net/plave/4298140745?page=3" target="_blank" rel="noopener">ㅇㅍㅂ 너네 한번도 안먹어본 음식 잇숴?</a></td>
+          <td class="stat">371</td>
+          <td class="stat">19</td>
+        </tr></tbody>
+      </table>
+    </div>
+
+    <div class="table-block">
+      <div class="table-header newduck">🩷 뉴덕</div>
+      <table class="posts-table">
+        <thead><tr>
+          <th class="rank">#</th><th>제목</th><th class="stat">조회</th><th class="stat">댓글</th>
+        </tr></thead>
+        <tbody>
+        <tr>
+          <td class="rank">1</td>
+          <td class="post-title"><a class="post-link" href="https://newduck.net/board_gLxy54/127216015?page=3" target="_blank" rel="noopener">다음주, 다음달 스케줄</a></td>
+          <td class="stat">272</td>
+          <td class="stat">16</td>
+        </tr>
+        <tr>
+          <td class="rank">2</td>
+          <td class="post-title"><a class="post-link" href="https://newduck.net/board_gLxy54/127208622?page=3" target="_blank" rel="noopener">Day of Asterum – Other Cuts #2</a></td>
+          <td class="stat">289</td>
+          <td class="stat">15</td>
+        </tr>
+        <tr>
+          <td class="rank">3</td>
+          <td class="post-title"><a class="post-link" href="https://newduck.net/board_gLxy54/127210477?page=3" target="_blank" rel="noopener">완전 이쁜 반다나 찾음 난 이거 쓰고 가려고</a></td>
+          <td class="stat">349</td>
+          <td class="stat">13</td>
+        </tr>
+        <tr>
+          <td class="rank">4</td>
+          <td class="post-title"><a class="post-link" href="https://newduck.net/board_gLxy54/127224876" target="_blank" rel="noopener">고민중인거 있는데.....</a></td>
+          <td class="stat">273</td>
+          <td class="stat">14</td>
+        </tr>
+        <tr>
+          <td class="rank">5</td>
+          <td class="post-title"><a class="post-link" href="https://newduck.net/board_gLxy54/127214245?page=3" target="_blank" rel="noopener">미므야..!ㅋㅋㅋㅋㅋ</a></td>
+          <td class="stat">191</td>
+          <td class="stat">11</td>
+        </tr>
+        <tr>
+          <td class="rank">6</td>
+          <td class="post-title"><a class="post-link" href="https://newduck.net/board_gLxy54/127221611" target="_blank" rel="noopener">🫪🫪🫪🫪🫪</a></td>
+          <td class="stat">209</td>
+          <td class="stat">10</td>
+        </tr>
+        <tr>
+          <td class="rank">7</td>
+          <td class="post-title"><a class="post-link" href="https://newduck.net/board_gLxy54/127208033" target="_blank" rel="noopener">💙예준 생일🎂 + 🙌플레이브 월투✈️ 기념 배너 총대 인증 및 일정 안내</a></td>
+          <td class="stat">140</td>
+          <td class="stat">11</td>
+        </tr>
+        <tr>
+          <td class="rank">8</td>
+          <td class="post-title"><a class="post-link" href="https://newduck.net/board_gLxy54/127217300?page=2" target="_blank" rel="noopener">ㅅㅋㅍ 윕큐 예약</a></td>
+          <td class="stat">253</td>
+          <td class="stat">8</td>
+        </tr>
+        <tr>
+          <td class="rank">9</td>
+          <td class="post-title"><a class="post-link" href="https://newduck.net/board_gLxy54/127216583?page=2" target="_blank" rel="noopener">근데 8월 24일에 라방 있는거</a></td>
+          <td class="stat">269</td>
+          <td class="stat">6</td>
+        </tr>
+        <tr>
+          <td class="rank">10</td>
+          <td class="post-title"><a class="post-link" href="https://newduck.net/board_gLxy54/127209488?page=3" target="_blank" rel="noopener">\《PLAVE 교환 일기 #2》 업데이트 /</a></td>
+          <td class="stat">221</td>
+          <td class="stat">7</td>
+        </tr>
+        <tr>
+          <td class="rank">11</td>
+          <td class="post-title"><a class="post-link" href="https://newduck.net/board_gLxy54/127209150?page=3" target="_blank" rel="noopener">ㅇㅍㅂ 이번 콘서트 나는 꾸밈을 포기하겠다</a></td>
+          <td class="stat">205</td>
+          <td class="stat">7</td>
+        </tr>
+        <tr>
+          <td class="rank">12</td>
+          <td class="post-title"><a class="post-link" href="https://newduck.net/board_gLxy54/127216985?page=2" target="_blank" rel="noopener">ㅇㅍㅂ 십카페 앞에 ㅇㅎㅇㄱㅈ 까눌레 먹어</a></td>
+          <td class="stat">162</td>
+          <td class="stat">8</td>
+        </tr>
+        <tr>
+          <td class="rank">13</td>
+          <td class="post-title"><a class="post-link" href="https://newduck.net/board_gLxy54/127215745?page=3" target="_blank" rel="noopener">회사보다 노아가 더 중요한 직장인 플리들</a></td>
+          <td class="stat">128</td>
+          <td class="stat">7</td>
+        </tr>
+        <tr>
+          <td class="rank">14</td>
+          <td class="post-title"><a class="post-link" href="https://newduck.net/board_gLxy54/127219700?page=2" target="_blank" rel="noopener">오리들의 추측이 또 궁금해졌어</a></td>
+          <td class="stat">126</td>
+          <td class="stat">7</td>
+        </tr>
+        <tr>
+          <td class="rank">15</td>
+          <td class="post-title"><a class="post-link" href="https://newduck.net/board_gLxy54/127224409" target="_blank" rel="noopener">추억의 즐겨찾기 보여줄까</a></td>
+          <td class="stat">124</td>
+          <td class="stat">6</td>
+        </tr></tbody>
+      </table>
+    </div>
+
+    <div class="table-block">
+      <div class="table-header instiz">❤️ 인스티즈</div>
+      <table class="posts-table">
+        <thead><tr>
+          <th class="rank">#</th><th>제목</th><th class="stat">조회</th><th class="stat">댓글</th>
+        </tr></thead>
+        <tbody>
+        <tr>
+          <td class="rank">1</td>
+          <td class="post-title"><a class="post-link" href="https://www.instiz.net/name_enter/100197218&amp;category=644" target="_blank" rel="noopener">첫콘</a></td>
+          <td class="stat">113</td>
+          <td class="stat">240</td>
+        </tr>
+        <tr>
+          <td class="rank">2</td>
+          <td class="post-title"><a class="post-link" href="https://www.instiz.net/name_enter/100199879&amp;category=644" target="_blank" rel="noopener">혹시 이런거 공유해도 될까...? + 링크 추가</a></td>
+          <td class="stat">674</td>
+          <td class="stat">28</td>
+        </tr>
+        <tr>
+          <td class="rank">3</td>
+          <td class="post-title"><a class="post-link" href="https://www.instiz.net/name_enter/100202062&amp;category=644" target="_blank" rel="noopener">근데 그럼 일본 활동 확 늘어난 이유가 뭘까</a></td>
+          <td class="stat">687</td>
+          <td class="stat">19</td>
+        </tr>
+        <tr>
+          <td class="rank">4</td>
+          <td class="post-title"><a class="post-link" href="https://www.instiz.net/name_enter/100202447&amp;category=644" target="_blank" rel="noopener">아니 너네 노아 버블 이거 알았어?</a></td>
+          <td class="stat">627</td>
+          <td class="stat">19</td>
+        </tr>
+        <tr>
+          <td class="rank">5</td>
+          <td class="post-title"><a class="post-link" href="https://www.instiz.net/name_enter/100197085&amp;category=644" target="_blank" rel="noopener">4인 협동 호러게임이래 (사진 주의)</a></td>
+          <td class="stat">537</td>
+          <td class="stat">13</td>
+        </tr>
+        <tr>
+          <td class="rank">6</td>
+          <td class="post-title"><a class="post-link" href="https://www.instiz.net/name_enter/100203526&amp;category=644" target="_blank" rel="noopener">플둥이들 피자 꼬다리에 치즈야 고구마무스야?</a></td>
+          <td class="stat">206</td>
+          <td class="stat">61</td>
+        </tr>
+        <tr>
+          <td class="rank">7</td>
+          <td class="post-title"><a class="post-link" href="https://www.instiz.net/name_enter/100198148&amp;category=644" target="_blank" rel="noopener">(부정적인 얘기 아님)</a></td>
+          <td class="stat">422</td>
+          <td class="stat">11</td>
+        </tr>
+        <tr>
+          <td class="rank">8</td>
+          <td class="post-title"><a class="post-link" href="https://www.instiz.net/name_enter/100204071&amp;category=644" target="_blank" rel="noopener">물복 VS 딱복</a></td>
+          <td class="stat">228</td>
+          <td class="stat">45</td>
+        </tr>
+        <tr>
+          <td class="rank">9</td>
+          <td class="post-title"><a class="post-link" href="https://www.instiz.net/name_enter/100201824&amp;category=644" target="_blank" rel="noopener">혹시 앨범 분철이 뭐야...?👀</a></td>
+          <td class="stat">321</td>
+          <td class="stat">25</td>
+        </tr>
+        <tr>
+          <td class="rank">10</td>
+          <td class="post-title"><a class="post-link" href="https://www.instiz.net/name_enter/100200049&amp;category=644" target="_blank" rel="noopener">뜬금없지만 시골플리 곧 상경해!!!! 축하?해줄사람!!!!!</a></td>
+          <td class="stat">275</td>
+          <td class="stat">32</td>
+        </tr>
+        <tr>
+          <td class="rank">11</td>
+          <td class="post-title"><a class="post-link" href="https://www.instiz.net/name_enter/100202859&amp;category=644" target="_blank" rel="noopener">플둥이들아! 너네는 은호 하민 조합 뭐라고 불러???</a></td>
+          <td class="stat">334</td>
+          <td class="stat">20</td>
+        </tr>
+        <tr>
+          <td class="rank">12</td>
+          <td class="post-title"><a class="post-link" href="https://www.instiz.net/name_enter/100200908&amp;category=644" target="_blank" rel="noopener">Jp 멤버십용 예준이 낙서 공개됐는데 이거 뭐같아</a></td>
+          <td class="stat">357</td>
+          <td class="stat">14</td>
+        </tr>
+        <tr>
+          <td class="rank">13</td>
+          <td class="post-title"><a class="post-link" href="https://www.instiz.net/name_enter/100199274&amp;category=644" target="_blank" rel="noopener">플리들 해석에서 lms 사이트 낫파운드뜨는게</a></td>
+          <td class="stat">367</td>
+          <td class="stat">12</td>
+        </tr>
+        <tr>
+          <td class="rank">14</td>
+          <td class="post-title"><a class="post-link" href="https://www.instiz.net/name_enter/100200703&amp;category=644" target="_blank" rel="noopener">라방텀있는게 문제가 아니라</a></td>
+          <td class="stat">333</td>
+          <td class="stat">13</td>
+        </tr>
+        <tr>
+          <td class="rank">15</td>
+          <td class="post-title"><a class="post-link" href="https://www.instiz.net/name_enter/100199678&amp;category=644" target="_blank" rel="noopener">흠.. 돼지</a></td>
+          <td class="stat">324</td>
+          <td class="stat">12</td>
+        </tr></tbody>
+      </table>
+    </div>
+
+  </div>
+</div>
+
+</main>
+<dialog id="pop"></dialog>
+</body>
+</html>

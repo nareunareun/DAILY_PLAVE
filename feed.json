@@ -10,29 +10,29 @@
     "source": "공식 일정"
   },
   {
-    "id": "cal-2027-01-28-06:00-PLAVE LIVE",
+    "id": "cal-2027-01-28-03:00-PLAVE LIVE",
     "date": "2027-01-28",
-    "time": "06:00",
-    "title": "PLAVE LIVE",
-    "kind": "라이브",
-    "members": [],
-    "url": "https://plave.global/schedule",
-    "source": "공식 일정"
-  },
-  {
-    "id": "cal-2027-01-26-06:00-PLAVE LIVE",
-    "date": "2027-01-26",
-    "time": "06:00",
-    "title": "PLAVE LIVE",
-    "kind": "라이브",
-    "members": [],
-    "url": "https://plave.global/schedule",
-    "source": "공식 일정"
-  },
-  {
-    "id": "cal-2027-01-24-03:00-[KEEP IT MANIC] Encore",
-    "date": "2027-01-24",
     "time": "03:00",
+    "title": "PLAVE LIVE",
+    "kind": "라이브",
+    "members": [],
+    "url": "https://plave.global/schedule",
+    "source": "공식 일정"
+  },
+  {
+    "id": "cal-2027-01-26-03:00-PLAVE LIVE",
+    "date": "2027-01-26",
+    "time": "03:00",
+    "title": "PLAVE LIVE",
+    "kind": "라이브",
+    "members": [],
+    "url": "https://plave.global/schedule",
+    "source": "공식 일정"
+  },
+  {
+    "id": "cal-2027-01-24-00:00-[KEEP IT MANIC] Encore",
+    "date": "2027-01-24",
+    "time": "00:00",
     "title": "[KEEP IT MANIC] Encore",
     "kind": "공지",
     "members": [],
@@ -40,9 +40,9 @@
     "source": "공식 일정"
   },
   {
-    "id": "cal-2027-01-23-04:00-[KEEP IT MANIC] Encore",
+    "id": "cal-2027-01-23-01:00-[KEEP IT MANIC] Encore",
     "date": "2027-01-23",
-    "time": "04:00",
+    "time": "01:00",
     "title": "[KEEP IT MANIC] Encore",
     "kind": "공지",
     "members": [],
@@ -50,9 +50,9 @@
     "source": "공식 일정"
   },
   {
-    "id": "cal-2027-01-22-05:00-[KEEP IT MANIC] Encore",
+    "id": "cal-2027-01-22-02:00-[KEEP IT MANIC] Encore",
     "date": "2027-01-22",
-    "time": "05:00",
+    "time": "02:00",
     "title": "[KEEP IT MANIC] Encore",
     "kind": "공지",
     "members": [],
@@ -60,9 +60,9 @@
     "source": "공식 일정"
   },
   {
-    "id": "cal-2027-01-07-06:00-PLAVE LIVE 💙💜🩷❤️🖤",
+    "id": "cal-2027-01-07-03:00-PLAVE LIVE 💙💜🩷❤️🖤",
     "date": "2027-01-07",
-    "time": "06:00",
+    "time": "03:00",
     "title": "PLAVE LIVE 💙💜🩷❤️🖤",
     "kind": "라이브",
     "members": [
@@ -76,9 +76,9 @@
     "source": "공식 일정"
   },
   {
-    "id": "cal-2027-01-04-06:00-PLAVE LIVE 💙💜🩷❤️🖤",
+    "id": "cal-2027-01-04-03:00-PLAVE LIVE 💙💜🩷❤️🖤",
     "date": "2027-01-04",
-    "time": "06:00",
+    "time": "03:00",
     "title": "PLAVE LIVE 💙💜🩷❤️🖤",
     "kind": "라이브",
     "members": [
@@ -90,6 +90,29 @@
     ],
     "url": "https://plave.global/schedule",
     "source": "공식 일정"
+  },
+  {
+    "title": "[RE:PLAVE] 흥삼게임",
+    "kind": "공식 콘텐츠",
+    "date": "2027-01-02",
+    "time": "19:00",
+    "id": "yt-qmD818XsweM",
+    "members": [],
+    "source": "YouTube",
+    "url": "https://www.youtube.com/watch?v=qmD818XsweM"
+  },
+  {
+    "title": "૮ • ﻌ • ა 𝗉𝖺𝗐 𝗉𝖺𝗐 🐾",
+    "kind": "숏폼",
+    "date": "2027-01-02",
+    "time": "12:00",
+    "id": "yt-B6aqOIWQ0xM",
+    "members": [
+      "예준",
+      "은호"
+    ],
+    "source": "YouTube",
+    "url": "https://www.youtube.com/shorts/B6aqOIWQ0xM"
   },
   {
     "title": "PLAVE(플레이브)가 전하는 2027 새해 인사",

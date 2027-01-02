@@ -10,9 +10,9 @@
     "source": "공식 일정"
   },
   {
-    "id": "cal-2027-01-28-03:00-PLAVE LIVE",
+    "id": "cal-2027-01-28-06:00-PLAVE LIVE",
     "date": "2027-01-28",
-    "time": "03:00",
+    "time": "06:00",
     "title": "PLAVE LIVE",
     "kind": "라이브",
     "members": [],
@@ -20,9 +20,9 @@
     "source": "공식 일정"
   },
   {
-    "id": "cal-2027-01-26-03:00-PLAVE LIVE",
+    "id": "cal-2027-01-26-06:00-PLAVE LIVE",
     "date": "2027-01-26",
-    "time": "03:00",
+    "time": "06:00",
     "title": "PLAVE LIVE",
     "kind": "라이브",
     "members": [],
@@ -30,39 +30,39 @@
     "source": "공식 일정"
   },
   {
-    "id": "cal-2027-01-24-00:00-[KEEP IT MANIC] Encore",
+    "id": "cal-2027-01-24-03:00-[KEEP IT MANIC] Encore",
     "date": "2027-01-24",
-    "time": "00:00",
-    "title": "[KEEP IT MANIC] Encore",
-    "kind": "공지",
-    "members": [],
-    "url": "https://plave.global/schedule",
-    "source": "공식 일정"
-  },
-  {
-    "id": "cal-2027-01-23-01:00-[KEEP IT MANIC] Encore",
-    "date": "2027-01-23",
-    "time": "01:00",
-    "title": "[KEEP IT MANIC] Encore",
-    "kind": "공지",
-    "members": [],
-    "url": "https://plave.global/schedule",
-    "source": "공식 일정"
-  },
-  {
-    "id": "cal-2027-01-22-02:00-[KEEP IT MANIC] Encore",
-    "date": "2027-01-22",
-    "time": "02:00",
-    "title": "[KEEP IT MANIC] Encore",
-    "kind": "공지",
-    "members": [],
-    "url": "https://plave.global/schedule",
-    "source": "공식 일정"
-  },
-  {
-    "id": "cal-2027-01-07-03:00-PLAVE LIVE 💙💜🩷❤️🖤",
-    "date": "2027-01-07",
     "time": "03:00",
+    "title": "[KEEP IT MANIC] Encore",
+    "kind": "공지",
+    "members": [],
+    "url": "https://plave.global/schedule",
+    "source": "공식 일정"
+  },
+  {
+    "id": "cal-2027-01-23-04:00-[KEEP IT MANIC] Encore",
+    "date": "2027-01-23",
+    "time": "04:00",
+    "title": "[KEEP IT MANIC] Encore",
+    "kind": "공지",
+    "members": [],
+    "url": "https://plave.global/schedule",
+    "source": "공식 일정"
+  },
+  {
+    "id": "cal-2027-01-22-05:00-[KEEP IT MANIC] Encore",
+    "date": "2027-01-22",
+    "time": "05:00",
+    "title": "[KEEP IT MANIC] Encore",
+    "kind": "공지",
+    "members": [],
+    "url": "https://plave.global/schedule",
+    "source": "공식 일정"
+  },
+  {
+    "id": "cal-2027-01-07-06:00-PLAVE LIVE 💙💜🩷❤️🖤",
+    "date": "2027-01-07",
+    "time": "06:00",
     "title": "PLAVE LIVE 💙💜🩷❤️🖤",
     "kind": "라이브",
     "members": [
@@ -76,9 +76,9 @@
     "source": "공식 일정"
   },
   {
-    "id": "cal-2027-01-04-03:00-PLAVE LIVE 💙💜🩷❤️🖤",
+    "id": "cal-2027-01-04-06:00-PLAVE LIVE 💙💜🩷❤️🖤",
     "date": "2027-01-04",
-    "time": "03:00",
+    "time": "06:00",
     "title": "PLAVE LIVE 💙💜🩷❤️🖤",
     "kind": "라이브",
     "members": [
@@ -100,6 +100,31 @@
     "members": [],
     "source": "YouTube",
     "url": "https://www.youtube.com/watch?v=ZQaw1jeQO4c"
+  },
+  {
+    "id": "we-2027-01-01예준-노아-밤비-은호-하민",
+    "date": "2027-01-01",
+    "title": "WEVERSE LIVE",
+    "members": [
+      "예준",
+      "노아",
+      "밤비",
+      "은호",
+      "하민"
+    ],
+    "source": "인스티즈",
+    "url": "https://www.instiz.net/name_enter/101401634&category=644",
+    "kind": "라이브"
+  },
+  {
+    "id": "theqoo-4447759646",
+    "date": "2027-01-01",
+    "title": "[📸] 261231 <2026 MBC 가요대제전>",
+    "kind": "사진",
+    "members": [],
+    "source": "더쿠",
+    "url": "https://theqoo.net/plave/4447759646?page=5",
+    "checked": "2027-01-02"
   },
   {
     "title": "하얀 눈이 내려𓂃❄️₊˚⊹♡",
